@@ -1,0 +1,27 @@
+node_modules/
+desktop.jpg
+mobile.jpg
+
+src/reports/*
+!src/reports/map-availability.json
+!src/reports/map-availability.md
+Simply Poe Campaign/
+Simply Poe2 Campaign/
+Exile Atlas/
+/*.jpg
+/*.png
+/*.zip
+public/hero.png
+public/loot.png
+public/markers/
+quest-icons/*.webp
+quest-icons/preview.png
+*.log
+Client.txt
+LatestClient.txt
+oauth.json
+profiles/
+.env
+.env.*
+companion-preview.jpg
+companion-alert.jpg

@@ -1,0 +1,5360 @@
+[
+  {
+    "id": "1-reaching-clearfell",
+    "act": 1,
+    "zone": "The Riverbank",
+    "name": "The Bloated Miller",
+    "priority": "Main Story",
+    "reward": "Level 1 Uncut Skill Gem",
+    "rewards": {
+      "item": true,
+      "story": true
+    },
+    "guide": "Defeat the Bloated Miller, enter Clearfell Encampment and speak to Renly for the gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Bloated Miller",
+      "area": "The Riverbank",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Reaching Clearfell",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "1-beira-of-the-rotten-pack",
+    "act": 1,
+    "zone": "Clearfell",
+    "name": "Beira of the Rotten Pack",
+    "priority": "Permanent",
+    "reward": "+10% Cold Resistance",
+    "rewards": {
+      "resistance": 10,
+      "item": true
+    },
+    "guide": "Find Beira by the frozen ground. Kill her and use the Head of the Winter Wolf.",
+    "marker": {
+      "match": "objective",
+      "objective": "Beira of the Rotten Pack",
+      "area": "Clearfell",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G1_4",
+      "G1_6",
+      "G1_7",
+      "G1_11",
+      "G1_13_1",
+      "G1_14",
+      "G1_15"
+    ],
+    "questName": "Beira of the Rotten Pack",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "1-map-clearfell-mysterious-campsite",
+    "act": 1,
+    "zone": "Clearfell",
+    "name": "Mysterious Campsite",
+    "priority": "Skippable",
+    "reward": "Level 1 Uncut Skill Gem",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the Abandoned Stash by the campfire in Clearfell.",
+    "marker": {
+      "match": "objective",
+      "objective": "Mysterious Campsite",
+      "area": "Clearfell",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/"
+    ]
+  },
+  {
+    "id": "1-treacherous-ground",
+    "act": 1,
+    "zone": "Mud Burrow",
+    "name": "The Devourer",
+    "priority": "Skippable",
+    "reward": "Uncut Skill Gem + Support Gem + 100 gold",
+    "rewards": {
+      "item": true
+    },
+    "guide": "The Devourer drops a Level 2 Uncut Skill Gem. Return to Renly for an Uncut Support Gem and 100 gold.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Devourer",
+      "area": "Mud Burrow",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Treacherous Ground",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Mud_Burrow",
+      "https://poe2db.tw/us/Quest",
+      "https://poe2db.tw/us/Treacherous_Ground"
+    ]
+  },
+  {
+    "id": "1-map-the-grelwood-the-brambleghast",
+    "act": 1,
+    "zone": "The Grelwood",
+    "name": "The Brambleghast",
+    "priority": "Side Activity",
+    "reward": "Uncut Skill Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Defeat the creature that emerges from the moving bramble for an Uncut Skill Gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Brambleghast",
+      "area": "The Grelwood",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Grelwood"
+    ]
+  },
+  {
+    "id": "1-secrets-in-the-dark",
+    "act": 1,
+    "zone": "The Grelwood",
+    "name": "The Tree of Souls",
+    "priority": "Main Story",
+    "reward": "Free the Hooded One",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Find the hanging figure and speak to Una. Gather three runes in the Red Vale, have Renly forge the spikes and return to the tree to free the Hooded One.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Tree of Souls",
+      "area": "The Grelwood",
+      "file": "WorldMapContentTreeOfSouls.webp"
+    },
+    "questName": "Secrets in the Dark",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Grelwood"
+    ]
+  },
+  {
+    "id": "1-map-the-grelwood-witch-hut",
+    "act": 1,
+    "zone": "The Grelwood",
+    "name": "Witch Hut",
+    "priority": "Skippable",
+    "reward": "Medium Life Flask + Medium Mana Flask",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the cauldron inside Areagne’s hut for a Medium Life Flask and a Medium Mana Flask. You can loot it without fighting Areagne.",
+    "marker": {
+      "match": "objective",
+      "objective": "Witch Hut",
+      "area": "The Grelwood",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Act_1"
+    ]
+  },
+  {
+    "id": "1-map-the-grelwood-areagne-forgotten-witch",
+    "act": 1,
+    "zone": "The Grelwood",
+    "name": "Areagne, Forgotten Witch",
+    "priority": "Side Activity",
+    "reward": "Level 1 Uncut Support Gem",
+    "rewards": {
+      "item": true,
+      "encounter": true
+    },
+    "guide": "Defeat Areagne at the Witch Hut. Her first defeat awards a Level 1 Uncut Support Gem. The flasks come from the cauldron inside.",
+    "marker": {
+      "match": "objective",
+      "objective": "Areagne, Forgotten Witch",
+      "area": "The Grelwood",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Act_1"
+    ]
+  },
+  {
+    "id": "1-map-the-grelwood-dead-courier",
+    "act": 1,
+    "zone": "The Grelwood",
+    "name": "Dead Courier",
+    "priority": "Side Activity",
+    "reward": "Defector recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Inspect the fallen courier to find defectors who can join your army.",
+    "marker": {
+      "match": "objective",
+      "objective": "Dead Courier",
+      "area": "The Grelwood",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ezomyte Soldier"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ],
+    "league": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "1-map-the-red-vale-the-rust-king",
+    "act": 1,
+    "zone": "The Red Vale",
+    "name": "The Rust King",
+    "priority": "Main Story",
+    "reward": "Runed Spikes from Renly",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat the construct at the Obelisk of Rust. Bring all three runes to Renly for the Runed Spikes.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Rust King",
+      "area": "The Red Vale",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Secrets in the Dark",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "1-map-the-red-vale-tarnished-skeletons",
+    "act": 1,
+    "zone": "The Red Vale",
+    "name": "Tarnished Skeletons",
+    "priority": "Side Activity",
+    "reward": "Army recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Investigate the camp to recruit the survivors of the Vale.",
+    "marker": {
+      "match": "objective",
+      "objective": "Tarnished Skeletons",
+      "area": "The Red Vale",
+      "file": "WorldMapContentCamp.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ezomyte Soldier",
+      "Ezomyte Sharpshooter"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "1-map-the-grim-tangle-ervig-the-rotten-druid",
+    "act": 1,
+    "zone": "The Grim Tangle",
+    "name": "Ervig, the Rotten Druid",
+    "priority": "Side Activity",
+    "reward": "Level 1 Uncut Support Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Defeat Ervig in the druid’s den for an Uncut Support Gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ervig, the Rotten Druid",
+      "area": "The Grim Tangle",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Grim_Tangle"
+    ]
+  },
+  {
+    "id": "1-sorrow-among-stones",
+    "act": 1,
+    "zone": "Cemetery of the Eternals",
+    "name": "Lachlann of Endless Lament",
+    "priority": "Main Story",
+    "reward": "Level 3 Uncut Skill Gem + Support Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Use both keys at the Memorial Gate. Collect the skill gem and Lachlann’s ring after the fight. Return the ring to Una to finish Sorrow Among Stones for an Uncut Support Gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Lachlann of Endless Lament",
+      "area": "Cemetery of the Eternals",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Sorrow Among Stones",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Cemetery_of_the_Eternals",
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "1-map-cemetery-of-the-eternals-ancient-ruin",
+    "act": 1,
+    "zone": "Cemetery of the Eternals",
+    "name": "Ancient Ruin",
+    "priority": "Skippable",
+    "reward": "Normal ring",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the sarcophagus in the ruins for a ring. Its base can vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ancient Ruin",
+      "area": "Cemetery of the Eternals",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Cemetery_of_the_Eternals"
+    ]
+  },
+  {
+    "id": "1-map-cemetery-of-the-eternals-knight-s-grave",
+    "act": 1,
+    "zone": "Cemetery of the Eternals",
+    "name": "Knight's Grave",
+    "priority": "Skippable",
+    "reward": "Knight’s Sword",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Inspect the grave and take the Knight’s Sword.",
+    "marker": {
+      "match": "objective",
+      "objective": "Knight's Grave",
+      "area": "Cemetery of the Eternals",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Hedge Knight"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "1-map-mausoleum-of-the-praetor-draven-the-eternal-praetor",
+    "act": 1,
+    "zone": "Mausoleum of the Praetor",
+    "name": "Draven, the Eternal Praetor",
+    "priority": "Main Story",
+    "reward": "Draven’s key to the Memorial Gate",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat Draven and collect his key. You also need Asinia’s key from the Tomb of the Consort.",
+    "marker": {
+      "match": "objective",
+      "objective": "Draven, the Eternal Praetor",
+      "area": "Mausoleum of the Praetor",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Sorrow Among Stones",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Mausoleum_of_the_Praetor"
+    ]
+  },
+  {
+    "id": "1-map-mausoleum-of-the-praetor-forgotten-riches",
+    "act": 1,
+    "zone": "Mausoleum of the Praetor",
+    "name": "Forgotten Riches",
+    "priority": "Skippable",
+    "reward": "Gold + two rare chests",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Activate the concealed switch on a pillar and descend the stairs for gold and two rare chests.",
+    "marker": {
+      "match": "objective",
+      "objective": "Forgotten Riches",
+      "area": "Mausoleum of the Praetor",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Mausoleum_of_the_Praetor"
+    ]
+  },
+  {
+    "id": "1-map-mausoleum-of-the-praetor-rite-of-blood",
+    "act": 1,
+    "zone": "Mausoleum of the Praetor",
+    "name": "Rite of Blood",
+    "priority": "Side Activity",
+    "reward": "Sanguar Resin + weapon choice",
+    "rewards": {
+      "encounter": true,
+      "item": true,
+      "choice": true
+    },
+    "guide": "Use the Blood Basin and recover the Reforging Hammer. Finish Forged in Blood with Varric for Sanguar Resin and a weapon.",
+    "marker": {
+      "match": "objective",
+      "objective": "Rite of Blood",
+      "area": "Mausoleum of the Praetor",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "rewardType": "choice",
+    "leagueRecruits": [
+      "Skulking Ghoul"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Forged_in_Blood",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ],
+    "league": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "1-map-tomb-of-the-consort-asinia-the-praetor-s-consort",
+    "act": 1,
+    "zone": "Tomb of the Consort",
+    "name": "Asinia, the Praetor's Consort",
+    "priority": "Main Story",
+    "reward": "Asinia’s key to the Memorial Gate",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat Asinia and collect her key. Bring both keys to the Memorial Gate.",
+    "marker": {
+      "match": "objective",
+      "objective": "Asinia, the Praetor's Consort",
+      "area": "Tomb of the Consort",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Sorrow Among Stones",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Tomb_of_the_Consort"
+    ]
+  },
+  {
+    "id": "1-map-tomb-of-the-consort-embattled-trove",
+    "act": 1,
+    "zone": "Tomb of the Consort",
+    "name": "Embattled Trove",
+    "priority": "Skippable",
+    "reward": "Level 1 Uncut Support Gem",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Approach the haunted treasure and kill the rare Eternal Knight in the ambush for the gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Embattled Trove",
+      "area": "Tomb of the Consort",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Tomb_of_the_Consort"
+    ]
+  },
+  {
+    "id": "1-the-crowbell",
+    "act": 1,
+    "zone": "Hunting Grounds",
+    "name": "The Crowbell",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Follow the boss through the narrow gates between arenas. Finish the fight and use the Book of Specialisation. These two points also grant two weapon-set allocations, not four independent passive points.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Crowbell",
+      "area": "Hunting Grounds",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G1_13_1",
+      "G1_13_2",
+      "G1_14",
+      "G1_15"
+    ],
+    "questName": "The Crowbell",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Hedge Knight"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "1-map-hunting-grounds-ritual-altar",
+    "act": 1,
+    "zone": "Hunting Grounds",
+    "name": "Ritual Altar",
+    "priority": "Side Activity",
+    "reward": "Ritual introduction",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Interact with the altar in the Hunting Grounds. The Spirit reward is tied to the King in the Mists in Freythorn.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ritual Altar",
+      "area": "Hunting Grounds",
+      "file": "WorldMapContentRitual.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Hunting_Grounds"
+    ]
+  },
+  {
+    "id": "1-map-hunting-grounds-dryadic-ritual",
+    "act": 1,
+    "zone": "Hunting Grounds",
+    "name": "Dryadic Ritual",
+    "priority": "Side Activity",
+    "reward": "Level 1 Uncut Support Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Defeat the rare Cultivated Grove summoned at the ritual for the gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Dryadic Ritual",
+      "area": "Hunting Grounds",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Hunting_Grounds"
+    ]
+  },
+  {
+    "id": "1-ominous-altars",
+    "act": 1,
+    "zone": "Freythorn",
+    "name": "The King in the Mists",
+    "priority": "Permanent",
+    "reward": "+30 Spirit + Spirit Gem + charm",
+    "rewards": {
+      "spirit": 30,
+      "item": true,
+      "choice": true
+    },
+    "guide": "Complete the rituals and defeat the King. Use the Gembloom Skull for permanent Spirit, collect the Level 4 Uncut Spirit Gem and ask Finn for a Ruby, Sapphire or Topaz Charm.",
+    "marker": {
+      "match": "objective",
+      "objective": "The King in the Mists",
+      "area": "Freythorn",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G1_13_1",
+      "G1_13_2",
+      "G1_14",
+      "G1_15"
+    ],
+    "questName": "Ominous Altars",
+    "rewardType": "choice",
+    "leagueRecruits": [
+      "Cultist Archer",
+      "Cultist Witch"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "1-the-lost-lute",
+    "act": 1,
+    "zone": "Ogham Farmlands",
+    "name": "Una's Hut",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Search the huts for Una’s lute box. Return the lute to Una and read her book. These two points also grant two weapon-set allocations, not four independent passive points.",
+    "marker": {
+      "match": "objective",
+      "objective": "Una's Hut",
+      "area": "Ogham Farmlands",
+      "file": "WorldMapContentUnaLute.webp"
+    },
+    "reviewAt": [
+      "G1_13_2",
+      "G1_14",
+      "G1_15"
+    ],
+    "questName": "The Lost Lute",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "1-map-ogham-farmlands-crop-circle",
+    "act": 1,
+    "zone": "Ogham Farmlands",
+    "name": "Crop Circle",
+    "priority": "Side Activity",
+    "reward": "Level 4 Uncut Skill Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Kill Vargir the Feral Mutt in the flattened crops to collect the gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Crop Circle",
+      "area": "Ogham Farmlands",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Ogham_Farmlands"
+    ]
+  },
+  {
+    "id": "1-map-ogham-farmlands-the-winter-henge",
+    "act": 1,
+    "zone": "Ogham Farmlands",
+    "name": "The Winter Henge",
+    "priority": "Side Activity",
+    "reward": "Ezomyte Cleaver recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Clear the henge to recruit the hunters.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Winter Henge",
+      "area": "Ogham Farmlands",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "1-finding-the-forge",
+    "act": 1,
+    "zone": "Ogham Village",
+    "name": "Renly's Workshop",
+    "priority": "Unlock",
+    "reward": "Salvage Bench",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Retrieve Renly’s tools from his workshop and hand them in at Clearfell Encampment.",
+    "marker": {
+      "match": "objective",
+      "objective": "Renly's Workshop",
+      "area": "Ogham Village",
+      "file": "WorldMapContentRenlyForge.webp"
+    },
+    "questName": "Finding the Forge",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ogham_Village"
+    ]
+  },
+  {
+    "id": "1-map-ogham-village-blacksmith-chest",
+    "act": 1,
+    "zone": "Ogham Village",
+    "name": "Blacksmith Chest",
+    "priority": "Skippable",
+    "reward": "Artificer’s Orb + Blank Rune",
+    "rewards": {
+      "item": true,
+      "choice": true
+    },
+    "guide": "Open the chest near the smithing tools. Exchange the Blank Rune with Renly for one Lesser Rune of your choice (Desert, Glacial, Storm or Iron).",
+    "marker": {
+      "match": "objective",
+      "objective": "Blacksmith Chest",
+      "area": "Ogham Village",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/"
+    ]
+  },
+  {
+    "id": "1-map-ogham-village-the-executioner",
+    "act": 1,
+    "zone": "Ogham Village",
+    "name": "The Executioner",
+    "priority": "Main Story",
+    "reward": "Uncut Support Gem + Level 5 Uncut Skill Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Loot the Uncut Support Gem after the fight. Free Leitis and speak to her in town for a Level 5 Uncut Skill Gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Executioner",
+      "area": "Ogham Village",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Trail of Corruption",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Ogham_Village",
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "1-map-ogham-village-yseld-the-burning-sister",
+    "act": 1,
+    "zone": "Ogham Village",
+    "name": "Yseld, the Burning Sister",
+    "priority": "Side Activity",
+    "reward": "Iron Thaumaturgist recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat Yseld at the burning pyre in Ogham Village.",
+    "marker": {
+      "match": "objective",
+      "objective": "Yseld, the Burning Sister",
+      "area": "Ogham Village",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Iron Thaumaturgist"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "1-map-the-manor-ramparts-the-gallows",
+    "act": 1,
+    "zone": "The Manor Ramparts",
+    "name": "The Gallows",
+    "priority": "Skippable",
+    "reward": "Level 1 Uncut Support Gem",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Cut the rope holding the hanged man to release the gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Gallows",
+      "area": "The Manor Ramparts",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Manor_Ramparts"
+    ]
+  },
+  {
+    "id": "1-candlemass-the-living-rite",
+    "act": 1,
+    "zone": "Ogham Manor",
+    "name": "Candlemass, the Living Rite",
+    "priority": "Permanent",
+    "reward": "+20 Maximum Life",
+    "rewards": {
+      "life": 20,
+      "item": true
+    },
+    "guide": "Top Floor — Read the Psalm of Madness, defeat Candlemass and consume Candlemass’ Essence for +20 maximum Life.",
+    "marker": {
+      "match": "objective",
+      "objective": "Candlemass, the Living Rite",
+      "area": "Ogham Manor",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [],
+    "questName": "Candlemass, the Living Rite",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Gargoyle Demon"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "1-the-mad-wolf-of-ogham",
+    "act": 1,
+    "zone": "Ogham Manor",
+    "name": "Count Geonor",
+    "priority": "Main Story",
+    "reward": "Uncut Support Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Defeat Count Geonor and finish The Mad Wolf of Ogham back in town for an Uncut Support Gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Count Geonor",
+      "area": "Ogham Manor",
+      "file": "WorldMapContentActBoss.webp"
+    },
+    "questName": "The Mad Wolf of Ogham",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Ezomyte Sharpshooter"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-earning-passage",
+    "act": 2,
+    "zone": "Vastiri Outskirts",
+    "name": "Rathbreaker",
+    "priority": "Main Story",
+    "reward": "Level 5 Uncut Skill Gem + 200 gold",
+    "rewards": {
+      "item": true,
+      "story": true
+    },
+    "guide": "Defeat Rathbreaker, then speak to Zarka at the caravan for the gem and gold.",
+    "marker": {
+      "match": "objective",
+      "objective": "Rathbreaker",
+      "area": "Vastiri Outskirts",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Earning Passage",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://poe2db.tw/us/Earning_Passage"
+    ]
+  },
+  {
+    "id": "2-map-traitor-s-passage-balbala-the-traitor",
+    "act": 2,
+    "zone": "Traitor's Passage",
+    "name": "Balbala, the Traitor",
+    "priority": "Unlock",
+    "reward": "Balbala’s Barya + trial access",
+    "rewards": {
+      "unlock": true,
+      "item": true
+    },
+    "guide": "Take Balbala’s Barya to the Trial of the Sekhemas. Ascent to Power also provides an Urn Relic. Ascendancy points require completing the trial.",
+    "marker": {
+      "match": "objective",
+      "objective": "Balbala, the Traitor",
+      "area": "Traitor's Passage",
+      "file": "WorldMapContentBossSanctum.webp"
+    },
+    "questName": "Ascent to Power",
+    "prerequisite": true,
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "2-map-traitor-s-passage-bell-chest",
+    "act": 2,
+    "zone": "Traitor's Passage",
+    "name": "Bell Chest",
+    "priority": "Skippable",
+    "reward": "Level 6 Uncut Skill Gem",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the Bell Chest in the side passage with scattered gold.",
+    "marker": {
+      "match": "objective",
+      "objective": "Bell Chest",
+      "area": "Traitor's Passage",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/"
+    ]
+  },
+  {
+    "id": "2-map-the-halani-gates-forward-command-tents",
+    "act": 2,
+    "zone": "The Halani Gates",
+    "name": "Forward Command Tents",
+    "priority": "Side Activity",
+    "reward": "Magic weapons",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Search the impaled bodies around L’im the Impaler for magic weapons.",
+    "marker": {
+      "match": "objective",
+      "objective": "Forward Command Tents",
+      "area": "The Halani Gates",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Halani_Gates"
+    ]
+  },
+  {
+    "id": "2-map-the-halani-gates-jamanra-the-risen-king",
+    "act": 2,
+    "zone": "The Halani Gates",
+    "name": "Jamanra, the Risen King",
+    "priority": "Main Story",
+    "reward": "Level 7 Uncut Skill Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Drive Jamanra away at the gates. Speak to Zarka for the skill gem. The Horn of the Vastiri comes later, before the Dreadnought.",
+    "marker": {
+      "match": "objective",
+      "objective": "Jamanra, the Risen King",
+      "area": "The Halani Gates",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Trail of Corruption",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Faridun Javelineer"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-kabala-constrictor-queen",
+    "act": 2,
+    "zone": "Keth",
+    "name": "Kabala, Constrictor Queen",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points + Uncut Skill Gem",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2,
+      "item": true
+    },
+    "guide": "Kill Kabala for the skill gem and read the Book of Specialisation for two points. The Kabala Clan Relic drops separately from enemies in Keth.",
+    "marker": {
+      "match": "objective",
+      "objective": "Kabala, Constrictor Queen",
+      "area": "Keth",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G2_12"
+    ],
+    "questName": "Kabala, Constrictor Queen",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Serpent Clan",
+      "Bewitching Serpent"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Keth",
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-find-kabala-clan-relic",
+    "act": 2,
+    "zone": "Keth",
+    "name": "Find the Kabala Clan Relic",
+    "questName": "Ancient Vows",
+    "priority": "Unlock",
+    "questItem": true,
+    "reward": "Kabala Clan Relic for Ancient Vows",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Kill enemies in Keth and pick up the Kabala Clan Relic before leaving. Take it and the Sun Clan Relic from The Bone Pits to the altar in the Valley of the Titans.",
+    "marker": {
+      "match": "related",
+      "area": "Valley of the Titans",
+      "objective": "Medallion",
+      "file": "WorldMapContentFragmentAltarRightActive.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ancient_Vows"
+    ]
+  },
+  {
+    "id": "2-map-keth-abandoned-shrine",
+    "act": 2,
+    "zone": "Keth",
+    "name": "Abandoned Shrine",
+    "priority": "Skippable",
+    "reward": "Magic amulet + gold",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Loot the chest and gold piles at the Shrine of Hotak.",
+    "marker": {
+      "match": "objective",
+      "objective": "Abandoned Shrine",
+      "area": "Keth",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Keth"
+    ]
+  },
+  {
+    "id": "2-map-keth-imperilled-merchant",
+    "act": 2,
+    "zone": "Keth",
+    "name": "Imperilled Merchant",
+    "priority": "Side Activity",
+    "reward": "Mercenary recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Rescue the merchant to find sellswords for your army.",
+    "marker": {
+      "match": "objective",
+      "objective": "Imperilled Merchant",
+      "area": "Keth",
+      "file": "WorldMapContentCamp.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Faridun Spearwoman",
+      "Faridun Swordsman"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-map-the-lost-city-the-galleria",
+    "act": 2,
+    "zone": "The Lost City",
+    "name": "The Galleria",
+    "priority": "Side Activity",
+    "reward": "Magic jewel",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Defeat the Ninth Treasure of Keth, the beetle patrolling the gallery, for a magic jewel.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Galleria",
+      "area": "The Lost City",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Lost_City"
+    ]
+  },
+  {
+    "id": "2-map-the-lost-city-golden-tomb",
+    "act": 2,
+    "zone": "The Lost City",
+    "name": "Golden Tomb",
+    "priority": "Skippable",
+    "reward": "Uncut Spirit Gem",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the Golden Tomb guarded by beetles. The first opening awards an Uncut Spirit Gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Golden Tomb",
+      "area": "The Lost City",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Lost_City",
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/"
+    ]
+  },
+  {
+    "id": "2-the-city-of-seven-waters",
+    "act": 2,
+    "zone": "Buried Shrines",
+    "name": "Azarian, the Forsaken Son",
+    "priority": "Main Story",
+    "reward": "Uncut Support Gem + 400 gold",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Defeat Azarian and take the Essence of Water to Zarka. Complete The City of Seven Waters for the gem and gold.",
+    "marker": {
+      "match": "objective",
+      "objective": "Azarian, the Forsaken Son",
+      "area": "Buried Shrines",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The City of Seven Waters",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://poe2db.tw/us/The_City_of_Seven_Waters"
+    ]
+  },
+  {
+    "id": "2-map-buried-shrines-guarded-sarcophagus",
+    "act": 2,
+    "zone": "Buried Shrines",
+    "name": "Guarded Sarcophagus",
+    "priority": "Side Activity",
+    "reward": "Level 2 Uncut Support Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Open the Suspicious Sarcophagus for the gem and prepare for an ambush.",
+    "marker": {
+      "match": "objective",
+      "objective": "Guarded Sarcophagus",
+      "area": "Buried Shrines",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Buried_Shrines"
+    ]
+  },
+  {
+    "id": "2-map-buried-shrines-elemental-offering",
+    "act": 2,
+    "zone": "Buried Shrines",
+    "name": "Elemental Offering",
+    "priority": "Skippable",
+    "reward": "Resistance ring + matching Lesser Rune",
+    "rewards": {
+      "item": true,
+      "choice": true
+    },
+    "guide": "Choose one elemental offering at the shrine. Fire gives a Ruby Ring, cold a Sapphire Ring and lightning a Topaz Ring. Each comes with the corresponding Lesser Rune.",
+    "marker": {
+      "match": "objective",
+      "objective": "Elemental Offering",
+      "area": "Buried Shrines",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/"
+    ]
+  },
+  {
+    "id": "2-find-lightless-passage",
+    "act": 2,
+    "zone": "Mastodon Badlands",
+    "name": "Find Lightless Passage",
+    "travel": true,
+    "priority": "Unlock",
+    "reward": "Access to Lightless Passage",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Look for the entrance to Lightless Passage in Mastodon Badlands. Enter the passage to complete this step.",
+    "marker": {
+      "match": "category",
+      "file": "WorldMapContentQuestionMarkUpgrade.webp"
+    },
+    "rewardType": "progress"
+  },
+  {
+    "id": "2-map-mastodon-badlands-shrine-of-bones",
+    "act": 2,
+    "zone": "Mastodon Badlands",
+    "name": "Shrine of Bones",
+    "priority": "Skippable",
+    "reward": "Level 2 Uncut Support Gem",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Loot the Bone Effigy at the Fossilised Memorial.",
+    "marker": {
+      "match": "objective",
+      "objective": "Shrine of Bones",
+      "area": "Mastodon Badlands",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Mastodon_Badlands"
+    ]
+  },
+  {
+    "id": "2-map-mastodon-badlands-abyss",
+    "act": 2,
+    "zone": "Mastodon Badlands",
+    "name": "Abyss",
+    "priority": "Skippable",
+    "reward": "Abyss chest · variable loot",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Follow the fissures and clear the enemies to open the Abyss chest. Its contents vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Abyss",
+      "area": "Mastodon Badlands",
+      "file": "WorldMapContentAbyssChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://poe2db.tw/us/Mastodon_Badlands"
+    ]
+  },
+  {
+    "id": "2-map-mastodon-badlands-og-the-mangler",
+    "act": 2,
+    "zone": "Mastodon Badlands",
+    "name": "Og, the Mangler",
+    "priority": "Side Activity",
+    "reward": "Lost Men Brute recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat Og to enlist his bone brutes.",
+    "marker": {
+      "match": "objective",
+      "objective": "Og, the Mangler",
+      "area": "Mastodon Badlands",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Lost Men Brute"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-find-well-of-souls",
+    "act": 2,
+    "zone": "Lightless Passage",
+    "name": "Find the Well of Souls",
+    "travel": true,
+    "priority": "Unlock",
+    "reward": "Access to the Well of Souls",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Find the exit to the Well of Souls in Lightless Passage. Enter the Well of Souls to complete this step.",
+    "marker": {
+      "match": "category",
+      "file": "WorldMapContentQuestionMarkUpgrade.webp"
+    },
+    "rewardType": "progress"
+  },
+  {
+    "id": "2-a-theft-of-ivory",
+    "act": 2,
+    "zone": "The Bone Pits",
+    "name": "Ekbab, Ancient Steed",
+    "priority": "Main Story",
+    "reward": "Uncut Support Gem + 400 gold",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Defeat Ekbab and Iktab together. Return the Mastodon Tusks to Zarka for the gem and gold. The Sun Clan Relic drops separately in the Bone Pits.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ekbab, Ancient Steed",
+      "area": "The Bone Pits",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "A Theft of Ivory",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Lost Men Zealot"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://poe2db.tw/us/A_Theft_of_Ivory",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-find-sun-clan-relic",
+    "act": 2,
+    "zone": "The Bone Pits",
+    "name": "Find the Sun Clan Relic",
+    "questName": "Ancient Vows",
+    "priority": "Unlock",
+    "questItem": true,
+    "reward": "Sun Clan Relic for Ancient Vows",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Kill enemies in The Bone Pits and pick up the Sun Clan Relic before leaving. Take it and the Kabala Clan Relic from Keth to the altar in the Valley of the Titans.",
+    "marker": {
+      "match": "related",
+      "area": "Valley of the Titans",
+      "objective": "Medallion",
+      "file": "WorldMapContentFragmentAltarRightActive.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ancient_Vows"
+    ]
+  },
+  {
+    "id": "2-ancient-vows",
+    "act": 2,
+    "zone": "Valley of the Titans",
+    "name": "Medallion",
+    "priority": "Permanent",
+    "reward": "+1 Charm Slot + charm bonus",
+    "rewards": {
+      "choice": true
+    },
+    "guide": "Place the Kabala Clan Relic and Sun Clan Relic at the altar. Both options grant one charm slot. Choose 30% increased charm charges gained or 30% increased charm effect duration. Return here to switch.",
+    "marker": {
+      "match": "objective",
+      "objective": "Medallion",
+      "area": "Valley of the Titans",
+      "file": "WorldMapContentFragmentAltarRightActive.webp"
+    },
+    "reviewAt": [
+      "G2_12"
+    ],
+    "questName": "Ancient Vows",
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "2-map-valley-of-the-titans-abyss",
+    "act": 2,
+    "zone": "Valley of the Titans",
+    "name": "Abyss",
+    "priority": "Skippable",
+    "reward": "Abyss chest · variable loot",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Follow the fissures and clear the enemies to open the Abyss chest. Its contents vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Abyss",
+      "area": "Valley of the Titans",
+      "file": "WorldMapContentAbyssChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://poe2db.tw/us/Valley_of_the_Titans"
+    ]
+  },
+  {
+    "id": "2-map-valley-of-the-titans-essence",
+    "act": 2,
+    "zone": "Valley of the Titans",
+    "name": "Essence",
+    "priority": "Skippable",
+    "reward": "Essence · varies by monster",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Check the essence on the crystal before releasing the trapped enemy. Defeat it to claim the displayed essence.",
+    "marker": {
+      "match": "objective",
+      "objective": "Essence",
+      "area": "Valley of the Titans",
+      "file": "WorldMapEssence.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://poe2db.tw/us/Valley_of_the_Titans"
+    ]
+  },
+  {
+    "id": "2-map-the-titan-grotto-the-titan-s-fall",
+    "act": 2,
+    "zone": "The Titan Grotto",
+    "name": "The Titan's Fall",
+    "priority": "Skippable",
+    "reward": "Random Lesser Rune",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Interact with the blade lodged in the petrified titan’s neck to receive a Lesser Rune.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Titan's Fall",
+      "area": "The Titan Grotto",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Titan_Grotto"
+    ]
+  },
+  {
+    "id": "2-a-crown-of-stone",
+    "act": 2,
+    "zone": "The Titan Grotto",
+    "name": "Zalmarath, the Colossus",
+    "priority": "Main Story",
+    "reward": "Uncut Support Gem + 400 gold",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Activate the seals, defeat Zalmarath and give the Flame Ruby to Zarka for the gem and gold.",
+    "marker": {
+      "match": "objective",
+      "objective": "Zalmarath, the Colossus",
+      "area": "The Titan Grotto",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "A Crown of Stone",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://poe2db.tw/us/A_Crown_of_Stone"
+    ]
+  },
+  {
+    "id": "2-tradition-s-toll",
+    "act": 2,
+    "zone": "Deshar",
+    "name": "Final Letter",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Take the Final Letter from a fallen warrior and give it to Shambrin at the caravan. Use the book. These two points also grant two weapon-set allocations, not four independent passive points.",
+    "marker": {
+      "match": "objective",
+      "objective": "Final Letter",
+      "area": "Deshar",
+      "file": "WorldMapContentLetter.webp"
+    },
+    "reviewAt": [
+      "G2_12"
+    ],
+    "questName": "Tradition’s Toll",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "2-map-deshar-watchful-twins",
+    "act": 2,
+    "zone": "Deshar",
+    "name": "Watchful Twins",
+    "priority": "Side Activity",
+    "reward": "Djinn Barya",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Defeat both rare vultures at the Forgotten Corpses. The last one drops a Djinn Barya.",
+    "marker": {
+      "match": "objective",
+      "objective": "Watchful Twins",
+      "area": "Deshar",
+      "file": "WorldMapContentRareMonsterSanctum.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Deshar"
+    ]
+  },
+  {
+    "id": "2-map-deshar-the-forgotten-hollow",
+    "act": 2,
+    "zone": "Deshar",
+    "name": "The Forgotten Hollow",
+    "priority": "Skippable",
+    "reward": "Artificer’s Orb",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Loot the body called The Unremembered near the start of Deshar.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Forgotten Hollow",
+      "area": "Deshar",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Deshar"
+    ]
+  },
+  {
+    "id": "2-map-path-of-mourning-shifting-vases",
+    "act": 2,
+    "zone": "Path of Mourning",
+    "name": "Shifting Vases",
+    "priority": "Skippable",
+    "reward": "Uncut gem",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the Hushed Urn among the pots and gold. Watch for the Urnwalker ambush. Reports differ on the gem type.",
+    "marker": {
+      "match": "objective",
+      "objective": "Shifting Vases",
+      "area": "Path of Mourning",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Path_of_Mourning",
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/"
+    ]
+  },
+  {
+    "id": "2-sisters-of-garukhan",
+    "act": 2,
+    "zone": "The Spires of Deshar",
+    "name": "Sisters of Garukhan",
+    "priority": "Permanent",
+    "reward": "+10% Lightning Resistance",
+    "rewards": {
+      "resistance": 10
+    },
+    "guide": "Look for the Sisters of Garukhan shrine on a side path. Interact with it to receive the bonus.",
+    "marker": {
+      "match": "objective",
+      "objective": "Sisters of Garukhan",
+      "area": "The Spires of Deshar",
+      "file": "WorldMapContentLightningShrine.webp"
+    },
+    "reviewAt": [
+      "G2_12"
+    ],
+    "questName": "Sisters of Garukhan",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "2-map-the-spires-of-deshar-tor-gul-the-defiler",
+    "act": 2,
+    "zone": "The Spires of Deshar",
+    "name": "Tor Gul, the Defiler",
+    "priority": "Main Story",
+    "reward": "Level 8 Uncut Skill Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Defeat Tor Gul at the Defiled Spire for the gem and continue toward the Dreadnought.",
+    "marker": {
+      "match": "objective",
+      "objective": "Tor Gul, the Defiler",
+      "area": "The Spires of Deshar",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Trail of Corruption",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Faridun Impaler"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Spires_of_Deshar",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-map-the-spires-of-deshar-locust-master-of-lelag-leng",
+    "act": 2,
+    "zone": "The Spires of Deshar",
+    "name": "Locust Master of Lelag Leng",
+    "priority": "Side Activity",
+    "reward": "Faridun Corpse Strider recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat the Locust Master among his creations in the Spires of Deshar.",
+    "marker": {
+      "match": "objective",
+      "objective": "Locust Master of Lelag Leng",
+      "area": "The Spires of Deshar",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Faridun Corpse Strider"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-map-mawdun-quarry-faridun-war-cache",
+    "act": 2,
+    "zone": "Mawdun Quarry",
+    "name": "Faridun War Cache",
+    "priority": "Skippable",
+    "reward": "Artificer’s Orb",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Cross the bridge and open the Faridun War Cache for the orb.",
+    "marker": {
+      "match": "objective",
+      "objective": "Faridun War Cache",
+      "area": "Mawdun Quarry",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/"
+    ]
+  },
+  {
+    "id": "2-map-mawdun-quarry-rashida-the-punisher",
+    "act": 2,
+    "zone": "Mawdun Quarry",
+    "name": "Rashida, the Punisher",
+    "priority": "Side Activity",
+    "reward": "Drudge Osseodon recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat Rashida to make the quarry beasts available for recruitment.",
+    "marker": {
+      "match": "objective",
+      "objective": "Rashida, the Punisher",
+      "area": "Mawdun Quarry",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Drudge Osseodon"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-map-mawdun-mine-rudja-dread-engineer",
+    "act": 2,
+    "zone": "Mawdun Mine",
+    "name": "Rudja, Dread Engineer",
+    "priority": "Main Story",
+    "reward": "Level 6 Uncut Skill Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Defeat Rudja in the Munitions Bunker for the skill gem and rescue the defector.",
+    "marker": {
+      "match": "objective",
+      "objective": "Rudja, Dread Engineer",
+      "area": "Mawdun Mine",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Trail of Corruption",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Faridun Spearwoman",
+      "Faridun Heavy Infantry"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Mawdun_Mine",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-map-mawdun-mine-essence",
+    "act": 2,
+    "zone": "Mawdun Mine",
+    "name": "Essence",
+    "priority": "Skippable",
+    "reward": "Lesser Essence of Insulation",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Release the crystal-bound monster in Mawdun Mine and defeat it for the essence.",
+    "marker": {
+      "match": "objective",
+      "objective": "Essence",
+      "area": "Mawdun Mine",
+      "file": "WorldMapEssence.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/"
+    ]
+  },
+  {
+    "id": "2-map-mawdun-mine-entombed-acolyte",
+    "act": 2,
+    "zone": "Mawdun Mine",
+    "name": "Entombed Acolyte",
+    "priority": "Side Activity",
+    "reward": "Winged Horror recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Investigate the entombed acolyte and the Blood Basin in Mawdun Mine.",
+    "marker": {
+      "match": "objective",
+      "objective": "Entombed Acolyte",
+      "area": "Mawdun Mine",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Winged Horror"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ],
+    "league": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "2-the-trail-of-corruption",
+    "act": 2,
+    "zone": "Dreadnought",
+    "name": "Jamanra, the Abomination",
+    "priority": "Main Story",
+    "reward": "Passage to Act 3",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Use the Horn of the Vastiri to clear the storm before boarding. Defeat Jamanra on the Dreadnought to reach Act 3. The Level 7 gem belongs to the earlier gates encounter.",
+    "marker": {
+      "match": "objective",
+      "objective": "Jamanra, the Abomination",
+      "area": "Dreadnought",
+      "file": "WorldMapContentActBoss.webp"
+    },
+    "questName": "The Trail of Corruption",
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Faridun Swordsman",
+      "Faridun Butcher"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "2-ascent-to-power",
+    "act": 2,
+    "zone": "Trial of the Sekhemas",
+    "name": "Trial of Ascendancy",
+    "priority": "Permanent",
+    "reward": "Ascendancy points + first-kill Spirit Gem",
+    "rewards": {
+      "ascendancy": true,
+      "item": true
+    },
+    "guide": "Rattlecage drops an Uncut Spirit Gem on the first kill. Finish the trial and use the altar to claim two Ascendancy points if eligible. Repeating the same difficulty does not grant more points.",
+    "marker": {
+      "match": "objective",
+      "objective": "Trial of Ascendancy",
+      "area": "Trial of the Sekhemas",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "reviewAt": [
+      "G2_12"
+    ],
+    "questName": "Ascent to Power",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/",
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "3-map-sandswept-marsh-rootdredge",
+    "act": 3,
+    "zone": "Sandswept Marsh",
+    "name": "Rootdredge",
+    "priority": "Side Activity",
+    "reward": "Level 9 Uncut Skill Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Kill Rootdredge at the Foul Ritual for the skill gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Rootdredge",
+      "area": "Sandswept Marsh",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Skeleton Spriggan",
+      "Azak Shaman"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Sandswept_Marsh",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-map-sandswept-marsh-hanging-tree",
+    "act": 3,
+    "zone": "Sandswept Marsh",
+    "name": "Hanging Tree",
+    "priority": "Skippable",
+    "reward": "Magic ring",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Loot the corpse beside the Hanging Tree for a magic ring.",
+    "marker": {
+      "match": "objective",
+      "objective": "Hanging Tree",
+      "area": "Sandswept Marsh",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Sandswept_Marsh"
+    ]
+  },
+  {
+    "id": "3-orok-campfire",
+    "act": 3,
+    "zone": "Sandswept Marsh",
+    "name": "Orok Campfire",
+    "priority": "Skippable",
+    "reward": "Lesser Jeweller’s Orb",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Clear the camp and open the basket for a Lesser Jeweller’s Orb on your first visit.",
+    "marker": {
+      "match": "objective",
+      "objective": "Orok Campfire",
+      "area": "Sandswept Marsh",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "questName": "Orok Campfire",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Sandswept_Marsh"
+    ]
+  },
+  {
+    "id": "3-map-infested-barrens-troubled-camp",
+    "act": 3,
+    "zone": "Infested Barrens",
+    "name": "Troubled Camp",
+    "priority": "Side Activity",
+    "reward": "Rare boots + weapon vendor",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Rescue Sebastian Carroway and open the camp chest for rare boots. Sebastian sells weapons.",
+    "marker": {
+      "match": "objective",
+      "objective": "Troubled Camp",
+      "area": "Infested Barrens",
+      "file": "WorldMapContentCamp.webp"
+    },
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-map-infested-barrens-vaal-beacon",
+    "act": 3,
+    "zone": "Infested Barrens",
+    "name": "Vaal Beacon",
+    "priority": "Side Activity",
+    "reward": "Vaal Temple access · one of six beacons",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Charge the beacon by defeating nearby monsters, then activate it. Complete all six beacons to reach the Vaal Ruins and build a Temple.",
+    "marker": {
+      "match": "objective",
+      "objective": "Vaal Beacon",
+      "area": "Infested Barrens",
+      "file": "WorldMapContentIncursion.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ancient_Beacons"
+    ]
+  },
+  {
+    "id": "3-map-infested-barrens-ant-s-nest",
+    "act": 3,
+    "zone": "Infested Barrens",
+    "name": "Ant's Nest",
+    "priority": "Side Activity",
+    "reward": "Hedge Knight recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Clear the Ant’s Nest and speak to the grieving knight.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ant's Nest",
+      "area": "Infested Barrens",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Hedge Knight"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-map-the-matlan-waterways-canal-lever",
+    "act": 3,
+    "zone": "The Matlan Waterways",
+    "name": "Canal Lever",
+    "priority": "Main Story",
+    "reward": "Access to the Drowned City",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Follow the canal mechanisms to the final lever. Drain the waterways to reach the Drowned City.",
+    "marker": {
+      "match": "objective",
+      "objective": "Canal Lever",
+      "area": "The Matlan Waterways",
+      "file": "WorldMapContentWaterwaysMechanism.webp"
+    },
+    "questName": "Legacy of the Vaal",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Matlan_Waterways"
+    ]
+  },
+  {
+    "id": "3-map-the-matlan-waterways-narag-s-hut",
+    "act": 3,
+    "zone": "The Matlan Waterways",
+    "name": "Narag's Hut",
+    "priority": "Side Activity",
+    "reward": "Gargantuan Life and Mana Flasks",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Defeat the shaman in the hut for a Gargantuan Life Flask, a Gargantuan Mana Flask and a random rare item.",
+    "marker": {
+      "match": "objective",
+      "objective": "Narag's Hut",
+      "area": "The Matlan Waterways",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Azak Shaman"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/The_Matlan_Waterways",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-map-the-matlan-waterways-vaal-beacon",
+    "act": 3,
+    "zone": "The Matlan Waterways",
+    "name": "Vaal Beacon",
+    "priority": "Side Activity",
+    "reward": "Vaal Temple access · one of six beacons",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Charge the beacon by defeating nearby monsters, then activate it. Complete all six beacons to reach the Vaal Ruins and build a Temple.",
+    "marker": {
+      "match": "objective",
+      "objective": "Vaal Beacon",
+      "area": "The Matlan Waterways",
+      "file": "WorldMapContentIncursion.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ancient_Beacons"
+    ]
+  },
+  {
+    "id": "3-map-the-matlan-waterways-grave-findings",
+    "act": 3,
+    "zone": "The Matlan Waterways",
+    "name": "Grave Findings",
+    "priority": "Side Activity",
+    "reward": "Rare belt choice",
+    "rewards": {
+      "encounter": true,
+      "item": true,
+      "choice": true
+    },
+    "guide": "Inspect the Ravaged Corpse at the Jungle Grave and speak to Servi. Choose a Rawhide Belt or a Linen Belt.",
+    "marker": {
+      "match": "objective",
+      "objective": "Grave Findings",
+      "area": "The Matlan Waterways",
+      "file": "WorldMapContentFinalRest.webp"
+    },
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://poe2db.tw/us/Act_3",
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "3-mighty-silverfist",
+    "act": 3,
+    "zone": "Jungle Ruins",
+    "name": "Mighty Silverfist",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points + skill gem",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2,
+      "item": true
+    },
+    "guide": "Defeat Mighty Silverfist at the temple ruins. Collect the Level 9 Uncut Skill Gem and read the Book of Specialisation for two points.",
+    "marker": {
+      "match": "objective",
+      "objective": "Mighty Silverfist",
+      "area": "Jungle Ruins",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G3_16",
+      "G3_17"
+    ],
+    "questName": "Mighty Silverfist",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Quadrilla",
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Jungle_Ruins",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-map-jungle-ruins-troubled-camp",
+    "act": 3,
+    "zone": "Jungle Ruins",
+    "name": "Troubled Camp",
+    "priority": "Side Activity",
+    "reward": "Rare gloves + armour vendor",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Save Gwendolyn Albright and check the camp chest for rare gloves. Gwendolyn sells armour.",
+    "marker": {
+      "match": "objective",
+      "objective": "Troubled Camp",
+      "area": "Jungle Ruins",
+      "file": "WorldMapContentCamp.webp"
+    },
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-map-jungle-ruins-vaal-beacon",
+    "act": 3,
+    "zone": "Jungle Ruins",
+    "name": "Vaal Beacon",
+    "priority": "Side Activity",
+    "reward": "Vaal Temple access · one of six beacons",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Charge the beacon by defeating nearby monsters, then activate it. Complete all six beacons to reach the Vaal Ruins and build a Temple.",
+    "marker": {
+      "match": "objective",
+      "objective": "Vaal Beacon",
+      "area": "Jungle Ruins",
+      "file": "WorldMapContentIncursion.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ancient_Beacons"
+    ]
+  },
+  {
+    "id": "3-the-slithering-dead",
+    "act": 3,
+    "zone": "The Venom Crypts",
+    "name": "Venom Draught",
+    "priority": "Permanent",
+    "reward": "Permanent draught choice + Artificer’s Orb",
+    "rewards": {
+      "choice": true,
+      "item": true
+    },
+    "guide": "Search the corpse in the Den of the Serpent Priestess for Corpse-snake Venom. Return the venom to Servi for an Artificer’s Orb and one draught. Drink Stone for 25% increased stun threshold, Veil for 30% increased elemental ailment threshold or Clarity for 25% increased mana regeneration rate.",
+    "marker": {
+      "match": "objective",
+      "objective": "Venom Draught",
+      "area": "The Venom Crypts",
+      "file": "WorldMapContentSnakePotionBlue.webp"
+    },
+    "reviewAt": [
+      "G3_16",
+      "G3_17"
+    ],
+    "questName": "The Slithering Dead",
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "3-map-the-venom-crypts-abyss",
+    "act": 3,
+    "zone": "The Venom Crypts",
+    "name": "Abyss",
+    "priority": "Skippable",
+    "reward": "Abyss chest · variable loot",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Follow the fissures and clear the enemies to open the Abyss chest. Its contents vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Abyss",
+      "area": "The Venom Crypts",
+      "file": "WorldMapContentAbyssChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Venom_Crypts"
+    ]
+  },
+  {
+    "id": "3-map-the-venom-crypts-vaal-beacon",
+    "act": 3,
+    "zone": "The Venom Crypts",
+    "name": "Vaal Beacon",
+    "priority": "Side Activity",
+    "reward": "Vaal Temple access · one of six beacons",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Charge the beacon by defeating nearby monsters, then activate it. Complete all six beacons to reach the Vaal Ruins and build a Temple.",
+    "marker": {
+      "match": "objective",
+      "objective": "Vaal Beacon",
+      "area": "The Venom Crypts",
+      "file": "WorldMapContentIncursion.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ancient_Beacons"
+    ]
+  },
+  {
+    "id": "3-map-chimeral-wetlands-xyclucian-the-chimera",
+    "act": 3,
+    "zone": "Chimeral Wetlands",
+    "name": "Xyclucian, the Chimera",
+    "priority": "Main Story",
+    "reward": "Uncut Skill Gem + trial key",
+    "rewards": {
+      "story": true,
+      "unlock": true,
+      "item": true
+    },
+    "guide": "Defeat the Chimera for a Level 9 Uncut Skill Gem and the Chimeral Inscribed Ultimatum. Continue into the Machinarium or use the key at the Trial of Chaos.",
+    "marker": {
+      "match": "objective",
+      "objective": "Xyclucian, the Chimera",
+      "area": "Chimeral Wetlands",
+      "file": "WorldMapContentBossUltimatum.webp"
+    },
+    "prerequisite": true,
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Chimeral_Wetlands",
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "3-map-chimeral-wetlands-ravaged-camp",
+    "act": 3,
+    "zone": "Chimeral Wetlands",
+    "name": "Ravaged Camp",
+    "priority": "Skippable",
+    "reward": "Rare item + trial location",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Search the camp chests for a rare item. Inspect the journal to reveal the Temple of Chaos on the minimap.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ravaged Camp",
+      "area": "Chimeral Wetlands",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Chimeral_Wetlands"
+    ]
+  },
+  {
+    "id": "3-map-chimeral-wetlands-toxic-bloom",
+    "act": 3,
+    "zone": "Chimeral Wetlands",
+    "name": "Toxic Bloom",
+    "priority": "Side Activity",
+    "reward": "Magic amulet",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Kill the Noxious Behemoth among the poisonous flowers for a magic amulet.",
+    "marker": {
+      "match": "objective",
+      "objective": "Toxic Bloom",
+      "area": "Chimeral Wetlands",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Chimeral_Wetlands"
+    ]
+  },
+  {
+    "id": "3-map-chimeral-wetlands-vaal-beacon",
+    "act": 3,
+    "zone": "Chimeral Wetlands",
+    "name": "Vaal Beacon",
+    "priority": "Side Activity",
+    "reward": "Vaal Temple access · one of six beacons",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Charge the beacon by defeating nearby monsters, then activate it. Complete all six beacons to reach the Vaal Ruins and build a Temple.",
+    "marker": {
+      "match": "objective",
+      "objective": "Vaal Beacon",
+      "area": "Chimeral Wetlands",
+      "file": "WorldMapContentIncursion.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ancient_Beacons"
+    ]
+  },
+  {
+    "id": "3-map-chimeral-wetlands-ritual-of-the-lost",
+    "act": 3,
+    "zone": "Chimeral Wetlands",
+    "name": "Ritual of the Lost",
+    "priority": "Side Activity",
+    "reward": "Army recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat the cultists at the ritual site to unlock recruits.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ritual of the Lost",
+      "area": "Chimeral Wetlands",
+      "file": "WorldMapContentRitualPurple.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Cultist Archer",
+      "Cultist Witch"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-blackjaw-the-remnant",
+    "act": 3,
+    "zone": "Jiquani's Machinarium",
+    "name": "Blackjaw, the Remnant",
+    "priority": "Permanent",
+    "reward": "+10% Fire Resistance",
+    "rewards": {
+      "resistance": 10,
+      "item": true
+    },
+    "guide": "Defeat Blackjaw and use the Flame Core to gain 10% Fire Resistance.",
+    "marker": {
+      "match": "objective",
+      "objective": "Blackjaw, the Remnant",
+      "area": "Jiquani's Machinarium",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G3_16",
+      "G3_17"
+    ],
+    "questName": "Blackjaw, the Remnant",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "3-map-jiquani-s-sanctum-zicoatl-warden-of-the-core",
+    "act": 3,
+    "zone": "Jiquani's Sanctum",
+    "name": "Zicoatl, Warden of the Core",
+    "priority": "Main Story",
+    "reward": "Large Soul Core",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Activate the generators and defeat Zicoatl. Take the Large Soul Core to the Matlan Waterways.",
+    "marker": {
+      "match": "objective",
+      "objective": "Zicoatl, Warden of the Core",
+      "area": "Jiquani's Sanctum",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Legacy of the Vaal",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Jiquani%27s_Sanctum"
+    ]
+  },
+  {
+    "id": "3-map-jiquani-s-sanctum-paquate-s-mechanism",
+    "act": 3,
+    "zone": "Jiquani's Sanctum",
+    "name": "Paquate's Mechanism",
+    "priority": "Side Activity",
+    "reward": "One item corruption",
+    "rewards": {
+      "crafting": true
+    },
+    "guide": "Paquate’s Mechanism corrupts an item like a Vaal Orb. The outcome is random and irreversible.",
+    "marker": {
+      "match": "objective",
+      "objective": "Paquate's Mechanism",
+      "area": "Jiquani's Sanctum",
+      "file": "WorldMapContentCorruptionAltar.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Jiquani%27s_Sanctum"
+    ]
+  },
+  {
+    "id": "3-map-jiquani-s-sanctum-vaal-beacon",
+    "act": 3,
+    "zone": "Jiquani's Sanctum",
+    "name": "Vaal Beacon",
+    "priority": "Side Activity",
+    "reward": "Vaal Temple access · one of six beacons",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Charge the beacon by defeating nearby monsters, then activate it. Complete all six beacons to reach the Vaal Ruins and build a Temple.",
+    "marker": {
+      "match": "objective",
+      "objective": "Vaal Beacon",
+      "area": "Jiquani's Sanctum",
+      "file": "WorldMapContentIncursion.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ancient_Beacons"
+    ]
+  },
+  {
+    "id": "3-map-jiquani-s-sanctum-colossus-of-corruption",
+    "act": 3,
+    "zone": "Jiquani's Sanctum",
+    "name": "Colossus of Corruption",
+    "priority": "Side Activity",
+    "reward": "Azak Throatcutter recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat the Colossus to make Azak troops available for recruitment.",
+    "marker": {
+      "match": "objective",
+      "objective": "Colossus of Corruption",
+      "area": "Jiquani's Sanctum",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Azak Throatcutter"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-tribal-vengeance",
+    "act": 3,
+    "zone": "The Azak Bog",
+    "name": "Ignagduk, the Bog Witch",
+    "priority": "Permanent",
+    "reward": "+30 Spirit + Spirit Gem + charm",
+    "rewards": {
+      "spirit": 30,
+      "item": true,
+      "choice": true
+    },
+    "guide": "Use the Gemrot Skull for 30 permanent Spirit and collect the Level 10 Uncut Spirit Gem. Bring Ignagduk’s Ghastly Spear to Servi for a choice of charm.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ignagduk, the Bog Witch",
+      "area": "The Azak Bog",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G3_16",
+      "G3_17"
+    ],
+    "questName": "Tribal Vengeance",
+    "rewardType": "choice",
+    "leagueRecruits": [
+      "Azak Shaman",
+      "Azak Mauler"
+    ],
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/",
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "3-find-molten-vault",
+    "act": 3,
+    "zone": "The Drowned City",
+    "name": "Find Molten Vault",
+    "travel": true,
+    "priority": "Unlock",
+    "reward": "Access to the Molten Vault",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Find the entrance to the Molten Vault in the Drowned City. Enter the vault to complete this step. Defeating Mektul is a separate objective.",
+    "marker": {
+      "match": "category",
+      "file": "WorldMapContentQuestionMarkUpgrade.webp"
+    },
+    "rewardType": "progress"
+  },
+  {
+    "id": "3-treasures-of-utzaal",
+    "act": 3,
+    "zone": "The Molten Vault",
+    "name": "Mektul, the Forgemaster",
+    "priority": "Unlock",
+    "reward": "Reforging Bench + gem, orb and gold",
+    "rewards": {
+      "unlock": true,
+      "item": true
+    },
+    "guide": "Return the Hammer of Kamasa to Oswald after defeating Mektul. Unlock the Forgemaster’s Bench (Reforging Bench) and collect a Level 11 Uncut Skill Gem, an Artificer’s Orb and 1,000 gold.",
+    "marker": {
+      "match": "objective",
+      "objective": "Mektul, the Forgemaster",
+      "area": "The Molten Vault",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Treasures of Utzaal",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Treasures_of_Utzaal"
+    ]
+  },
+  {
+    "id": "3-map-the-molten-vault-molten-flow",
+    "act": 3,
+    "zone": "The Molten Vault",
+    "name": "Molten Flow",
+    "priority": "Skippable",
+    "reward": "Treasure across the lava",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Cool the lava and cross to the treasure. Cooled Bridge is the updated name for this same objective.",
+    "marker": {
+      "match": "objective",
+      "objective": "Molten Flow",
+      "area": "The Molten Vault",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Molten_Vault"
+    ]
+  },
+  {
+    "id": "3-map-the-molten-vault-cooled-bridge",
+    "act": 3,
+    "zone": "The Molten Vault",
+    "name": "Cooled Bridge",
+    "priority": "Skippable",
+    "reward": "Shared objective · Molten Flow",
+    "rewards": {
+      "item": true
+    },
+    "guide": "This is the updated map label for Molten Flow. Both labels share one completion.",
+    "marker": {
+      "match": "objective",
+      "objective": "Cooled Bridge",
+      "area": "The Molten Vault",
+      "file": "WorldMapContentChestDone.webp"
+    },
+    "completionOf": "3-map-the-molten-vault-molten-flow",
+    "rewardType": "shared",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Molten_Vault"
+    ]
+  },
+  {
+    "id": "3-the-trials-of-chaos",
+    "act": 3,
+    "zone": "The Trial of Chaos",
+    "name": "Ultimatum",
+    "priority": "Permanent",
+    "reward": "2 Ascendancy points if eligible",
+    "rewards": {
+      "ascendancy": true,
+      "item": true
+    },
+    "guide": "This checklist counts any two unlocked or spent Ascendancy points, including points from Sekhemas. To run the Trial of Chaos, use an eligible Inscribed Ultimatum and visit the altar after the trials.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ultimatum",
+      "area": "The Trial of Chaos",
+      "file": "WorldMapContentUltimatum.webp"
+    },
+    "reviewAt": [
+      "G3_16",
+      "G3_17"
+    ],
+    "questName": "The Trials of Chaos",
+    "alternateZone": "The Temple of Chaos",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "3-map-apex-of-filth-the-queen-of-filth",
+    "act": 3,
+    "zone": "Apex of Filth",
+    "name": "The Queen of Filth",
+    "priority": "Main Story",
+    "reward": "Temple Door Idol",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat the Queen and bring the Temple Door Idol to Alva.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Queen of Filth",
+      "area": "Apex of Filth",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Legacy of the Vaal",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Apex_of_Filth"
+    ]
+  },
+  {
+    "id": "3-map-apex-of-filth-bubbling-respite",
+    "act": 3,
+    "zone": "Apex of Filth",
+    "name": "Bubbling Respite",
+    "priority": "Side Activity",
+    "reward": "Gargantuan Life and Mana Flasks",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Gather the red, green and blue mushrooms and put them in the Cauldron Keeper’s pot to receive a Gargantuan Life Flask and a Gargantuan Mana Flask.",
+    "marker": {
+      "match": "objective",
+      "objective": "Bubbling Respite",
+      "area": "Apex of Filth",
+      "file": "WorldMapContentCamp.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Act_3"
+    ]
+  },
+  {
+    "id": "3-map-apex-of-filth-gnawing-alcove",
+    "act": 3,
+    "zone": "Apex of Filth",
+    "name": "Gnawing Alcove",
+    "priority": "Side Activity",
+    "reward": "Blood Basin encounter",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Investigate the blood ritual in the alcove at the Apex of Filth.",
+    "marker": {
+      "match": "objective",
+      "objective": "Gnawing Alcove",
+      "area": "Apex of Filth",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Apex_of_Filth"
+    ],
+    "league": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "3-map-temple-of-kopec-ketzuli-high-priest-of-the-sun",
+    "act": 3,
+    "zone": "Temple of Kopec",
+    "name": "Ketzuli, High Priest of the Sun",
+    "priority": "Main Story",
+    "reward": "Level 11 Uncut Skill Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Defeat Ketzuli at the Altar of the Sun for the gem, then complete the ritual to reach the elevator.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ketzuli, High Priest of the Sun",
+      "area": "Temple of Kopec",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Legacy of the Vaal",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Temple_of_Kopec"
+    ]
+  },
+  {
+    "id": "3-map-utzaal-viper-napuatzi",
+    "act": 3,
+    "zone": "Utzaal",
+    "name": "Viper Napuatzi",
+    "priority": "Main Story",
+    "reward": "Level 11 Skill Gem + Level 3 Support Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Defeat Viper Napuatzi at the blockade for an Uncut Skill Gem and an Uncut Support Gem. Rescue Alva and continue to Aggorat.",
+    "marker": {
+      "match": "objective",
+      "objective": "Viper Napuatzi",
+      "area": "Utzaal",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Legacy of the Vaal",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Utzaal"
+    ]
+  },
+  {
+    "id": "3-map-utzaal-chaos-statue",
+    "act": 3,
+    "zone": "Utzaal",
+    "name": "Chaos Statue",
+    "priority": "Side Activity",
+    "reward": "Trial of Chaos clue",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Inspect the statue for a lead on the Trial of Chaos. Ascendancy points come from the trial itself.",
+    "marker": {
+      "match": "objective",
+      "objective": "Chaos Statue",
+      "area": "Utzaal",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Utzaal"
+    ]
+  },
+  {
+    "id": "3-map-utzaal-peculiar-fortunes",
+    "act": 3,
+    "zone": "Utzaal",
+    "name": "Peculiar Fortunes",
+    "priority": "Skippable",
+    "reward": "3 idols to sell for gold",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Look for the Golden, Grand and Glorious Idols in Utzaal. Sell them to Oswald for gold.",
+    "marker": {
+      "match": "objective",
+      "objective": "Peculiar Fortunes",
+      "area": "Utzaal",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Utzaal"
+    ]
+  },
+  {
+    "id": "3-find-sacrificial-heart",
+    "act": 3,
+    "zone": "Utzaal",
+    "name": "Find the Sacrificial Heart",
+    "questName": "Blood Sacrifice",
+    "priority": "Unlock",
+    "questItem": true,
+    "reward": "Sacrificial Heart for Aggorat",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Kill monsters in Utzaal and pick up the Sacrificial Heart. If you reach Aggorat without it, monsters there can also drop it. Take the heart to the altar in Aggorat for Blood Sacrifice.",
+    "marker": {
+      "match": "related",
+      "area": "Aggorat",
+      "objective": "Blood Sacrifice",
+      "file": "WorldMapContentQuestionMarkUpgrade.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Act_3"
+    ]
+  },
+  {
+    "id": "3-sacrificial-heart",
+    "act": 3,
+    "zone": "Aggorat",
+    "name": "Blood Sacrifice",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Find the heart from monsters in Utzaal or Aggorat. Take the dagger by the altar in Aggorat and sacrifice the heart. These two points also grant two weapon-set allocations, not four independent passive points.",
+    "marker": {
+      "match": "objective",
+      "objective": "Blood Sacrifice",
+      "area": "Aggorat",
+      "file": "WorldMapContentQuestionMarkUpgrade.webp"
+    },
+    "reviewAt": [
+      "G3_17"
+    ],
+    "questName": "Sacrificial Heart",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Act_3"
+    ]
+  },
+  {
+    "id": "3-map-aggorat-peculiar-fortunes",
+    "act": 3,
+    "zone": "Aggorat",
+    "name": "Peculiar Fortunes",
+    "priority": "Skippable",
+    "reward": "3 idols to sell for gold",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Collect the Exquisite, Elegant and Exceptional Idols in Aggorat. Sell them to Oswald for gold.",
+    "marker": {
+      "match": "objective",
+      "objective": "Peculiar Fortunes",
+      "area": "Aggorat",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Aggorat"
+    ]
+  },
+  {
+    "id": "3-legacy-of-the-vaal",
+    "act": 3,
+    "zone": "The Black Chambers",
+    "name": "Doryani, Royal Thaumaturge",
+    "priority": "Main Story",
+    "reward": "Passage to Kingsmarch",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Drain the waterways, activate the gateway at the Ziggurat and travel into the past. Confront Doryani in the Black Chambers.",
+    "marker": {
+      "match": "objective",
+      "objective": "Doryani, Royal Thaumaturge",
+      "area": "The Black Chambers",
+      "file": "WorldMapContentActBoss.webp"
+    },
+    "questName": "Legacy of the Vaal",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Black_Chambers"
+    ]
+  },
+  {
+    "id": "4-the-blind-beast",
+    "act": 4,
+    "zone": "Isle of Kin",
+    "name": "The Blind Beast",
+    "priority": "Permanent",
+    "reward": "+10% Lightning Resistance + gem + rune",
+    "rewards": {
+      "resistance": 10,
+      "item": true,
+      "choice": true
+    },
+    "guide": "Drink the Sulphite Potion for permanent resistance. Collect the Level 12 Uncut Skill Gem and exchange the Blank Greater Rune with Dannig for a Greater Rune of your choice.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Blind Beast",
+      "area": "Isle of Kin",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "reviewAt": [
+      "G4_11_2"
+    ],
+    "questName": "The Blind Beast",
+    "rewardType": "choice",
+    "leagueRecruits": [
+      "Shaman Kin",
+      "Wardrum Kin"
+    ],
+    "rewardSources": [
+      "https://conquestcapped.com/guides/path-of-exile-2/tips-and-tricks/",
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-map-isle-of-kin-torn-map-piece",
+    "act": 4,
+    "zone": "Isle of Kin",
+    "name": "Torn Map Piece",
+    "priority": "Unlock",
+    "reward": "Map fragment for Plunder’s Point",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Collect the torn map piece. Bring the assembled map to Dannig and arrange passage to Plunder’s Point.",
+    "marker": {
+      "match": "objective",
+      "objective": "Torn Map Piece",
+      "area": "Isle of Kin",
+      "file": "WorldMapContentTreasureMapFragments1.webp"
+    },
+    "questName": "The Runeseeker",
+    "prerequisite": true,
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Runeseeker"
+    ]
+  },
+  {
+    "id": "4-map-isle-of-kin-doomed-mine",
+    "act": 4,
+    "zone": "Isle of Kin",
+    "name": "Doomed Mine",
+    "priority": "Skippable",
+    "reward": "Lesser Jeweller’s Orb",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the chest at the Fossilised Formation in the mine for a Lesser Jeweller’s Orb.",
+    "marker": {
+      "match": "objective",
+      "objective": "Doomed Mine",
+      "area": "Isle of Kin",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Act_4"
+    ]
+  },
+  {
+    "id": "4-map-isle-of-kin-beast-pen",
+    "act": 4,
+    "zone": "Isle of Kin",
+    "name": "Beast Pen",
+    "priority": "Side Activity",
+    "reward": "Level 4 Uncut Support Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Defeat Mimbok in the Beast Pen to collect the support gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Beast Pen",
+      "area": "Isle of Kin",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Subdued Behemoth"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Isle_of_Kin",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-land-of-the-kin",
+    "act": 4,
+    "zone": "Volcanic Warrens",
+    "name": "Krutog, Lord of Kin",
+    "priority": "Unlock",
+    "reward": "Progress toward the ancestral trial",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Defeat Krutog and check for Matiki. The captive can appear on another island. Speak to Matiki after the rescue to reach the Eye of Hinekora.",
+    "marker": {
+      "match": "objective",
+      "objective": "Krutog, Lord of Kin",
+      "area": "Volcanic Warrens",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Land of the Kin",
+    "prerequisite": true,
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ancestral Hornbearer",
+      "Feral Kin",
+      "Shaman Kin"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-map-volcanic-warrens-magma-twins",
+    "act": 4,
+    "zone": "Volcanic Warrens",
+    "name": "Magma Twins",
+    "priority": "Side Activity",
+    "reward": "Rare Ruby or Topaz Ring",
+    "rewards": {
+      "encounter": true,
+      "item": true,
+      "choice": true
+    },
+    "guide": "The last golem killed determines the ring. Kill Magmanore last for a Ruby Ring or Sulphirox last for a Topaz Ring.",
+    "marker": {
+      "match": "objective",
+      "objective": "Magma Twins",
+      "area": "Volcanic Warrens",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Volcanic_Warrens"
+    ]
+  },
+  {
+    "id": "4-map-kedge-bay-torn-map-piece",
+    "act": 4,
+    "zone": "Kedge Bay",
+    "name": "Torn Map Piece",
+    "priority": "Unlock",
+    "reward": "Map fragment for Plunder’s Point",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Collect the torn map piece. Bring the assembled map to Dannig and arrange passage to Plunder’s Point.",
+    "marker": {
+      "match": "objective",
+      "objective": "Torn Map Piece",
+      "area": "Kedge Bay",
+      "file": "WorldMapContentTreasureMapFragments2.webp"
+    },
+    "questName": "The Runeseeker",
+    "prerequisite": true,
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Runeseeker"
+    ]
+  },
+  {
+    "id": "4-map-kedge-bay-marooned-bathysphere",
+    "act": 4,
+    "zone": "Kedge Bay",
+    "name": "Marooned Bathysphere",
+    "priority": "Side Activity",
+    "reward": "Ezomyte Cleaver recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Investigate the marooned vessel and defeat the rare enemy for a recruitment opportunity.",
+    "marker": {
+      "match": "objective",
+      "objective": "Marooned Bathysphere",
+      "area": "Kedge Bay",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-dark-mists",
+    "act": 4,
+    "zone": "Journey's End",
+    "name": "Captain Hartlin",
+    "priority": "Unlock",
+    "reward": "Verisium Ingots → Verisium Spikes",
+    "rewards": {
+      "unlock": true,
+      "item": true
+    },
+    "guide": "Give Hartlin’s ingots to Dannig for spikes and return to Freya.",
+    "marker": {
+      "match": "objective",
+      "objective": "Captain Hartlin",
+      "area": "Journey's End",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Dark Mists",
+    "prerequisite": true,
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Dark_Mists"
+    ]
+  },
+  {
+    "id": "4-dark-mists-tome",
+    "act": 4,
+    "zone": "Journey's End",
+    "name": "Dark Mists",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points + Level 13 Uncut Skill Gem + 7,500 gold",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2,
+      "item": true
+    },
+    "guide": "Free Freya Hartlin, defeat Omniphobia, Fear Manifest and return to Tujen. Use the Mist-shrouded Tome to gain two passive points and two weapon-set allocations.",
+    "marker": {
+      "match": "related",
+      "area": "Journey's End",
+      "objective": "Dark Mists",
+      "file": "WorldMapContentQuestionMarkUpgrade.webp"
+    },
+    "questItem": true,
+    "questName": "Dark Mists",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Dark_Mists"
+    ]
+  },
+  {
+    "id": "4-tribal-medicine",
+    "act": 4,
+    "zone": "Whakapanu Island",
+    "name": "Great White One",
+    "priority": "Permanent",
+    "reward": "Choice of permanent defence bonus",
+    "rewards": {
+      "choice": true
+    },
+    "guide": "Bring the Shark Fin to Kaimana. Kaom’s Lesson gives 30% increased armour, evasion and energy shield. Rakiata’s Lesson applies 15% of armour to elemental damage, grants deflection equal to 12% of evasion and starts energy shield recharge 12% faster.",
+    "marker": {
+      "match": "objective",
+      "objective": "Great White One",
+      "area": "Whakapanu Island",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G4_11_2"
+    ],
+    "questName": "Tribal Medicine",
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "4-map-whakapanu-island-dread-crab",
+    "act": 4,
+    "zone": "Whakapanu Island",
+    "name": "Dread Crab",
+    "priority": "Side Activity",
+    "reward": "Level 4 Uncut Support Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Find Crabshell Cavern and defeat Clawcrunch for the support gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Dread Crab",
+      "area": "Whakapanu Island",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Whakapanu_Island"
+    ]
+  },
+  {
+    "id": "4-map-whakapanu-island-torn-map-piece",
+    "act": 4,
+    "zone": "Whakapanu Island",
+    "name": "Torn Map Piece",
+    "priority": "Unlock",
+    "reward": "Map fragment for Plunder’s Point",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Collect the torn map piece. Bring the assembled map to Dannig and arrange passage to Plunder’s Point.",
+    "marker": {
+      "match": "objective",
+      "objective": "Torn Map Piece",
+      "area": "Whakapanu Island",
+      "file": "WorldMapContentTreasureMapFragments3.webp"
+    },
+    "questName": "The Runeseeker",
+    "prerequisite": true,
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Runeseeker"
+    ]
+  },
+  {
+    "id": "4-whakapanu-island",
+    "act": 4,
+    "zone": "Singing Caverns",
+    "name": "Diamora, Song of Death",
+    "priority": "Skippable",
+    "reward": "2 Level 12 Uncut Skill Gems",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Defeat Diamora and complete the Whakapanu Island quest to collect two Level 12 Uncut Skill Gems.",
+    "marker": {
+      "match": "objective",
+      "objective": "Diamora, Song of Death",
+      "area": "Singing Caverns",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Whakapanu Island",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Spearfisher"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-siren-pearl",
+    "act": 4,
+    "zone": "Singing Caverns",
+    "name": "Beckoning Clam",
+    "priority": "Skippable",
+    "reward": "Rare Pearlescent Amulet",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Interact with the clam, survive the ambush and take the Humming Pearl to Rog in Kingsmarch for the amulet.",
+    "marker": {
+      "match": "objective",
+      "objective": "Beckoning Clam",
+      "area": "Singing Caverns",
+      "file": "WorldMapContentChest.webp"
+    },
+    "questName": "Siren Pearl",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Singing_Caverns",
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "4-hostile-takeover",
+    "act": 4,
+    "zone": "Singing Caverns",
+    "name": "Shoreline Hideout",
+    "priority": "Unlock",
+    "reward": "Shoreline Hideout",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Speak to Ange and clear the Shoreline Hideout to claim it.",
+    "marker": {
+      "match": "objective",
+      "objective": "Shoreline Hideout",
+      "area": "Singing Caverns",
+      "file": "WorldMapContentCamp.webp"
+    },
+    "questName": "Hostile Takeover",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Singing_Caverns"
+    ]
+  },
+  {
+    "id": "4-navali-s-rest",
+    "act": 4,
+    "zone": "Eye of Hinekora",
+    "name": "Navali's Rest",
+    "priority": "Permanent",
+    "reward": "+5% Maximum Mana",
+    "rewards": {
+      "mana": 5
+    },
+    "guide": "Find the Silent Hall on the way to the Halls of the Dead and pay your respects.",
+    "marker": {
+      "match": "objective",
+      "objective": "Navali's Rest",
+      "area": "Eye of Hinekora",
+      "file": "WorldMapContentQuestionMarkUpgrade.webp"
+    },
+    "reviewAt": [
+      "G4_11_2"
+    ],
+    "questName": "Navali’s Rest",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "4-trial-of-the-ancestors",
+    "act": 4,
+    "zone": "Halls of the Dead",
+    "name": "Yama The White",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Defeat Yama, speak to Hinekora and claim the tattoo. The same two points support weapon specialisation.",
+    "marker": {
+      "match": "objective",
+      "objective": "Yama The White",
+      "area": "Halls of the Dead",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "reviewAt": [],
+    "questName": "Trial of the Ancestors",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "4-map-halls-of-the-dead-ancestral-tattoos",
+    "act": 4,
+    "zone": "Halls of the Dead",
+    "name": "Ancestral Tattoos",
+    "priority": "Permanent",
+    "reward": "3 choices of +5 attribute or +5% resistance",
+    "rewards": {
+      "choice": true
+    },
+    "guide": "Choose once per test. Tawhoa offers Dexterity or lightning resistance, Tasalio offers Intelligence or cold resistance, and Ngamahu offers Strength or fire resistance. Each tattoo grants +5 to the attribute or +5% resistance.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ancestral Tattoos",
+      "area": "Halls of the Dead",
+      "file": "WorldMapContentBag.webp"
+    },
+    "reviewAt": [
+      "G4_11_2"
+    ],
+    "legacyTests": [
+      "4-ngamahu-s-test",
+      "4-tawhoa-s-test",
+      "4-tasalio-s-test"
+    ],
+    "rewardType": "choice",
+    "leagueRecruits": [
+      "Ancestral Channeler"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-map-abandoned-prison-the-armoury",
+    "act": 4,
+    "zone": "Abandoned Prison",
+    "name": "The Armoury",
+    "priority": "Skippable",
+    "reward": "Weapon chests",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Use the lever to enter the locked armoury and loot the Riot Armaments. Weapon types vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Armoury",
+      "area": "Abandoned Prison",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Abandoned_Prison"
+    ]
+  },
+  {
+    "id": "4-map-abandoned-prison-forgotten-cells",
+    "act": 4,
+    "zone": "Abandoned Prison",
+    "name": "Forgotten Cells",
+    "priority": "Skippable",
+    "reward": "Cell ambush",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Pull the lever to open the cells and release a wave of prisoners. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Forgotten Cells",
+      "area": "Abandoned Prison",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Abandoned_Prison"
+    ]
+  },
+  {
+    "id": "4-map-abandoned-prison-veron-eternal-vivisector",
+    "act": 4,
+    "zone": "Abandoned Prison",
+    "name": "Veron, Eternal Vivisector",
+    "priority": "Side Activity",
+    "reward": "Ezomyte Cleaver recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat Veron in the prison to unlock the recruitment opportunity.",
+    "marker": {
+      "match": "objective",
+      "objective": "Veron, Eternal Vivisector",
+      "area": "Abandoned Prison",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-goddess-of-justice",
+    "act": 4,
+    "zone": "Abandoned Prison",
+    "name": "Goddess of Justice",
+    "priority": "Permanent",
+    "reward": "+30% Life or Mana recovery from flasks",
+    "rewards": {
+      "choice": true
+    },
+    "guide": "First, kill monsters to find the Chapel Key. Interact with the statue and choose life or mana recovery from flasks. Revisit the statue to switch.",
+    "marker": {
+      "match": "objective",
+      "objective": "Goddess of Justice",
+      "area": "Abandoned Prison",
+      "file": "WorldMapContentGoddessOfJusticeLeftActive.webp"
+    },
+    "reviewAt": [
+      "G4_11_2"
+    ],
+    "questName": "Goddess of Justice",
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "4-abandoned-prison",
+    "act": 4,
+    "zone": "Solitary Confinement",
+    "name": "The Prisoner",
+    "priority": "Skippable",
+    "reward": "Amulet choice + Level 12 Uncut Skill Gem",
+    "rewards": {
+      "item": true,
+      "choice": true
+    },
+    "guide": "Defeat the Prisoner to complete Abandoned Prison. Choose an Amber, Jade or Lapis Amulet and collect the skill gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Prisoner",
+      "area": "Solitary Confinement",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Abandoned Prison",
+    "rewardType": "choice",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "4-map-solitary-confinement-ichor-of-isolation",
+    "act": 4,
+    "zone": "Solitary Confinement",
+    "name": "Ichor of Isolation",
+    "priority": "Side Activity",
+    "reward": "Spined Necromancer recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Complete the blood ritual in Solitary Confinement to recruit Spined Necromancers.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ichor of Isolation",
+      "area": "Solitary Confinement",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Spined Necromancer"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ],
+    "league": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "4-shrike-island",
+    "act": 4,
+    "zone": "Shrike Island",
+    "name": "Scourge of the Skies",
+    "priority": "Main Story",
+    "reward": "Ring choice + Level 12 Uncut Skill Gem",
+    "rewards": {
+      "item": true,
+      "story": true,
+      "choice": true
+    },
+    "guide": "Defeat the Scourge of the Skies. The Shrike Island quest offers a Ruby, Sapphire, Topaz or Amethyst Ring plus the skill gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Scourge of the Skies",
+      "area": "Shrike Island",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Shrike Island",
+    "rewardType": "choice",
+    "leagueRecruits": [
+      "Tasalio Trawler"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-map-shrike-island-torn-map-piece",
+    "act": 4,
+    "zone": "Shrike Island",
+    "name": "Torn Map Piece",
+    "priority": "Unlock",
+    "reward": "Map fragment for Plunder’s Point",
+    "rewards": {
+      "unlock": true
+    },
+    "guide": "Collect the torn map piece. Bring the assembled map to Dannig and arrange passage to Plunder’s Point.",
+    "marker": {
+      "match": "objective",
+      "objective": "Torn Map Piece",
+      "area": "Shrike Island",
+      "file": "WorldMapContentTreasureMapFragments4.webp"
+    },
+    "questName": "The Runeseeker",
+    "prerequisite": true,
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Runeseeker"
+    ]
+  },
+  {
+    "id": "4-utopia",
+    "act": 4,
+    "zone": "Arastas",
+    "name": "Torvian, Hand of the Saviour",
+    "priority": "Main Story",
+    "reward": "Level 12 Uncut Skill Gem",
+    "rewards": {
+      "story": true,
+      "item": true
+    },
+    "guide": "Defeat Torvian at the Excavated Pit for the gem and enter the Excavation.",
+    "marker": {
+      "match": "objective",
+      "objective": "Torvian, Hand of the Saviour",
+      "area": "Arastas",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Utopia",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Arastas"
+    ]
+  },
+  {
+    "id": "4-map-arastas-golden-bells",
+    "act": 4,
+    "zone": "Arastas",
+    "name": "Golden Bells",
+    "priority": "Skippable",
+    "reward": "3 Regal Orbs + 3 Exalted Orbs",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Ring the Morning Bell in the town square for three Regal Orbs. Find the Evening Bell to the east for three Exalted Orbs.",
+    "marker": {
+      "match": "objective",
+      "objective": "Golden Bells",
+      "area": "Arastas",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Arastas"
+    ]
+  },
+  {
+    "id": "4-map-the-excavation-benedictus-first-herald",
+    "act": 4,
+    "zone": "The Excavation",
+    "name": "Benedictus, First Herald",
+    "priority": "Main Story",
+    "reward": "Pursue Tavakai",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Confront Benedictus and enter the excavated site before returning to Kingsmarch.",
+    "marker": {
+      "match": "objective",
+      "objective": "Benedictus, First Herald",
+      "area": "The Excavation",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Search",
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ezomyte Soldier",
+      "Ezomyte Sharpshooter",
+      "Karui Warrior"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-map-ngakanu-mad-butcher",
+    "act": 4,
+    "zone": "Ngakanu",
+    "name": "Mad Butcher",
+    "priority": "Side Activity",
+    "reward": "Level 13 Uncut Spirit Gem",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Defeat Harano, the Meat Carver, near the start of Ngakanu for the Spirit Gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Mad Butcher",
+      "area": "Ngakanu",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Ancestral Hornbearer"
+    ],
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Ngakanu",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-map-ngakanu-abyss",
+    "act": 4,
+    "zone": "Ngakanu",
+    "name": "Abyss",
+    "priority": "Skippable",
+    "reward": "Abyss chest · variable loot",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Follow the fissures and clear the enemies to open the Abyss chest. Its contents vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Abyss",
+      "area": "Ngakanu",
+      "file": "WorldMapContentAbyssChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://poe2db.tw/us/Ngakanu"
+    ]
+  },
+  {
+    "id": "4-map-heart-of-the-tribe-tavakai-tukohama-chieftain",
+    "act": 4,
+    "zone": "Heart of the Tribe",
+    "name": "Tavakai, Tukohama Chieftain",
+    "priority": "Main Story",
+    "reward": "Passage to Oriath",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat Tavakai, return to Kingsmarch and arrange passage to Oriath.",
+    "marker": {
+      "match": "objective",
+      "objective": "Tavakai, Tukohama Chieftain",
+      "area": "Heart of the Tribe",
+      "file": "WorldMapContentActBoss.webp"
+    },
+    "questName": "The Search",
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Karui Warrior",
+      "Ancestral Channeler"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "4-map-heart-of-the-tribe-meeting-house",
+    "act": 4,
+    "zone": "Heart of the Tribe",
+    "name": "Meeting House",
+    "priority": "Skippable",
+    "reward": "Magic and rare chests",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Search the building with the Word of Akoya for magic and rare chests. Contents vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Meeting House",
+      "area": "Heart of the Tribe",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.poe2wiki.net/wiki/Heart_of_the_Tribe"
+    ]
+  },
+  {
+    "id": "4-map-plunder-s-point-remote-station",
+    "act": 4,
+    "zone": "Plunder's Point",
+    "name": "Remote Station",
+    "priority": "Unlock",
+    "reward": "Verisium Anvil + 300 Verisium",
+    "rewards": {
+      "unlock": true,
+      "item": true
+    },
+    "guide": "Collect the four map pieces on Isle of Kin, Kedge Bay, Whakapanu Island and Shrike Island. Bring them to Dannig, travel to Plunder’s Point and complete the expedition with Farrow. Return to Kingsmarch to unlock the Verisium Anvil.",
+    "marker": {
+      "match": "objective",
+      "objective": "Remote Station",
+      "area": "Plunder's Point",
+      "file": "WorldMapContentBag.webp"
+    },
+    "questName": "The Runeseeker",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Ezomyte Soldier",
+      "Ezomyte Sharpshooter"
+    ],
+    "rewardSources": [
+      "https://www.pathofexile.com/forum/view-thread/4000864",
+      "https://poe2db.tw/us/The_Runeseeker",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-map-oriath-harbour-odyg-the-watch-sergeant",
+    "act": 5,
+    "zone": "Oriath Harbour",
+    "name": "Odyg, the Watch Sergeant",
+    "priority": "Main Story",
+    "reward": "Reach the Hideaway",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat the Watch Sergeant to reach Cedrus’ Hideaway.",
+    "marker": {
+      "match": "objective",
+      "objective": "Odyg, the Watch Sergeant",
+      "area": "Oriath Harbour",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Siege of Oriath",
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ezomyte Soldier",
+      "Ezomyte Sharpshooter"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-map-oriath-harbour-the-admiral",
+    "act": 5,
+    "zone": "Oriath Harbour",
+    "name": "The Admiral",
+    "priority": "Side Activity",
+    "reward": "Seafarer’s Key",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Kill the Admiral at the Naval Boatshed. Use the Seafarer’s Key on the locked chest aboard the Fair Marylene.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Admiral",
+      "area": "Oriath Harbour",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://mobalytics.gg/poe-2/guides/act-5-campaign-rewards-and-buffs"
+    ]
+  },
+  {
+    "id": "5-map-oriath-harbour-the-fair-marylene",
+    "act": 5,
+    "zone": "Oriath Harbour",
+    "name": "The Fair Marylene",
+    "priority": "Skippable",
+    "reward": "3 rare jewels",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Bring the Admiral’s Seafarer’s Key aboard the Fair Marylene. Open the locked chest for three rare jewels with random modifiers.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Fair Marylene",
+      "area": "Oriath Harbour",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://mobalytics.gg/poe-2/guides/act-5-campaign-rewards-and-buffs",
+      "https://pathofexile2guide.com/map/act-5/"
+    ]
+  },
+  {
+    "id": "5-map-slums-of-theopolis-ursea-matron-of-the-slumborn",
+    "act": 5,
+    "zone": "Slums of Theopolis",
+    "name": "Ursea, Matron of the Slumborn",
+    "priority": "Side Activity",
+    "reward": "Optional boss",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Look for Ursea at the orphanage in the slums. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ursea, Matron of the Slumborn",
+      "area": "Slums of Theopolis",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://poe2db.tw/us/Slums_of_Theopolis"
+    ]
+  },
+  {
+    "id": "5-map-slums-of-theopolis-humble-convent",
+    "act": 5,
+    "zone": "Slums of Theopolis",
+    "name": "Humble Convent",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat Constance, Disgraced Nun, in the convent. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Humble Convent",
+      "area": "Slums of Theopolis",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-slums-of-theopolis-hanging-yard",
+    "act": 5,
+    "zone": "Slums of Theopolis",
+    "name": "Hanging Yard",
+    "priority": "Side Activity",
+    "reward": "Monster gauntlet",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Fight through the cages for experience and variable monster loot.",
+    "marker": {
+      "match": "objective",
+      "objective": "Hanging Yard",
+      "area": "Slums of Theopolis",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-slums-of-theopolis-thieves-hollows",
+    "act": 5,
+    "zone": "Slums of Theopolis",
+    "name": "Thieves' Hollows",
+    "priority": "Skippable",
+    "reward": "Three hidden loot rooms",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Take the stairs into the three cellars and loot the stashes.",
+    "marker": {
+      "match": "objective",
+      "objective": "Thieves' Hollows",
+      "area": "Slums of Theopolis",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-the-cisterns-rafe-s-confession",
+    "act": 5,
+    "zone": "The Cisterns",
+    "name": "Rafe's Confession",
+    "priority": "Skippable",
+    "reward": "Rafe’s treasure chest",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Follow Rafe’s directions from the Makeshift Prison to the Forbidden Treasure in the Cisterns. A Level 13 Uncut Spirit Gem has been reported here, but the drop is unconfirmed.",
+    "marker": {
+      "match": "objective",
+      "objective": "Rafe's Confession",
+      "area": "The Cisterns",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/",
+      "https://mobalytics.gg/poe-2/guides/act-5-campaign-rewards-and-buffs"
+    ]
+  },
+  {
+    "id": "5-map-the-cisterns-the-vermin-lord",
+    "act": 5,
+    "zone": "The Cisterns",
+    "name": "The Vermin Lord",
+    "priority": "Main Story",
+    "reward": "Waterwheel quest progress",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat the Vermin Lord and clear the nests at the wheel. Claim the permanent Life reward through Restoring the Supply.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Vermin Lord",
+      "area": "The Cisterns",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Siege of Oriath",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Cisterns"
+    ]
+  },
+  {
+    "id": "5-map-the-cisterns-skittering-horror",
+    "act": 5,
+    "zone": "The Cisterns",
+    "name": "Skittering Horror",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Find the Ravenous Mimic in the Cisterns. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Skittering Horror",
+      "area": "The Cisterns",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-the-cisterns-smugglers-stashes",
+    "act": 5,
+    "zone": "The Cisterns",
+    "name": "Smugglers' Stashes",
+    "priority": "Skippable",
+    "reward": "Three hidden stashes",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Talk to Rafe and check the walls in the Cisterns for hidden stashes. Their contents vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Smugglers' Stashes",
+      "area": "The Cisterns",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-restoring-the-supply",
+    "act": 5,
+    "zone": "The Cisterns",
+    "name": "Waterwheel",
+    "priority": "Permanent",
+    "reward": "+5% Maximum Life",
+    "rewards": {
+      "life": 5
+    },
+    "guide": "Destroy the nests blocking the wheel and deal with the Vermin Lord. Return to Elwynian and drink the Mysterious Vial.",
+    "marker": {
+      "match": "objective",
+      "objective": "Waterwheel",
+      "area": "The Cisterns",
+      "file": "WorldMapCisternWaterwheel.webp"
+    },
+    "reviewAt": [
+      "G5_15",
+      "G5_16"
+    ],
+    "questName": "Restoring the Supply",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-pleasure-and-pain",
+    "act": 5,
+    "zone": "Den of Pleasure",
+    "name": "Theater of Flesh",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points + 5 Rogue’s Markers",
+    "rewards": {
+      "item": true,
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Defeat Armando at the Stage of Debauchery and read his book for the two points. Turn in Pleasure and Pain for five Rogue’s Markers.",
+    "marker": {
+      "match": "objective",
+      "objective": "Theater of Flesh",
+      "area": "Den of Pleasure",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G5_15",
+      "G5_16"
+    ],
+    "questName": "Pleasure and Pain",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://poe2db.tw/us/Pleasure_and_Pain"
+    ]
+  },
+  {
+    "id": "5-map-den-of-pleasure-madam-s-quarters",
+    "act": 5,
+    "zone": "Den of Pleasure",
+    "name": "Madam's Quarters",
+    "priority": "Side Activity",
+    "reward": "Karui Warrior recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat the Madam in her quarters to unlock a recruitment opportunity.",
+    "marker": {
+      "match": "objective",
+      "objective": "Madam's Quarters",
+      "area": "Den of Pleasure",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Karui Warrior"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-map-plaza-of-patrons-reverent-fountain",
+    "act": 5,
+    "zone": "Plaza of Patrons",
+    "name": "Reverent Fountain",
+    "priority": "Side Activity",
+    "reward": "Optional boss",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Investigate the fountain and defeat the Profane Colossus. Both names refer to the same encounter. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Reverent Fountain",
+      "area": "Plaza of Patrons",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://poe2db.tw/us/Plaza_of_Patrons"
+    ]
+  },
+  {
+    "id": "5-map-plaza-of-patrons-the-profane-colossus",
+    "act": 5,
+    "zone": "Plaza of Patrons",
+    "name": "The Profane Colossus",
+    "priority": "Side Activity",
+    "reward": "Shared objective · Reverent Fountain",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "This is the updated map label for Reverent Fountain. Both labels share one completion.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Profane Colossus",
+      "area": "Plaza of Patrons",
+      "file": "WorldMapContentBossDone.webp"
+    },
+    "completionOf": "5-map-plaza-of-patrons-reverent-fountain",
+    "rewardType": "shared",
+    "rewardSources": [
+      "https://poe2db.tw/us/Plaza_of_Patrons"
+    ]
+  },
+  {
+    "id": "5-map-plaza-of-patrons-gallery-of-heroes",
+    "act": 5,
+    "zone": "Plaza of Patrons",
+    "name": "Gallery of Heroes",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat Gnaeous, the Fell Sculptor, among the statues. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Gallery of Heroes",
+      "area": "Plaza of Patrons",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-dear-veronica",
+    "act": 5,
+    "zone": "The Grand Arena",
+    "name": "Thrax, Cyclops of Trarthus",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points",
+    "rewards": {
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Reach the arena from Plaza of Patrons. Defeat Thrax and bring Veronica back to the Hideaway. Use the book. These two points also grant two weapon-set allocations, not four independent passive points.",
+    "marker": {
+      "match": "objective",
+      "objective": "Thrax, Cyclops of Trarthus",
+      "area": "The Grand Arena",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G5_15",
+      "G5_16"
+    ],
+    "questName": "Dear Veronica",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "5-map-the-grand-arena-a-survivor",
+    "act": 5,
+    "zone": "The Grand Arena",
+    "name": "A Survivor...?",
+    "priority": "Side Activity",
+    "reward": "Cassius’s equipment",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Speak to the wounded gladiator by the arena wall and take all his gear. The marker changes to Undead Gladiator.",
+    "marker": {
+      "match": "objective",
+      "objective": "A Survivor...?",
+      "area": "The Grand Arena",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://pathofexile2guide.com/map/act-5/"
+    ]
+  },
+  {
+    "id": "5-map-the-grand-arena-undead-gladiator",
+    "act": 5,
+    "zone": "The Grand Arena",
+    "name": "Undead Gladiator",
+    "priority": "Side Activity",
+    "reward": "Shared objective · A Survivor...?",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "This is the updated map label for A Survivor...?. Both labels share one completion.",
+    "marker": {
+      "match": "objective",
+      "objective": "Undead Gladiator",
+      "area": "The Grand Arena",
+      "file": "WorldMapContentQuestionMarkDone.webp"
+    },
+    "completionOf": "5-map-the-grand-arena-a-survivor",
+    "rewardType": "shared",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Grand_Arena"
+    ]
+  },
+  {
+    "id": "5-map-the-grand-arena-beasts-of-the-arena",
+    "act": 5,
+    "zone": "The Grand Arena",
+    "name": "Beasts of the Arena",
+    "priority": "Side Activity",
+    "reward": "Chained Chimera recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Release and defeat the three caged champions to unlock Release the Beasts for Varric’s army.",
+    "marker": {
+      "match": "objective",
+      "objective": "Beasts of the Arena",
+      "area": "The Grand Arena",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Chained Chimera"
+    ],
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-map-eternal-pantheon-auria-s-last-disciple",
+    "act": 5,
+    "zone": "Eternal Pantheon",
+    "name": "Auria's Last Disciple",
+    "priority": "Side Activity",
+    "reward": "Currency drops",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Find Phanos in the Temple of Wealth. Currency types and amounts vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Auria's Last Disciple",
+      "area": "Eternal Pantheon",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://mobalytics.gg/poe-2/guides/act-5-campaign-rewards-and-buffs"
+    ]
+  },
+  {
+    "id": "5-map-eternal-pantheon-dark-descent",
+    "act": 5,
+    "zone": "Eternal Pantheon",
+    "name": "Dark Descent",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Descend the hidden ladder to confront Severian, Cleric of Sin. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Dark Descent",
+      "area": "Eternal Pantheon",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-eternal-pantheon-ring-of-statues",
+    "act": 5,
+    "zone": "Eternal Pantheon",
+    "name": "Ring of Statues",
+    "priority": "Side Activity",
+    "reward": "Random Unique item · first clear",
+    "rewards": {
+      "encounter": true,
+      "item": true
+    },
+    "guide": "Solve the statue puzzle and open the central sarcophagus. The first completion awards a random Unique. Repeating the puzzle does not guarantee another.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ring of Statues",
+      "area": "Eternal Pantheon",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/",
+      "https://mobalytics.gg/poe-2/guides/act-5-campaign-rewards-and-buffs",
+      "https://pathofexile2guide.com/map/act-5/"
+    ]
+  },
+  {
+    "id": "5-map-the-hallowed-tombs-plagued-groundskeeper",
+    "act": 5,
+    "zone": "The Hallowed Tombs",
+    "name": "Plagued Groundskeeper",
+    "priority": "Side Activity",
+    "reward": "Skeleton Spriggan recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat Darian near the Groundskeeper’s Cottage for a recruitment opportunity.",
+    "marker": {
+      "match": "objective",
+      "objective": "Plagued Groundskeeper",
+      "area": "The Hallowed Tombs",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Skeleton Spriggan"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-map-the-hallowed-tombs-cemetery-block",
+    "act": 5,
+    "zone": "The Hallowed Tombs",
+    "name": "Cemetery Block",
+    "priority": "Skippable",
+    "reward": "Currency chest",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the exposed coffin among the headstones for currency. Watch for the ambush.",
+    "marker": {
+      "match": "objective",
+      "objective": "Cemetery Block",
+      "area": "The Hallowed Tombs",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-the-hallowed-tombs-sanguar-tomb",
+    "act": 5,
+    "zone": "The Hallowed Tombs",
+    "name": "Sanguar Tomb",
+    "priority": "Side Activity",
+    "reward": "Wyvern Bat recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Finish the Blood Basin encounter in the tomb to recruit Wyvern Bats.",
+    "marker": {
+      "match": "objective",
+      "objective": "Sanguar Tomb",
+      "area": "The Hallowed Tombs",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Wyvern Bat"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ],
+    "league": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "5-the-blighted",
+    "act": 5,
+    "zone": "Blighted Crypt",
+    "name": "Source of the Blight",
+    "priority": "Permanent",
+    "reward": "+40 Spirit + Level 14 Uncut Skill Gem",
+    "rewards": {
+      "spirit": 40,
+      "item": true
+    },
+    "guide": "Destroy the Heart of the Blight and defeat the Blighted Revulsion. Consume the Gemcrust Skull for permanent Spirit and speak to Elwynian for the gem.",
+    "marker": {
+      "match": "objective",
+      "objective": "Source of the Blight",
+      "area": "Blighted Crypt",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G5_15",
+      "G5_16"
+    ],
+    "questName": "The Blighted",
+    "rewardType": "fixed",
+    "leagueRecruits": [
+      "Hedge Knight"
+    ],
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest",
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-map-blighted-crypt-guarded-nest",
+    "act": 5,
+    "zone": "Blighted Crypt",
+    "name": "Guarded Nest",
+    "priority": "Side Activity",
+    "reward": "Four sarcophagi",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat the Fungalmancer and search the four sarcophagi near the nest.",
+    "marker": {
+      "match": "objective",
+      "objective": "Guarded Nest",
+      "area": "Blighted Crypt",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-blighted-crypt-notable-sarcophagus",
+    "act": 5,
+    "zone": "Blighted Crypt",
+    "name": "Notable Sarcophagus",
+    "priority": "Skippable",
+    "reward": "Rare chest",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the decorated sarcophagus in the Guarded Tombs. The contents vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Notable Sarcophagus",
+      "area": "Blighted Crypt",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-gardens-of-cecilia-anatolia-the-dawn-artist",
+    "act": 5,
+    "zone": "Gardens of Cecilia",
+    "name": "Anatolia, the Dawn Artist",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Find the Paintress in the gardens and defeat Anatolia. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Anatolia, the Dawn Artist",
+      "area": "Gardens of Cecilia",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-gardens-of-cecilia-hedge-maze",
+    "act": 5,
+    "zone": "Gardens of Cecilia",
+    "name": "Hedge Maze",
+    "priority": "Skippable",
+    "reward": "Rare chests",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Explore the ends of the maze paths for rare chests.",
+    "marker": {
+      "match": "objective",
+      "objective": "Hedge Maze",
+      "area": "Gardens of Cecilia",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-gardens-of-cecilia-overgrown-greenhouse",
+    "act": 5,
+    "zone": "Gardens of Cecilia",
+    "name": "Overgrown Greenhouse",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Search the overgrown greenhouse for Rootmaw Sire. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Overgrown Greenhouse",
+      "area": "Gardens of Cecilia",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-gardens-of-cecilia-unfinished-match",
+    "act": 5,
+    "zone": "Gardens of Cecilia",
+    "name": "Unfinished Match",
+    "priority": "Skippable",
+    "reward": "Greater Runes",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Check both ends of the chessboard for chests containing Greater Runes. The rune types vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Unfinished Match",
+      "area": "Gardens of Cecilia",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-fallen-estates-the-gemling-commander",
+    "act": 5,
+    "zone": "Fallen Estates",
+    "name": "The Gemling Commander",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat the Gemling Commander in the Barren Courtyard. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Gemling Commander",
+      "area": "Fallen Estates",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-fallen-estates-wine-cellar",
+    "act": 5,
+    "zone": "Fallen Estates",
+    "name": "Wine Cellar",
+    "priority": "Skippable",
+    "reward": "Cellar chest",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Take the stairs into the wine cellar and loot the chest among the barrels.",
+    "marker": {
+      "match": "objective",
+      "objective": "Wine Cellar",
+      "area": "Fallen Estates",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-estate-of-the-high-templar-the-dining-hall",
+    "act": 5,
+    "zone": "Estate of the High Templar",
+    "name": "The Dining Hall",
+    "priority": "Main Story",
+    "reward": "Open the passage",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Collect the busts and place them on the plinths. Defeat Siro in the dining hall.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Dining Hall",
+      "area": "Estate of the High Templar",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Siege of Oriath",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Estate_of_the_High_Templar"
+    ]
+  },
+  {
+    "id": "5-map-estate-of-the-high-templar-gemling-apparatus",
+    "act": 5,
+    "zone": "Estate of the High Templar",
+    "name": "Gemling Apparatus",
+    "priority": "Skippable",
+    "reward": "Gemcutter’s Prism",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Use the apparatus in the estate to collect a Gemcutter’s Prism.",
+    "marker": {
+      "match": "objective",
+      "objective": "Gemling Apparatus",
+      "area": "Estate of the High Templar",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/",
+      "https://mobalytics.gg/poe-2/guides/act-5-campaign-rewards-and-buffs"
+    ]
+  },
+  {
+    "id": "5-map-estate-of-the-high-templar-dominus-bedchamber",
+    "act": 5,
+    "zone": "Estate of the High Templar",
+    "name": "Dominus' Bedchamber",
+    "priority": "Skippable",
+    "reward": "Body armour",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Search the wardrobe in Dominus’ private chamber for body armour. The bases and modifiers vary.",
+    "marker": {
+      "match": "objective",
+      "objective": "Dominus' Bedchamber",
+      "area": "Estate of the High Templar",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-estate-of-the-high-templar-exhibit-of-wealth",
+    "act": 5,
+    "zone": "Estate of the High Templar",
+    "name": "Exhibit of Wealth",
+    "priority": "Skippable",
+    "reward": "Currency orbs",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Interact with the ornate display cases in the estate to collect currency.",
+    "marker": {
+      "match": "objective",
+      "objective": "Exhibit of Wealth",
+      "area": "Estate of the High Templar",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://pathofexile2guide.com/map/act-5/"
+    ]
+  },
+  {
+    "id": "5-map-estate-of-the-high-templar-hidden-room",
+    "act": 5,
+    "zone": "Estate of the High Templar",
+    "name": "Hidden Room",
+    "priority": "Side Activity",
+    "reward": "Hidden map device",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Find the concealed room in the estate and inspect the map device.",
+    "marker": {
+      "match": "objective",
+      "objective": "Hidden Room",
+      "area": "Estate of the High Templar",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Estate_of_the_High_Templar"
+    ]
+  },
+  {
+    "id": "5-map-estate-of-the-high-templar-inert-map-device",
+    "act": 5,
+    "zone": "Estate of the High Templar",
+    "name": "Inert Map Device",
+    "priority": "Side Activity",
+    "reward": "Shared objective · Hidden Room",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "This is the updated map label for Hidden Room. Both labels share one completion.",
+    "marker": {
+      "match": "objective",
+      "objective": "Inert Map Device",
+      "area": "Estate of the High Templar",
+      "file": "WorldMapContentQuestionMarkDone.webp"
+    },
+    "completionOf": "5-map-estate-of-the-high-templar-hidden-room",
+    "rewardType": "shared",
+    "rewardSources": [
+      "https://poe2db.tw/us/Estate_of_the_High_Templar"
+    ]
+  },
+  {
+    "id": "5-map-the-undercroft-shuddering-pit",
+    "act": 5,
+    "zone": "The Undercroft",
+    "name": "Shuddering Pit",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Trigger the pit and defeat the spiders that emerge. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Shuddering Pit",
+      "area": "The Undercroft",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-the-undercroft-makeshift-prison",
+    "act": 5,
+    "zone": "The Undercroft",
+    "name": "Makeshift Prison",
+    "priority": "Side Activity",
+    "reward": "Rafe’s treasure clues",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Free Rafe and speak to him for leads on the Cisterns treasure, Den of Pleasure and Blighted Crypt. Loot the treasure in the Cisterns separately.",
+    "marker": {
+      "match": "objective",
+      "objective": "Makeshift Prison",
+      "area": "The Undercroft",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Ezomyte Cleaver"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-map-the-undercroft-suspicious-vase",
+    "act": 5,
+    "zone": "The Undercroft",
+    "name": "Suspicious Vase",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Investigate the oversized pot in Pottery Storage to trigger the encounter. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Suspicious Vase",
+      "area": "The Undercroft",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-the-undercroft-smuggler-s-stash",
+    "act": 5,
+    "zone": "The Undercroft",
+    "name": "Smuggler's Stash",
+    "priority": "Skippable",
+    "reward": "Cluster of chests",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Search the end of the passage near the Cradle of the Nine for the smuggler’s chests.",
+    "marker": {
+      "match": "objective",
+      "objective": "Smuggler's Stash",
+      "area": "The Undercroft",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-cradle-of-the-nine-the-ceremony",
+    "act": 5,
+    "zone": "Cradle of the Nine",
+    "name": "The Ceremony",
+    "priority": "Main Story",
+    "reward": "Reach the sarcophagus",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Witness the ceremony, reach the sarcophagus and defeat Paulius.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Ceremony",
+      "area": "Cradle of the Nine",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Siege of Oriath",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Cradle_of_the_Nine"
+    ]
+  },
+  {
+    "id": "5-map-cradle-of-the-nine-rector-austerus-headmaster",
+    "act": 5,
+    "zone": "Cradle of the Nine",
+    "name": "Rector Austerus, Headmaster",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Confront Rector Austerus in the Headmaster’s Office. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Rector Austerus, Headmaster",
+      "area": "Cradle of the Nine",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-cradle-of-the-nine-oriana-s-office",
+    "act": 5,
+    "zone": "Cradle of the Nine",
+    "name": "Oriana's Office",
+    "priority": "Skippable",
+    "reward": "Study chest + lore",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Search Oriana’s private study for the chest and her writings.",
+    "marker": {
+      "match": "objective",
+      "objective": "Oriana's Office",
+      "area": "Cradle of the Nine",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://www.destructoid.com/all-path-of-exile-2-act-5-quests-objectives-and-buffs/"
+    ]
+  },
+  {
+    "id": "5-map-cradle-of-the-nine-children-s-library",
+    "act": 5,
+    "zone": "Cradle of the Nine",
+    "name": "Children's Library",
+    "priority": "Skippable",
+    "reward": "Twilight Doctrine · experience",
+    "rewards": {
+      "experience": true,
+      "item": true
+    },
+    "guide": "Open the library chest and use the Twilight Doctrine to gain experience.",
+    "marker": {
+      "match": "objective",
+      "objective": "Children's Library",
+      "area": "Cradle of the Nine",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://pathofexile2guide.com/map/act-5/"
+    ]
+  },
+  {
+    "id": "5-map-the-procession-hall-nero-pontifex-of-utopia",
+    "act": 5,
+    "zone": "The Procession Hall",
+    "name": "Nero, Pontifex of Utopia",
+    "priority": "Main Story",
+    "reward": "Enter the Noble Terraces",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat Nero in the Procession Hall and advance to the Noble Terraces.",
+    "marker": {
+      "match": "objective",
+      "objective": "Nero, Pontifex of Utopia",
+      "area": "The Procession Hall",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Siege of Oriath",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/The_Procession_Hall"
+    ]
+  },
+  {
+    "id": "5-map-the-procession-hall-truth-s-hand",
+    "act": 5,
+    "zone": "The Procession Hall",
+    "name": "Truth's Hand",
+    "priority": "Side Activity",
+    "reward": "Army recruits",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Defeat Sicarius, Hand of Truth, to unlock Forbidden Magicks recruitment.",
+    "marker": {
+      "match": "objective",
+      "objective": "Truth's Hand",
+      "area": "The Procession Hall",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "progress",
+    "leagueRecruits": [
+      "Iron Thaumaturgist",
+      "Faridun Tormentor",
+      "Ancestral Channeler"
+    ],
+    "rewardSources": [
+      "https://pathofexile2.th.gl/guides/all-army-troops"
+    ]
+  },
+  {
+    "id": "5-map-the-procession-hall-forgotten-tithings",
+    "act": 5,
+    "zone": "The Procession Hall",
+    "name": "Forgotten Tithings",
+    "priority": "Skippable",
+    "reward": "4 currency orbs",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Open the four reliquaries for an Orb of Transmutation, Orb of Augmentation, Regal Orb and Exalted Orb. Some players report cases failing to open.",
+    "marker": {
+      "match": "objective",
+      "objective": "Forgotten Tithings",
+      "area": "The Procession Hall",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://pathofexile2guide.com/map/act-5/"
+    ]
+  },
+  {
+    "id": "5-map-noble-terraces-the-order-s-gavel",
+    "act": 5,
+    "zone": "Noble Terraces",
+    "name": "The Order's Gavel",
+    "priority": "Main Story",
+    "reward": "Open the Sea Gate",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat Magnus at the gatehouse and open the Sea Gate.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Order's Gavel",
+      "area": "Noble Terraces",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "The Siege of Oriath",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Noble_Terraces"
+    ]
+  },
+  {
+    "id": "5-map-noble-terraces-tolling-bells",
+    "act": 5,
+    "zone": "Noble Terraces",
+    "name": "Tolling Bells",
+    "priority": "Skippable",
+    "reward": "Currency from the bells",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Ring the bells throughout the terraces for currency. Reported rewards include an Orb of Chance, an Orb of Alchemy and a Greater Regal Orb.",
+    "marker": {
+      "match": "objective",
+      "objective": "Tolling Bells",
+      "area": "Noble Terraces",
+      "file": "WorldMapContentBag.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://mobalytics.gg/poe-2/guides/act-5-campaign-rewards-and-buffs"
+    ]
+  },
+  {
+    "id": "5-map-square-of-the-saviour-lumerius-bringer-of-utopia",
+    "act": 5,
+    "zone": "Square of the Saviour",
+    "name": "Lumerius, Bringer of Utopia",
+    "priority": "Main Story",
+    "reward": "Finish the siege of Oriath",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Defeat Lumerius at the Square of the Saviour and witness what happens to Oriana.",
+    "marker": {
+      "match": "objective",
+      "objective": "Lumerius, Bringer of Utopia",
+      "area": "Square of the Saviour",
+      "file": "WorldMapContentActBoss.webp"
+    },
+    "questName": "The Siege of Oriath",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Square_of_the_Saviour"
+    ]
+  },
+  {
+    "id": "5-map-square-of-the-saviour-twilight-bureaus",
+    "act": 5,
+    "zone": "Square of the Saviour",
+    "name": "Twilight Bureaus",
+    "priority": "Skippable",
+    "reward": "Supply chests + lore",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Loot the abandoned offices and read the Will and Testament on the desk.",
+    "marker": {
+      "match": "objective",
+      "objective": "Twilight Bureaus",
+      "area": "Square of the Saviour",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://pathofexile2guide.com/map/act-5/"
+    ]
+  },
+  {
+    "id": "6-saving-the-sekhema",
+    "act": 6,
+    "zone": "Asala's Dream",
+    "name": "The Divine Sekhema",
+    "priority": "Main Story",
+    "reward": "Asala rescued",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Enter Asala’s dream from the Expanse and break the nightmare holding her.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Divine Sekhema",
+      "area": "Asala's Dream",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Saving the Sekhema",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Asala%27s_Dream"
+    ]
+  },
+  {
+    "id": "6-map-asala-s-dream-ivory-allegiance",
+    "act": 6,
+    "zone": "Asala's Dream",
+    "name": "Ivory Allegiance",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Find the Reverent Warden at Asala’s Ambition. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Ivory Allegiance",
+      "area": "Asala's Dream",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://pathofexile2guide.com/map/act-6/"
+    ]
+  },
+  {
+    "id": "6-map-asala-s-dream-serene-interloper",
+    "act": 6,
+    "zone": "Asala's Dream",
+    "name": "Serene Interloper",
+    "priority": "Side Activity",
+    "reward": "Rescue Kaladi",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Investigate the apparition in Asala’s Dream and free the priestess.",
+    "marker": {
+      "match": "objective",
+      "objective": "Serene Interloper",
+      "area": "Asala's Dream",
+      "file": "WorldMapContentQuestionMark.webp"
+    },
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Asala%27s_Dream"
+    ]
+  },
+  {
+    "id": "6-map-asala-s-dream-kaladi-the-water-priestess",
+    "act": 6,
+    "zone": "Asala's Dream",
+    "name": "Kaladi, the Water Priestess",
+    "priority": "Side Activity",
+    "reward": "Shared objective · Serene Interloper",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "This is the updated map label for Serene Interloper. Both labels share one completion.",
+    "marker": {
+      "match": "objective",
+      "objective": "Kaladi, the Water Priestess",
+      "area": "Asala's Dream",
+      "file": "WorldMapContentQuestionMarkDone.webp"
+    },
+    "completionOf": "6-map-asala-s-dream-serene-interloper",
+    "rewardType": "shared",
+    "rewardSources": [
+      "https://poe2db.tw/us/Asala%27s_Dream"
+    ]
+  },
+  {
+    "id": "6-saving-the-thaumaturge",
+    "act": 6,
+    "zone": "Doryani's Dream",
+    "name": "The Prodigium",
+    "priority": "Main Story",
+    "reward": "Doryani rescued",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Enter Doryani’s dream and resolve his nightmare before returning to the Expanse.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Prodigium",
+      "area": "Doryani's Dream",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Saving the Thaumaturge",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Doryani%27s_Dream"
+    ]
+  },
+  {
+    "id": "6-saving-the-chieftain",
+    "act": 6,
+    "zone": "Tavakai's Dream",
+    "name": "The Ngakuramakoi",
+    "priority": "Main Story",
+    "reward": "Tavakai rescued",
+    "rewards": {
+      "story": true
+    },
+    "guide": "Enter Tavakai’s dream and free him from the nightmare.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Ngakuramakoi",
+      "area": "Tavakai's Dream",
+      "file": "WorldMapContentBoss.webp"
+    },
+    "questName": "Saving the Chieftain",
+    "rewardType": "progress",
+    "rewardSources": [
+      "https://poe2db.tw/us/Tavakai%27s_Dream"
+    ]
+  },
+  {
+    "id": "6-map-tavakai-s-dream-jade-legacy",
+    "act": 6,
+    "zone": "Tavakai's Dream",
+    "name": "Jade Legacy",
+    "priority": "Side Activity",
+    "reward": "Rare enemy",
+    "rewards": {
+      "encounter": true
+    },
+    "guide": "Confront Akoya’s jade apparition in Tavakai’s Dream. No fixed reward has been verified.",
+    "marker": {
+      "match": "objective",
+      "objective": "Jade Legacy",
+      "area": "Tavakai's Dream",
+      "file": "WorldMapContentRareMonster.webp"
+    },
+    "rewardType": "unverified",
+    "rewardSources": [
+      "https://poe2db.tw/us/Tavakai%27s_Dream"
+    ]
+  },
+  {
+    "id": "6-oriana-the-fractured",
+    "act": 6,
+    "zone": "Oriana's Dream",
+    "name": "Church of the Fractured",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points",
+    "rewards": {
+      "story": true,
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Defeat Oriana in her dream on the main path and use the book. These two points also grant two weapon-set allocations, not four independent passive points.",
+    "marker": {
+      "match": "objective",
+      "objective": "Church of the Fractured",
+      "area": "Oriana's Dream",
+      "file": "WorldMapContentBossUpgrade.webp"
+    },
+    "reviewAt": [
+      "G6_6_1",
+      "G6_6_2"
+    ],
+    "questName": "Oriana, the Fractured",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "6-map-domain-of-the-beast-essences",
+    "act": 6,
+    "zone": "Domain of the Beast",
+    "name": "Essences",
+    "priority": "Skippable",
+    "reward": "Essence · varies by monster",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Check the essence on the crystal before releasing the trapped enemy. Defeat it to claim the displayed essence.",
+    "marker": {
+      "match": "objective",
+      "objective": "Essences",
+      "area": "Domain of the Beast",
+      "file": "WorldMapEssence.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://poe2db.tw/us/Domain_of_the_Beast"
+    ]
+  },
+  {
+    "id": "6-the-edge-of-oblivion",
+    "act": 6,
+    "zone": "Nexus of Nightmare",
+    "name": "The Beast",
+    "priority": "Permanent",
+    "reward": "+2 Passive Skill Points",
+    "rewards": {
+      "story": true,
+      "passive": 2,
+      "weapon": 2
+    },
+    "guide": "Push through the Domain of the Beast. Defeat the Beast and speak to Doryani to collect the final points. These two points also grant two weapon-set allocations, not four independent passive points.",
+    "marker": {
+      "match": "objective",
+      "objective": "The Beast",
+      "area": "Nexus of Nightmare",
+      "file": "WorldMapContentActBoss.webp"
+    },
+    "reviewAt": [],
+    "questName": "The Edge of Oblivion",
+    "rewardType": "fixed",
+    "rewardSources": [
+      "https://poe2db.tw/us/Quest"
+    ]
+  },
+  {
+    "id": "6-map-nexus-of-nightmare-strongboxes",
+    "act": 6,
+    "zone": "Nexus of Nightmare",
+    "name": "Strongboxes",
+    "priority": "Skippable",
+    "reward": "Strongbox loot · varies",
+    "rewards": {
+      "item": true
+    },
+    "guide": "Inspect each strongbox’s modifiers before opening it. Defeat its guards to collect the contents.",
+    "marker": {
+      "match": "objective",
+      "objective": "Strongboxes",
+      "area": "Nexus of Nightmare",
+      "file": "WorldMapContentChest.webp"
+    },
+    "rewardType": "variable",
+    "rewardSources": [
+      "https://poe2db.tw/us/Nexus_of_Nightmare"
+    ]
+  }
+]
