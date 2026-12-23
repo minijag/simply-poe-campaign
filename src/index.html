@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'"
+    />
+    <link rel="stylesheet" href="desktop.css" />
+    <title>Simply Poe Campaign</title>
+  </head>
+  <body>
+    <header>
+      <img src="../public/crest.svg" width="36" alt="" /><strong
+        >Simply Poe Campaign</strong
+      >
+      <div class="spacer"></div>
+      <button id="sync" class="gold">Sync Character</button>
+      <button id="toggle-rewards" aria-pressed="false" disabled>
+        Outstanding Rewards
+      </button>
+      <button id="sound" title="Toggle on-screen alerts"></button
+      ><button id="settings">Settings</button>
+    </header>
+    <section id="hero">
+      <h1>
+        <button
+          id="profile"
+          aria-haspopup="dialog"
+          title="Choose character"
+        ></button>
+        <span
+          id="xpRange"
+          hidden
+          title="Estimated zone levels with no XP penalty from the level gap. Both endpoints count."
+          >Full XP · Zone levels <b></b
+        ></span>
+      </h1>
+      <div id="detail"></div>
+      <button id="syncStatus" hidden aria-haspopup="dialog"></button>
+    </section>
+    <main>
+      <section id="campaign" hidden>
+        <div>
+          <b>✓ Campaign completed</b>
+          <span id="finish"></span>
+          <div id="remaining"></div>
+        </div>
+      </section>
+      <div id="warning"></div>
+      <div id="stats"></div>
+      <div class="bar">
+        <select id="act" aria-label="Act">
+          <option value="">All acts</option></select
+        ><select id="scope" aria-label="Objective type">
+          <option value="all">All objectives</option>
+          <option value="outstanding">Outstanding rewards</option>
+          <option value="important">Important objectives</option>
+          <option value="permanent">Permanent rewards</option>
+          <option value="story">Main story</option>
+          <option value="unlock">Unlocks</option>
+          <option value="optional">Optional objectives</option>
+          <option value="checks">Check rewards</option>
+          <option value="review">Review alerts</option>
+        </select>
+        <div class="spacer"></div>
+        <input
+          type="search"
+          id="search"
+          placeholder="Find quests, zones or rewards"
+          aria-label="Search objectives, zones or rewards"
+        />
+      </div>
+      <div id="rows"></div>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <h2 id="heading"></h2>
+      <div id="panel"></div>
+    </dialog>
+    <script src="../public/marker.js"></script>
+    <script src="ui.js"></script>
+  </body>
+</html>

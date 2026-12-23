@@ -1,0 +1,2595 @@
+{
+  "1-reaching-clearfell": {
+    "name": "The Bloated Miller",
+    "requiredForAct": 1,
+    "routes": [
+      {
+        "areas": [
+          "G1_town",
+          "G1_2",
+          "G1_3",
+          "G1_4",
+          "G1_5",
+          "G1_6",
+          "G1_7",
+          "G1_8",
+          "G1_9",
+          "G1_11",
+          "G1_12",
+          "G1_13_1",
+          "G1_13_2",
+          "G1_14",
+          "G1_15"
+        ],
+        "note": "The Miller guards the entrance to Clearfell Encampment.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Bloated Miller"
+    ],
+    "checkSurvival": true
+  },
+  "1-beira-of-the-rotten-pack": {
+    "name": "Beira of the Rotten Pack",
+    "speakers": [
+      "Beira of the Rotten Pack"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Find Beira by the frozen ground. Kill her and use the Head of the Winter Wolf.",
+    "dialogue": true
+  },
+  "1-map-clearfell-mysterious-campsite": {
+    "name": "Mysterious Campsite",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "1-treacherous-ground": {
+    "name": "The Devourer",
+    "speakers": [
+      "The Devourer"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_town",
+        "prefix": "Renly: Ahh, finally! Took down the Devourer",
+        "note": "Renly acknowledged the Devourer kill.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "1-map-the-grelwood-the-brambleghast": {
+    "name": "The Brambleghast",
+    "speakers": [
+      "The Brambleghast"
+    ],
+    "checkSurvival": true
+  },
+  "1-secrets-in-the-dark": {
+    "name": "The Tree of Souls",
+    "requiredForAct": 1,
+    "routes": [
+      {
+        "areas": [
+          "G1_7",
+          "G1_8",
+          "G1_9",
+          "G1_11",
+          "G1_12",
+          "G1_13_1",
+          "G1_13_2",
+          "G1_14",
+          "G1_15"
+        ],
+        "note": "The cemetery route requires Una to clear the roots after freeing the Hooded One.",
+        "confidence": "confirmed"
+      }
+    ],
+    "lines": [
+      {
+        "area": "G1_4",
+        "prefix": "Una: Good. Now the others!",
+        "note": "Una acknowledged a spike. More spikes were still required.",
+        "confidence": "signal"
+      },
+      {
+        "area": "G1_4",
+        "prefix": "Una: What happened here",
+        "note": "Una found the hanging figure.",
+        "confidence": "signal"
+      },
+      {
+        "area": "G1_6",
+        "prefix": "Una: The old magicks still thrive! The way is open",
+        "note": "Una opened the roots in the Grim Tangle after the tree sequence.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "1-map-the-grelwood-witch-hut": {
+    "name": "Witch Hut",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "1-map-the-grelwood-areagne-forgotten-witch": {
+    "name": "Areagne, Forgotten Witch",
+    "speakers": [
+      "Areagne, Forgotten Witch",
+      "Areagne"
+    ],
+    "checkSurvival": true
+  },
+  "1-map-the-grelwood-dead-courier": {
+    "name": "Dead Courier",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "1-map-the-red-vale-the-rust-king": {
+    "name": "The Rust King",
+    "requiredForAct": 1,
+    "routes": [
+      {
+        "areas": [
+          "G1_7",
+          "G1_8",
+          "G1_9",
+          "G1_11",
+          "G1_12",
+          "G1_13_1",
+          "G1_13_2",
+          "G1_14",
+          "G1_15"
+        ],
+        "note": "The route beyond the roots requires the Red Vale runes.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Rust King"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_4",
+        "prefix": "Una: Good. Now the others!",
+        "note": "Using the spikes requires the Red Vale runes.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "1-map-the-red-vale-tarnished-skeletons": {
+    "name": "Tarnished Skeletons",
+    "lines": [
+      {
+        "area": "G1_5",
+        "prefix": "Court Guard: You've my thanks",
+        "note": "The rescued guard thanked you.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G1_5",
+        "prefix": "Court Guard: Please! Assist us",
+        "note": "The guard called for help.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "1-map-the-grim-tangle-ervig-the-rotten-druid": {
+    "name": "Ervig, the Rotten Druid",
+    "speakers": [
+      "Ervig, the Rotten Druid",
+      "The Rotten Druid"
+    ],
+    "checkSurvival": true
+  },
+  "1-sorrow-among-stones": {
+    "name": "Lachlann of Endless Lament",
+    "requiredForAct": 1,
+    "routes": [
+      {
+        "areas": [
+          "G1_11",
+          "G1_12",
+          "G1_13_1",
+          "G1_13_2",
+          "G1_14",
+          "G1_15"
+        ],
+        "note": "The next leg of the story requires both keys and Lachlann’s ring.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Lachlann of Endless Lament"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_7",
+        "prefix": "Lachlann of Endless Lament: Together... at last",
+        "note": "Lachlann’s final words.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "1-map-cemetery-of-the-eternals-ancient-ruin": {
+    "name": "Ancient Ruin",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "1-map-cemetery-of-the-eternals-knight-s-grave": {
+    "name": "Knight's Grave",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "1-map-mausoleum-of-the-praetor-draven-the-eternal-praetor": {
+    "name": "Draven, the Eternal Praetor",
+    "requiredForAct": 1,
+    "routes": [
+      {
+        "areas": [
+          "G1_11",
+          "G1_12",
+          "G1_13_1",
+          "G1_13_2",
+          "G1_14",
+          "G1_15"
+        ],
+        "note": "The next leg of the story requires both keys and Lachlann’s ring.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Draven, the Eternal Praetor"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_7",
+        "prefix": "Lachlann the Lost: At last! It's open",
+        "note": "Lachlann opened the Memorial Gate with both tomb keys.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "1-map-mausoleum-of-the-praetor-forgotten-riches": {
+    "name": "Forgotten Riches",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "1-map-mausoleum-of-the-praetor-rite-of-blood": {
+    "name": "Rite of Blood",
+    "lines": [
+      {
+        "area": "G1_8",
+        "prefix": ": The Eternal Blood Basin has been revealed.",
+        "note": "The blood basin was revealed. Check whether the rite was completed.",
+        "confidence": "signal"
+      },
+      {
+        "area": "G1_8",
+        "prefix": "Sanguar Acolyte:",
+        "note": "Acolyte encountered at the rite.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "1-map-tomb-of-the-consort-asinia-the-praetor-s-consort": {
+    "name": "Asinia, the Praetor's Consort",
+    "requiredForAct": 1,
+    "routes": [
+      {
+        "areas": [
+          "G1_11",
+          "G1_12",
+          "G1_13_1",
+          "G1_13_2",
+          "G1_14",
+          "G1_15"
+        ],
+        "note": "The next leg of the story requires both keys and Lachlann’s ring.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Asinia, the Praetor's Consort"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_7",
+        "prefix": "Lachlann the Lost: At last! It's open",
+        "note": "Lachlann opened the Memorial Gate with both tomb keys.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "1-map-tomb-of-the-consort-embattled-trove": {
+    "name": "Embattled Trove",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "1-the-crowbell": {
+    "name": "The Crowbell",
+    "grant": 2,
+    "speakers": [
+      "The Crowbell"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +2 Passive Skill Points."
+  },
+  "1-map-hunting-grounds-ritual-altar": {
+    "name": "Ritual Altar",
+    "lines": [
+      {
+        "area": "G1_11",
+        "prefix": "Finn: Well, this is ominous.",
+        "note": "Finn reacted to the ritual site. Check the altar.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "1-map-hunting-grounds-dryadic-ritual": {
+    "name": "Dryadic Ritual",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "1-ominous-altars": {
+    "name": "The King in the Mists",
+    "badges": [
+      {
+        "code": "FRGemSkull1",
+        "note": "Gembloom Skull achievement recorded.",
+        "zone": null,
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The King in the Mists"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_12",
+        "prefix": "The King in the Mists: We will meet again",
+        "note": "The King’s departure was logged. Check the Gembloom Skull.",
+        "confidence": "likely"
+      }
+    ],
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +30 Spirit.",
+    "dialogue": true
+  },
+  "1-the-lost-lute": {
+    "name": "Una's Hut",
+    "grant": 2,
+    "lines": [
+      {
+        "area": "G1_town",
+        "prefix": "Una: You found my lute!",
+        "note": "Una acknowledged the recovered lute. Check the passive book.",
+        "confidence": "likely"
+      }
+    ],
+    "verifyReward": true,
+    "rewardCheck": "Check that you used the passive book."
+  },
+  "1-map-ogham-farmlands-crop-circle": {
+    "name": "Crop Circle",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "1-map-ogham-farmlands-the-winter-henge": {
+    "name": "The Winter Henge",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "1-finding-the-forge": {
+    "name": "Renly's Workshop",
+    "lines": [
+      {
+        "area": "G1_town",
+        "prefix": "Renly: You found my tools!",
+        "note": "Renly acknowledged the recovered tools.",
+        "confidence": "confirmed"
+      }
+    ],
+    "review": "Check whether the Salvage Bench is available in town."
+  },
+  "1-map-ogham-village-blacksmith-chest": {
+    "name": "Blacksmith Chest",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "1-map-ogham-village-the-executioner": {
+    "name": "The Executioner",
+    "requiredForAct": 1,
+    "routes": [
+      {
+        "areas": [
+          "G1_14",
+          "G1_15"
+        ],
+        "note": "The road to the manor passes the Executioner.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Executioner"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_13_2",
+        "prefix": "Leitis: He killed Eamon.",
+        "note": "Leitis spoke after the rescue.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "1-map-ogham-village-yseld-the-burning-sister": {
+    "name": "Yseld, the Burning Sister",
+    "speakers": [
+      "Yseld, the Burning Sister",
+      "Yseld, the Raging Pyre"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_13_2",
+        "prefix": "Yseld, the Raging Pyre: Would you see me burn",
+        "note": "Yseld’s apparent final dialogue.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "1-map-the-manor-ramparts-the-gallows": {
+    "name": "The Gallows",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "1-candlemass-the-living-rite": {
+    "name": "Candlemass, the Living Rite",
+    "speakers": [
+      "Candlemass, the Living Rite"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Search the manor’s side rooms for Candlemass. Kill him and consume the essence he drops.",
+    "review": "Check the boss marker and whether Candlemass’ Essence was consumed."
+  },
+  "1-the-mad-wolf-of-ogham": {
+    "name": "Count Geonor",
+    "actBoss": 1,
+    "badges": [
+      {
+        "code": "FRAct1Complete",
+        "note": "Act 1 completion achievement recorded.",
+        "zone": null
+      }
+    ],
+    "speakers": [
+      "Count Geonor",
+      "Geonor, the Putrid Wolf"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G1_15",
+        "prefix": "The Hooded One: We must make haste. Let us return to Clearfell",
+        "note": "The Hooded One directed the party back to Clearfell after Geonor.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "2-earning-passage": {
+    "name": "Rathbreaker",
+    "requiredForAct": 2,
+    "routes": [
+      {
+        "areas": [
+          "G2_town",
+          "G2_10_1",
+          "G2_10_2",
+          "G2_2",
+          "G2_3"
+        ],
+        "note": "Rathbreaker blocks passage to the caravan.",
+        "confidence": "confirmed"
+      },
+      {
+        "areas": [
+          "G2_4_1",
+          "G2_5_1",
+          "G2_6",
+          "G2_7",
+          "G2_4_2",
+          "G2_4_3",
+          "G2_5_2",
+          "G2_8"
+        ],
+        "note": "The search for the horn follows the fight at the Halani Gates.",
+        "confidence": "confirmed"
+      },
+      {
+        "areas": [
+          "G2_8",
+          "G2_9_1",
+          "G2_9_2",
+          "G2_12"
+        ],
+        "note": "Crossing the sandstorm requires the completed Horn of the Vastiri.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Rathbreaker"
+    ],
+    "checkSurvival": true
+  },
+  "2-map-traitor-s-passage-balbala-the-traitor": {
+    "name": "Balbala, the Traitor",
+    "speakers": [
+      "Balbala, the Traitor"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G2_13",
+        "prefix": "Balbala, the Advisor:",
+        "note": "Balbala appeared as the trial advisor after her release.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G2_town",
+        "prefix": "Shambrin: So, you released Balbala",
+        "note": "Shambrin acknowledged Balbala’s release.",
+        "confidence": "confirmed"
+      }
+    ],
+    "dialogue": true
+  },
+  "2-map-traitor-s-passage-bell-chest": {
+    "name": "Bell Chest",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-map-the-halani-gates-forward-command-tents": {
+    "name": "Forward Command Tents",
+    "lines": [
+      {
+        "area": "G2_3",
+        "prefix": "Sekhema Asala: Die forgotten, Faridun scum!",
+        "note": "Asala reacted to the Impaler’s defeat at the gates.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "2-map-the-halani-gates-jamanra-the-risen-king": {
+    "name": "Jamanra, the Risen King",
+    "requiredForAct": 2,
+    "routes": [
+      {
+        "areas": [
+          "G2_4_1",
+          "G2_5_1",
+          "G2_6",
+          "G2_7",
+          "G2_4_2",
+          "G2_4_3",
+          "G2_5_2",
+          "G2_8"
+        ],
+        "note": "The search for the horn follows the fight at the Halani Gates.",
+        "confidence": "confirmed"
+      },
+      {
+        "areas": [
+          "G2_8",
+          "G2_9_1",
+          "G2_9_2",
+          "G2_12"
+        ],
+        "note": "Crossing the sandstorm requires the completed Horn of the Vastiri.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Jamanra, the Risen King"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G2_3",
+        "prefix": "Sekhema Asala: This is no natural sandstorm",
+        "note": "Asala called for a return to the caravan after Jamanra fled.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "2-kabala-constrictor-queen": {
+    "name": "Kabala, Constrictor Queen",
+    "grant": 2,
+    "speakers": [
+      "Kabala, Constrictor Queen"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +2 Passive Skill Points.",
+    "dialogue": true
+  },
+  "2-find-kabala-clan-relic": {
+    "name": "Find the Kabala Clan Relic",
+    "manual": "Confirm after picking up the relic. Confirming the Ancient Vows Medallion also completes this step.",
+    "completedBy": "2-ancient-vows"
+  },
+  "2-map-keth-abandoned-shrine": {
+    "name": "Abandoned Shrine",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-map-keth-imperilled-merchant": {
+    "name": "Imperilled Merchant",
+    "lines": [
+      {
+        "area": "G2_4_1",
+        "prefix": "Torbik: I'm trapped",
+        "note": "The merchant called for help.",
+        "confidence": "signal"
+      },
+      {
+        "area": "G2_4_1",
+        "prefix": "Torbik: Browse my wares",
+        "note": "The merchant opened his shop after the rescue.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "2-map-the-lost-city-the-galleria": {
+    "name": "The Galleria",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "2-map-the-lost-city-golden-tomb": {
+    "name": "Golden Tomb",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-the-city-of-seven-waters": {
+    "name": "Azarian, the Forsaken Son",
+    "requiredForAct": 2,
+    "routes": [
+      {
+        "areas": [
+          "G2_8",
+          "G2_9_1",
+          "G2_9_2",
+          "G2_12"
+        ],
+        "note": "Crossing the sandstorm requires the completed Horn of the Vastiri.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Azarian, the Forsaken Son"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G2_4_3",
+        "prefix": "The Water Goddess: At last... death",
+        "note": "The Water Goddess thanked you after Azarian fell.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "2-map-buried-shrines-guarded-sarcophagus": {
+    "name": "Guarded Sarcophagus",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "2-map-buried-shrines-elemental-offering": {
+    "name": "Elemental Offering",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-find-lightless-passage": {
+    "name": "Find Lightless Passage",
+    "routes": [
+      {
+        "areas": [
+          "Abyss_Intro"
+        ],
+        "confidence": "confirmed",
+        "note": "You entered the passage."
+      }
+    ]
+  },
+  "2-find-well-of-souls": {
+    "name": "Find the Well of Souls",
+    "routes": [
+      {
+        "areas": [
+          "Abyss_Hub"
+        ],
+        "confidence": "confirmed",
+        "note": "You entered the Abyss hub."
+      }
+    ]
+  },
+  "2-map-mastodon-badlands-shrine-of-bones": {
+    "name": "Shrine of Bones",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-map-mastodon-badlands-abyss": {
+    "name": "Abyss",
+    "exitTo": [
+      "Abyss_Intro",
+      "Abyss_Depths"
+    ],
+    "set": "abyss"
+  },
+  "2-map-mastodon-badlands-og-the-mangler": {
+    "name": "Og, the Mangler",
+    "speakers": [
+      "Og, the Mangler"
+    ],
+    "checkSurvival": true
+  },
+  "2-a-theft-of-ivory": {
+    "name": "Ekbab, Ancient Steed",
+    "requiredForAct": 2,
+    "routes": [
+      {
+        "areas": [
+          "G2_8",
+          "G2_9_1",
+          "G2_9_2",
+          "G2_12"
+        ],
+        "note": "Crossing the sandstorm requires the completed Horn of the Vastiri.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Ekbab, Ancient Steed",
+      "Iktab, the Deathlord"
+    ],
+    "checkSurvival": true
+  },
+  "2-find-sun-clan-relic": {
+    "name": "Find the Sun Clan Relic",
+    "manual": "Confirm after picking up the relic. Confirming the Ancient Vows Medallion also completes this step.",
+    "completedBy": "2-ancient-vows"
+  },
+  "2-ancient-vows": {
+    "name": "Medallion",
+    "manual": "No distinct claim event was found. Check the map and the character’s +1 Charm Slot.",
+    "review": "Check the inserted clan relics and charm slot at the altar."
+  },
+  "2-map-valley-of-the-titans-abyss": {
+    "name": "Abyss",
+    "exitTo": [
+      "Abyss_Intro",
+      "Abyss_Depths"
+    ],
+    "set": "abyss"
+  },
+  "2-map-valley-of-the-titans-essence": {
+    "name": "Essence",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "2-map-the-titan-grotto-the-titan-s-fall": {
+    "name": "The Titan's Fall",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-a-crown-of-stone": {
+    "name": "Zalmarath, the Colossus",
+    "requiredForAct": 2,
+    "routes": [
+      {
+        "areas": [
+          "G2_8",
+          "G2_9_1",
+          "G2_9_2",
+          "G2_12"
+        ],
+        "note": "Crossing the sandstorm requires the completed Horn of the Vastiri.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Zalmarath, the Colossus"
+    ],
+    "checkSurvival": true
+  },
+  "2-tradition-s-toll": {
+    "name": "Final Letter",
+    "grant": 2,
+    "lines": [
+      {
+        "area": "G2_town",
+        "prefix": "Shambrin: You found a letter?",
+        "note": "Shambrin acknowledged the letter. Check the book.",
+        "confidence": "likely"
+      },
+      {
+        "area": "G2_town",
+        "prefix": "Sekhema Asala: Why would you show me this? You fool!",
+        "note": "Asala reacted to the letter. Check the book.",
+        "confidence": "likely"
+      }
+    ],
+    "verifyReward": true,
+    "rewardCheck": "Check that you used the passive book."
+  },
+  "2-map-deshar-watchful-twins": {
+    "name": "Watchful Twins",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "2-map-deshar-the-forgotten-hollow": {
+    "name": "The Forgotten Hollow",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-map-path-of-mourning-shifting-vases": {
+    "name": "Shifting Vases",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-sisters-of-garukhan": {
+    "name": "Sisters of Garukhan",
+    "manual": "No distinct claim event was found. Check the map and the character’s +10% Lightning Resistance.",
+    "review": "Check the shrine marker and the permanent lightning resistance bonus."
+  },
+  "2-map-the-spires-of-deshar-tor-gul-the-defiler": {
+    "name": "Tor Gul, the Defiler",
+    "requiredForAct": 2,
+    "routes": [
+      {
+        "areas": [
+          "G2_12"
+        ],
+        "note": "Tor Gul guards the route to the Dreadnought.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Tor Gul, the Defiler"
+    ],
+    "checkSurvival": true
+  },
+  "2-map-the-spires-of-deshar-locust-master-of-lelag-leng": {
+    "name": "Locust Master of Lelag Leng",
+    "speakers": [
+      "Locust Master of Lelag Leng"
+    ],
+    "checkSurvival": true
+  },
+  "2-map-mawdun-quarry-faridun-war-cache": {
+    "name": "Faridun War Cache",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "2-map-mawdun-quarry-rashida-the-punisher": {
+    "name": "Rashida, the Punisher",
+    "speakers": [
+      "Rashida, the Punisher",
+      "Rashida, the Beast Driver"
+    ],
+    "checkSurvival": true
+  },
+  "2-map-mawdun-mine-rudja-dread-engineer": {
+    "name": "Rudja, Dread Engineer",
+    "requiredForAct": 2,
+    "routes": [
+      {
+        "areas": [
+          "G2_2",
+          "G2_3",
+          "G2_4_1",
+          "G2_5_1",
+          "G2_6"
+        ],
+        "note": "Rescuing the defector opens the route to the gates.",
+        "confidence": "confirmed"
+      },
+      {
+        "areas": [
+          "G2_4_1",
+          "G2_5_1",
+          "G2_6",
+          "G2_7",
+          "G2_4_2",
+          "G2_4_3",
+          "G2_5_2",
+          "G2_8"
+        ],
+        "note": "The search for the horn follows the fight at the Halani Gates.",
+        "confidence": "confirmed"
+      },
+      {
+        "areas": [
+          "G2_8",
+          "G2_9_1",
+          "G2_9_2",
+          "G2_12"
+        ],
+        "note": "Crossing the sandstorm requires the completed Horn of the Vastiri.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Rudja, Dread Engineer",
+      "Rudja, the Dread Engineer"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G2_10_2",
+        "prefix": "Risu, Faridun Defector: Winds praise you",
+        "note": "Risu thanked you after the fight.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "2-map-mawdun-mine-essence": {
+    "name": "Essence",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "2-map-mawdun-mine-entombed-acolyte": {
+    "name": "Entombed Acolyte",
+    "lines": [
+      {
+        "area": "G2_10_2",
+        "prefix": "Sanguar Acolyte:",
+        "note": "Acolyte encountered in Mawdun Mine.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "2-the-trail-of-corruption": {
+    "name": "Jamanra, the Abomination",
+    "actBoss": 2,
+    "badges": [
+      {
+        "code": "FRAct2Complete",
+        "note": "Act 2 completion achievement recorded.",
+        "zone": null
+      }
+    ],
+    "speakers": [
+      "Jamanra, the Abomination"
+    ],
+    "checkSurvival": true
+  },
+  "2-ascent-to-power": {
+    "name": "Trial of Ascendancy",
+    "badges": [
+      {
+        "code": "FRAscend1",
+        "zone": "Trial of the Sekhemas",
+        "confidence": "confirmed",
+        "note": "Ascendancy achievement in this trial."
+      },
+      {
+        "code": "FRAscend2",
+        "zone": "Trial of the Sekhemas",
+        "confidence": "confirmed",
+        "note": "Ascendancy achievement in this trial."
+      },
+      {
+        "code": "FRAscend3",
+        "zone": "Trial of the Sekhemas",
+        "confidence": "confirmed",
+        "note": "Ascendancy achievement in this trial."
+      },
+      {
+        "code": "FRAscend4",
+        "zone": "Trial of the Sekhemas",
+        "confidence": "confirmed",
+        "note": "Ascendancy achievement in this trial."
+      }
+    ]
+  },
+  "3-map-sandswept-marsh-rootdredge": {
+    "name": "Rootdredge",
+    "speakers": [
+      "Rootdredge"
+    ],
+    "checkSurvival": true
+  },
+  "3-map-sandswept-marsh-hanging-tree": {
+    "name": "Hanging Tree",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "3-orok-campfire": {
+    "name": "Orok Campfire",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "3-map-infested-barrens-troubled-camp": {
+    "name": "Troubled Camp",
+    "lines": [
+      {
+        "area": "G3_2_1",
+        "prefix": "Sebastian Carroway: Phew. Well",
+        "note": "Sebastian acknowledged surviving the attack.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G3_2_1",
+        "prefix": ": The entrance to Chimeral Wetlands has been revealed.",
+        "note": "The camp revealed the route to the wetlands.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "3-map-infested-barrens-vaal-beacon": {
+    "name": "Vaal Beacon",
+    "exitTo": [
+      "IncursionHub"
+    ],
+    "set": "beacons"
+  },
+  "3-map-infested-barrens-ant-s-nest": {
+    "name": "Ant's Nest",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "3-map-the-matlan-waterways-canal-lever": {
+    "name": "Canal Lever",
+    "requiredForAct": 3,
+    "routes": [
+      {
+        "areas": [
+          "G3_8",
+          "G3_9",
+          "G3_11",
+          "G3_12",
+          "G3_14",
+          "G3_16",
+          "G3_17"
+        ],
+        "note": "The route opens after draining the waterways.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "3-map-the-matlan-waterways-narag-s-hut": {
+    "name": "Narag's Hut",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "3-map-the-matlan-waterways-vaal-beacon": {
+    "name": "Vaal Beacon",
+    "exitTo": [
+      "IncursionHub"
+    ],
+    "set": "beacons"
+  },
+  "3-map-the-matlan-waterways-grave-findings": {
+    "name": "Grave Findings",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "3-mighty-silverfist": {
+    "name": "Mighty Silverfist",
+    "grant": 2,
+    "speakers": [
+      "Mighty Silverfist"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +2 Passive Skill Points."
+  },
+  "3-map-jungle-ruins-troubled-camp": {
+    "name": "Troubled Camp",
+    "lines": [
+      {
+        "area": "G3_3",
+        "prefix": "Gwendolyn Albright: We live to see another day",
+        "note": "Gwendolyn confirmed the camp survived.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G3_3",
+        "prefix": ": The entrance to Infested Barrens has been revealed.",
+        "note": "The camp revealed the route to the barrens.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "3-map-jungle-ruins-vaal-beacon": {
+    "name": "Vaal Beacon",
+    "exitTo": [
+      "IncursionHub"
+    ],
+    "set": "beacons"
+  },
+  "3-the-slithering-dead": {
+    "name": "Venom Draught",
+    "lines": [
+      {
+        "area": "G3_town",
+        "prefix": "Servi: Heh heh heh! Drink this.",
+        "note": "Servi offered a draught. Check that you drank it.",
+        "confidence": "signal"
+      }
+    ],
+    "review": "Check whether Servi still offers the draught or whether the chosen bonus is applied."
+  },
+  "3-map-the-venom-crypts-abyss": {
+    "name": "Abyss",
+    "exitTo": [
+      "Abyss_Intro",
+      "Abyss_Depths"
+    ],
+    "set": "abyss"
+  },
+  "3-map-the-venom-crypts-vaal-beacon": {
+    "name": "Vaal Beacon",
+    "exitTo": [
+      "IncursionHub"
+    ],
+    "set": "beacons"
+  },
+  "3-map-chimeral-wetlands-xyclucian-the-chimera": {
+    "name": "Xyclucian, the Chimera",
+    "requiredForAct": 3,
+    "routes": [
+      {
+        "areas": [
+          "G3_6_1",
+          "G3_6_2",
+          "G3_2_2",
+          "G3_8",
+          "G3_9",
+          "G3_11",
+          "G3_12",
+          "G3_14",
+          "G3_16",
+          "G3_17"
+        ],
+        "note": "The Chimera guards the Machinarium route. Trial completion is separate.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Xyclucian, the Chimera"
+    ],
+    "checkSurvival": true
+  },
+  "3-map-chimeral-wetlands-ravaged-camp": {
+    "name": "Ravaged Camp",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "3-map-chimeral-wetlands-toxic-bloom": {
+    "name": "Toxic Bloom",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "3-map-chimeral-wetlands-vaal-beacon": {
+    "name": "Vaal Beacon",
+    "exitTo": [
+      "IncursionHub"
+    ],
+    "set": "beacons"
+  },
+  "3-map-chimeral-wetlands-ritual-of-the-lost": {
+    "name": "Ritual of the Lost",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "3-blackjaw-the-remnant": {
+    "name": "Blackjaw, the Remnant",
+    "speakers": [
+      "Blackjaw, the Remnant",
+      "BlackJaw"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Use a small soul core to reach Blackjaw. Kill him and use his Flame Core.",
+    "dialogue": true
+  },
+  "3-map-jiquani-s-sanctum-zicoatl-warden-of-the-core": {
+    "name": "Zicoatl, Warden of the Core",
+    "requiredForAct": 3,
+    "routes": [
+      {
+        "areas": [
+          "G3_2_2",
+          "G3_8",
+          "G3_9",
+          "G3_11",
+          "G3_12",
+          "G3_14",
+          "G3_16",
+          "G3_17"
+        ],
+        "note": "The waterways require the Large Soul Core.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Zicoatl, Warden of the Core"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G3_6_2",
+        "prefix": "Alva: Oh dear. Now we just have to remove",
+        "note": "Alva identified the core in the construct.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "3-map-jiquani-s-sanctum-paquate-s-mechanism": {
+    "name": "Paquate's Mechanism",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "3-map-jiquani-s-sanctum-vaal-beacon": {
+    "name": "Vaal Beacon",
+    "exitTo": [
+      "IncursionHub"
+    ],
+    "set": "beacons"
+  },
+  "3-map-jiquani-s-sanctum-colossus-of-corruption": {
+    "name": "Colossus of Corruption",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "3-tribal-vengeance": {
+    "name": "Ignagduk, the Bog Witch",
+    "badges": [
+      {
+        "code": "FRGemSkull2",
+        "note": "Gemrot Skull achievement recorded.",
+        "zone": null,
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Ignagduk, the Bog Witch"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +30 Spirit.",
+    "dialogue": true
+  },
+  "3-find-molten-vault": {
+    "name": "Find Molten Vault",
+    "routes": [
+      {
+        "areas": [
+          "G3_9"
+        ],
+        "confidence": "confirmed",
+        "note": "You entered the vault from the campaign."
+      }
+    ]
+  },
+  "3-treasures-of-utzaal": {
+    "name": "Mektul, the Forgemaster",
+    "speakers": [
+      "Mektul, the Forgemaster"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Enter from the Drowned City. Kill Mektul before the lava closes in. Return the hammer to Oswald for the bench, gem, orb and gold.",
+    "lines": [
+      {
+        "area": "G3_town",
+        "prefix": "Oswald: Came back alive, did you? I'll organise",
+        "note": "Oswald acknowledged the return from the forge. Check the bench.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "3-map-the-molten-vault-molten-flow": {
+    "name": "Molten Flow",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "3-map-the-molten-vault-cooled-bridge": {
+    "name": "Cooled Bridge",
+    "shared": "3-map-the-molten-vault-molten-flow"
+  },
+  "3-the-trials-of-chaos": {
+    "name": "Ultimatum",
+    "badges": [
+      {
+        "code": "FRAscend1",
+        "confidence": "confirmed",
+        "note": "Ascendancy achievement recorded. At least two points unlocked from any trial count for Ultimatum."
+      },
+      {
+        "code": "FRAscend2",
+        "confidence": "confirmed",
+        "note": "Ascendancy achievement recorded. At least two points unlocked from any trial count for Ultimatum."
+      },
+      {
+        "code": "FRAscend3",
+        "confidence": "confirmed",
+        "note": "Ascendancy achievement recorded. At least two points unlocked from any trial count for Ultimatum."
+      },
+      {
+        "code": "FRAscend4",
+        "confidence": "confirmed",
+        "note": "Ascendancy achievement recorded. At least two points unlocked from any trial count for Ultimatum."
+      }
+    ],
+    "lines": [
+      {
+        "area": "G3_10",
+        "prefix": "The Trialmaster: May the strong grow even stronger",
+        "note": "The Trialmaster delivered the closing challenge line. Check the altar.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "3-map-apex-of-filth-the-queen-of-filth": {
+    "name": "The Queen of Filth",
+    "requiredForAct": 3,
+    "routes": [
+      {
+        "areas": [
+          "G3_12",
+          "G3_14",
+          "G3_16",
+          "G3_17"
+        ],
+        "note": "Entry requires the Temple Door Idol.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Queen of Filth"
+    ],
+    "checkSurvival": true
+  },
+  "3-map-apex-of-filth-bubbling-respite": {
+    "name": "Bubbling Respite",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "3-map-apex-of-filth-gnawing-alcove": {
+    "name": "Gnawing Alcove",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "3-map-temple-of-kopec-ketzuli-high-priest-of-the-sun": {
+    "name": "Ketzuli, High Priest of the Sun",
+    "requiredForAct": 3,
+    "routes": [
+      {
+        "areas": [
+          "G3_14",
+          "G3_16",
+          "G3_17"
+        ],
+        "note": "Travel to the past requires the Kopec ritual.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Ketzuli, High Priest of the Sun"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G3_12",
+        "prefix": "Alva: The apex - it's opening",
+        "note": "Alva opened the apex after the ritual.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "3-map-utzaal-viper-napuatzi": {
+    "name": "Viper Napuatzi",
+    "requiredForAct": 3,
+    "routes": [
+      {
+        "areas": [
+          "G3_16",
+          "G3_17"
+        ],
+        "note": "The path to Aggorat requires rescuing Alva.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Viper Napuatzi"
+    ],
+    "checkSurvival": true
+  },
+  "3-map-utzaal-chaos-statue": {
+    "name": "Chaos Statue",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "3-map-utzaal-peculiar-fortunes": {
+    "name": "Peculiar Fortunes",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "3-find-sacrificial-heart": {
+    "name": "Find the Sacrificial Heart",
+    "manual": "Confirm when you pick up the heart, or let Blood Sacrifice in Aggorat complete this step.",
+    "completedBy": "3-sacrificial-heart"
+  },
+  "3-sacrificial-heart": {
+    "name": "Blood Sacrifice",
+    "grant": 2
+  },
+  "3-map-aggorat-peculiar-fortunes": {
+    "name": "Peculiar Fortunes",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "3-legacy-of-the-vaal": {
+    "name": "Doryani, Royal Thaumaturge",
+    "actBoss": 3,
+    "badges": [
+      {
+        "code": "FRAct3Complete",
+        "note": "Act 3 completion achievement recorded.",
+        "zone": null
+      }
+    ],
+    "speakers": [
+      "Doryani, Royal Thaumaturge"
+    ],
+    "checkSurvival": true
+  },
+  "4-the-blind-beast": {
+    "name": "The Blind Beast",
+    "speakers": [
+      "The Blind Beast"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Kill the Blind Beast. Check for the Sulphite Potion and drink it for lightning resistance. The quest data also lists an Uncut Skill Gem.",
+    "review": "Check the Sulphite Potion and lightning resistance reward."
+  },
+  "4-map-isle-of-kin-torn-map-piece": {
+    "name": "Torn Map Piece",
+    "routes": [
+      {
+        "areas": [
+          "Plunder's Point"
+        ],
+        "note": "Reaching Plunder's Point suggests the clues were collected. Individual pickups are not logged.",
+        "confidence": "likely"
+      }
+    ],
+    "set": "fragments"
+  },
+  "4-map-isle-of-kin-doomed-mine": {
+    "name": "Doomed Mine",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "4-map-isle-of-kin-beast-pen": {
+    "name": "Beast Pen",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "4-land-of-the-kin": {
+    "name": "Krutog, Lord of Kin",
+    "speakers": [
+      "Krutog, Lord of Kin"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G4_1_2",
+        "prefix": "Matiki: Open this bloody cage!",
+        "note": "Matiki called for release after this island boss fell. Check the cage separately.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_1_2",
+        "prefix": "The Hooded One: Now, we must find the others. Make haste.",
+        "note": "The Hooded One acknowledged the first weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_1_2",
+        "prefix": "The Hooded One: Look for the last piece.",
+        "note": "The Hooded One acknowledged the second weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_1_2",
+        "prefix": "The Hooded One: This is the final piece. We have succeeded.",
+        "note": "The Hooded One acknowledged the final weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "4-map-volcanic-warrens-magma-twins": {
+    "name": "Magma Twins",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "4-map-kedge-bay-torn-map-piece": {
+    "name": "Torn Map Piece",
+    "routes": [
+      {
+        "areas": [
+          "Plunder's Point"
+        ],
+        "note": "Reaching Plunder's Point suggests the clues were collected. Individual pickups are not logged.",
+        "confidence": "likely"
+      }
+    ],
+    "set": "fragments"
+  },
+  "4-map-kedge-bay-marooned-bathysphere": {
+    "name": "Marooned Bathysphere",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "4-dark-mists": {
+    "name": "Captain Hartlin",
+    "speakers": [
+      "Captain Hartlin"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G4_2_2",
+        "prefix": "Freya Hartlin: Heh heh... thank you kindly... I am finally free",
+        "note": "Freya was freed with the spikes made after Hartlin fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_2_2",
+        "prefix": "Captain Hartlin: Do not... believe his lies",
+        "note": "Hartlin’s apparent final dialogue.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "4-tribal-medicine": {
+    "name": "Great White One",
+    "speakers": [
+      "Great White One"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Deliver the Great White One’s fin to Kaimana. Kaom increases armour, evasion and energy shield by 30%. Rakiata gives elemental mitigation, deflection and faster shield recharge.",
+    "review": "Check Kaimana’s blessing after returning the fin."
+  },
+  "4-map-whakapanu-island-dread-crab": {
+    "name": "Dread Crab",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "4-map-whakapanu-island-torn-map-piece": {
+    "name": "Torn Map Piece",
+    "routes": [
+      {
+        "areas": [
+          "Plunder's Point"
+        ],
+        "note": "Reaching Plunder's Point suggests the clues were collected. Individual pickups are not logged.",
+        "confidence": "likely"
+      }
+    ],
+    "set": "fragments"
+  },
+  "4-whakapanu-island": {
+    "name": "Diamora, Song of Death",
+    "speakers": [
+      "Diamora, Song of Death",
+      "Diamora, the Song of Death"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G4_3_2",
+        "prefix": "Diamora, the Song of Death: We could have been",
+        "note": "Diamora’s apparent final dialogue.",
+        "confidence": "likely"
+      },
+      {
+        "area": "G4_3_2",
+        "prefix": "Matiki: Good work! Come over here.",
+        "note": "Matiki called for release after this island boss fell. Check the cage separately.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_3_2",
+        "prefix": "The Hooded One: Now, we must find the others. Make haste.",
+        "note": "The Hooded One acknowledged the first weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_3_2",
+        "prefix": "The Hooded One: Look for the last piece.",
+        "note": "The Hooded One acknowledged the second weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_3_2",
+        "prefix": "The Hooded One: This is the final piece. We have succeeded.",
+        "note": "The Hooded One acknowledged the final weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "4-siren-pearl": {
+    "name": "Beckoning Clam",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "4-hostile-takeover": {
+    "name": "Shoreline Hideout",
+    "exitTo": [
+      "HideoutShoreline"
+    ],
+    "lines": [
+      {
+        "area": "G4_3_2",
+        "prefix": "Ange: Here we are!",
+        "note": "Ange arrived at the hideout entrance.",
+        "confidence": "signal"
+      }
+    ],
+    "hideoutCue": true,
+    "review": "Visiting another player’s hideout cannot establish ownership. Check Ange’s hideout options."
+  },
+  "4-navali-s-rest": {
+    "name": "Navali's Rest",
+    "manual": "No distinct claim event was found. Check the map and the character’s +5% Maximum Mana.",
+    "review": "Check the shrine in the Silent Hall for the mana bonus."
+  },
+  "4-trial-of-the-ancestors": {
+    "name": "Yama The White",
+    "routes": [
+      {
+        "areas": [
+          "G4_4_3"
+        ],
+        "note": "Yama grants passage to the trial. Check the tattoo separately.",
+        "confidence": "likely"
+      }
+    ],
+    "grant": 2,
+    "speakers": [
+      "Yama The White"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G4_4_2",
+        "prefix": "Yama The White: Ahhh! Okay, okay. Yama sees you. You are worthy",
+        "note": "Yama conceded. Check the passive point tattoo.",
+        "confidence": "likely"
+      },
+      {
+        "area": "G4_4_3",
+        "prefix": "Navali: It is done! The guest is worthy",
+        "note": "Navali acknowledged Yama’s defeat. Check the tattoo.",
+        "confidence": "likely"
+      }
+    ],
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +2 Passive Skill Points."
+  },
+  "4-map-halls-of-the-dead-ancestral-tattoos": {
+    "name": "Ancestral Tattoos",
+    "lines": [
+      {
+        "area": "G4_4_1",
+        "prefix": "Hinekora: The Ancestors see you. You are welcome",
+        "note": "Hinekora granted access to the halls. Check all three tattoo choices.",
+        "confidence": "signal"
+      },
+      {
+        "area": "G4_4_2",
+        "prefix": "Hinekora: The warrior emerges from the caldera",
+        "note": "Hinekora acknowledged the end of Ngamahu’s test.",
+        "confidence": "Ngamahu"
+      },
+      {
+        "area": "G4_4_2",
+        "prefix": "Hinekora: The cycle of life continues",
+        "note": "Hinekora acknowledged the end of Tawhoa’s test.",
+        "confidence": "Tawhoa"
+      },
+      {
+        "area": "G4_4_2",
+        "prefix": "Hinekora: The sea holds many secrets",
+        "note": "Hinekora acknowledged the end of Tasalio’s test.",
+        "confidence": "Tasalio"
+      }
+    ],
+    "dialogue": true,
+    "tests": [
+      "Tawhoa",
+      "Ngamahu",
+      "Tasalio"
+    ],
+    "verifyReward": true,
+    "rewardCheck": "Check each of the three tattoo choices. The dialogue records the tests, not the choices."
+  },
+  "4-map-abandoned-prison-the-armoury": {
+    "name": "The Armoury",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "4-map-abandoned-prison-forgotten-cells": {
+    "name": "Forgotten Cells",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "4-map-abandoned-prison-veron-eternal-vivisector": {
+    "name": "Veron, Eternal Vivisector",
+    "speakers": [
+      "Veron, Eternal Vivisector"
+    ],
+    "checkSurvival": true
+  },
+  "4-goddess-of-justice": {
+    "name": "Goddess of Justice",
+    "manual": "No distinct claim event was found. Check the map and the character’s +30% Flask Recovery.",
+    "review": "Check the statue for the active flask recovery choice."
+  },
+  "4-abandoned-prison": {
+    "name": "The Prisoner",
+    "speakers": [
+      "The Prisoner"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G4_5_2",
+        "prefix": "Matiki: You killed the unkillable!",
+        "note": "Matiki called for release after this island boss fell. Check the cage separately.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_5_2",
+        "prefix": "The Hooded One: Now, we must find the others. Make haste.",
+        "note": "The Hooded One acknowledged the first weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_5_2",
+        "prefix": "The Hooded One: Look for the last piece.",
+        "note": "The Hooded One acknowledged the second weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_5_2",
+        "prefix": "The Hooded One: This is the final piece. We have succeeded.",
+        "note": "The Hooded One acknowledged the final weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "4-map-solitary-confinement-ichor-of-isolation": {
+    "name": "Ichor of Isolation",
+    "lines": [
+      {
+        "area": "G4_5_2",
+        "prefix": ": The Eternal Blood Basin has been revealed.",
+        "note": "The blood basin was revealed in the prison.",
+        "confidence": "signal"
+      },
+      {
+        "area": "G4_5_2",
+        "prefix": "Sanguar Acolyte:",
+        "note": "An acolyte appeared at the prison rite.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "4-shrike-island": {
+    "name": "Scourge of the Skies",
+    "speakers": [
+      "Scourge of the Skies"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G4_7",
+        "prefix": "Matiki: Now I'm getting out of this bloody nest!",
+        "note": "Matiki called for release after this island boss fell. Check the cage separately.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_7",
+        "prefix": "The Hooded One: Now, we must find the others. Make haste.",
+        "note": "The Hooded One acknowledged the first weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_7",
+        "prefix": "The Hooded One: Look for the last piece.",
+        "note": "The Hooded One acknowledged the second weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G4_7",
+        "prefix": "The Hooded One: This is the final piece. We have succeeded.",
+        "note": "The Hooded One acknowledged the final weapon piece here after the island boss fell.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "4-map-shrike-island-torn-map-piece": {
+    "name": "Torn Map Piece",
+    "routes": [
+      {
+        "areas": [
+          "Plunder's Point"
+        ],
+        "note": "Reaching Plunder's Point suggests the clues were collected. Individual pickups are not logged.",
+        "confidence": "likely"
+      }
+    ],
+    "set": "fragments"
+  },
+  "4-utopia": {
+    "name": "Torvian, Hand of the Saviour",
+    "requiredForAct": 4,
+    "routes": [
+      {
+        "areas": [
+          "G4_10",
+          "G4_11_1a",
+          "G4_11_1b",
+          "G4_11_2"
+        ],
+        "note": "Torvian guards the Excavation.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Torvian, Hand of the Saviour"
+    ],
+    "checkSurvival": true
+  },
+  "4-map-arastas-golden-bells": {
+    "name": "Golden Bells",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "4-map-the-excavation-benedictus-first-herald": {
+    "name": "Benedictus, First Herald",
+    "requiredForAct": 4,
+    "routes": [
+      {
+        "areas": [
+          "G4_11_1a",
+          "G4_11_1b",
+          "G4_11_2"
+        ],
+        "note": "Pursuing Tavakai follows the Excavation confrontation.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Benedictus, First Herald",
+      "Benedictus, First Herald of Utopia"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G4_10",
+        "prefix": "The Hooded One: This will take most of my strength",
+        "note": "The Hooded One began opening the excavated site.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "4-map-ngakanu-mad-butcher": {
+    "name": "Mad Butcher",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "4-map-ngakanu-abyss": {
+    "name": "Abyss",
+    "exitTo": [
+      "Abyss_Intro",
+      "Abyss_Depths"
+    ],
+    "set": "abyss"
+  },
+  "4-map-heart-of-the-tribe-tavakai-tukohama-chieftain": {
+    "name": "Tavakai, Tukohama Chieftain",
+    "actBoss": 4,
+    "badges": [
+      {
+        "code": "FRAct4Complete",
+        "note": "Act 4 completion achievement recorded.",
+        "zone": null
+      }
+    ],
+    "speakers": [
+      "Tavakai, Tukohama Chieftain",
+      "Tavakai",
+      "Tavakai, the Chieftain"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G4_11_2",
+        "prefix": "The Hooded One: It is over, Tavakai",
+        "note": "The Hooded One ended the confrontation.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "4-map-heart-of-the-tribe-meeting-house": {
+    "name": "Meeting House",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "4-map-plunder-s-point-remote-station": {
+    "name": "Remote Station",
+    "badges": [
+      {
+        "code": "FRKalguuranTombAct4Entered",
+        "note": "Entered the Kalguuran tomb. Check for the Verisium Anvil in Kingsmarch.",
+        "zone": "Plunder's Point",
+        "confidence": "signal"
+      }
+    ],
+    "lines": [
+      {
+        "area": "G4_13",
+        "prefix": "Farrow: We can definitely use this",
+        "note": "Farrow found ancient Verisium at the post. Verify the Anvil unlock in Kingsmarch.",
+        "confidence": "likely"
+      },
+      {
+        "area": "G4_13",
+        "prefix": "Dannig: Well then. You made short work",
+        "note": "Dannig reported the expedition battle was over.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "5-map-oriath-harbour-odyg-the-watch-sergeant": {
+    "name": "Odyg, the Watch Sergeant",
+    "requiredForAct": 5,
+    "routes": [
+      {
+        "areas": [
+          "G5_town",
+          "G5_2",
+          "G5_3_1",
+          "G5_5"
+        ],
+        "note": "Odyg blocks the route into the Hideaway.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Odyg, the Watch Sergeant"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-oriath-harbour-the-admiral": {
+    "name": "The Admiral",
+    "speakers": [
+      "The Admiral",
+      "Admiral Korvan, the Festering"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-oriath-harbour-the-fair-marylene": {
+    "name": "The Fair Marylene",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-slums-of-theopolis-ursea-matron-of-the-slumborn": {
+    "name": "Ursea, Matron of the Slumborn",
+    "speakers": [
+      "Ursea, Matron of the Slumborn"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-slums-of-theopolis-humble-convent": {
+    "name": "Humble Convent",
+    "speakers": [
+      "Constance, Disgraced Nun"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-slums-of-theopolis-hanging-yard": {
+    "name": "Hanging Yard",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "5-map-slums-of-theopolis-thieves-hollows": {
+    "name": "Thieves' Hollows",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-the-cisterns-rafe-s-confession": {
+    "name": "Rafe's Confession",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-the-cisterns-the-vermin-lord": {
+    "name": "The Vermin Lord",
+    "requiredForAct": 5,
+    "routes": [
+      {
+        "areas": [
+          "G5_5",
+          "G5_6",
+          "G5_7",
+          "G5_8_1",
+          "G5_9",
+          "G5_10",
+          "G5_11"
+        ],
+        "note": "The Plaza route passes the Vermin Lord. The waterwheel is separate.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Vermin Lord"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-the-cisterns-skittering-horror": {
+    "name": "Skittering Horror",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "5-map-the-cisterns-smugglers-stashes": {
+    "name": "Smugglers' Stashes",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-restoring-the-supply": {
+    "name": "Waterwheel",
+    "lines": [
+      {
+        "area": "G5_town",
+        "prefix": "Elwynian: You have my thanks",
+        "note": "Elwynian thanked you after the Cisterns. Check the vial.",
+        "confidence": "signal",
+        "requiresVisit": true
+      }
+    ]
+  },
+  "5-pleasure-and-pain": {
+    "name": "Theater of Flesh",
+    "grant": 2,
+    "speakers": [
+      "Theater of Flesh",
+      "Armando, the Showman"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +2 Passive Skill Points.",
+    "dialogue": true
+  },
+  "5-map-den-of-pleasure-madam-s-quarters": {
+    "name": "Madam's Quarters",
+    "speakers": [
+      "Madam Valora"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-plaza-of-patrons-reverent-fountain": {
+    "name": "Reverent Fountain",
+    "speakers": [
+      "Reverent Fountain",
+      "The Profane Colossus"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-plaza-of-patrons-the-profane-colossus": {
+    "name": "The Profane Colossus",
+    "shared": "5-map-plaza-of-patrons-reverent-fountain"
+  },
+  "5-map-plaza-of-patrons-gallery-of-heroes": {
+    "name": "Gallery of Heroes",
+    "speakers": [
+      "Gnaeus, the Fell Sculptor"
+    ],
+    "checkSurvival": true
+  },
+  "5-dear-veronica": {
+    "name": "Thrax, Cyclops of Trarthus",
+    "grant": 2,
+    "speakers": [
+      "Thrax, Cyclops of Trarthus"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +2 Passive Skill Points.",
+    "dialogue": true
+  },
+  "5-map-the-grand-arena-a-survivor": {
+    "name": "A Survivor...?",
+    "lines": [
+      {
+        "area": "G5_6",
+        "prefix": "Cassius, the Wounded:",
+        "note": "Cassius responded in the arena. Check the body.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "5-map-the-grand-arena-undead-gladiator": {
+    "name": "Undead Gladiator",
+    "shared": "5-map-the-grand-arena-a-survivor"
+  },
+  "5-map-the-grand-arena-beasts-of-the-arena": {
+    "name": "Beasts of the Arena",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "5-map-eternal-pantheon-auria-s-last-disciple": {
+    "name": "Auria's Last Disciple",
+    "speakers": [
+      "Auria's Last Disciple",
+      "Phanos, Last Disciple of Auria"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G5_7",
+        "prefix": "Phanos, Last Disciple of Auria: Auria! I have found your next",
+        "note": "Phanos’s apparent final dialogue.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "5-map-eternal-pantheon-dark-descent": {
+    "name": "Dark Descent",
+    "speakers": [
+      "Severian, Cleric of Sin"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-eternal-pantheon-ring-of-statues": {
+    "name": "Ring of Statues",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "5-map-the-hallowed-tombs-plagued-groundskeeper": {
+    "name": "Plagued Groundskeeper",
+    "speakers": [
+      "Plagued Groundskeeper",
+      "Derian, Plagued Groundskeeper"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-the-hallowed-tombs-cemetery-block": {
+    "name": "Cemetery Block",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-the-hallowed-tombs-sanguar-tomb": {
+    "name": "Sanguar Tomb",
+    "lines": [
+      {
+        "area": "G5_8_1",
+        "prefix": "Sanguar Acolyte:",
+        "note": "An acolyte appeared at the tomb.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "5-the-blighted": {
+    "name": "Source of the Blight",
+    "speakers": [
+      "Source of the Blight",
+      "Heart of the Blight",
+      "The Blighted Revulsion"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Enter from the Hallowed Tombs. Destroy the heart and kill the Blighted Revulsion. Use the Gemcrust Skull, then claim the gem from Elwynian.",
+    "dialogue": true
+  },
+  "5-map-blighted-crypt-guarded-nest": {
+    "name": "Guarded Nest",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "5-map-blighted-crypt-notable-sarcophagus": {
+    "name": "Notable Sarcophagus",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-gardens-of-cecilia-anatolia-the-dawn-artist": {
+    "name": "Anatolia, the Dawn Artist",
+    "speakers": [
+      "Anatolia, the Dawn Artist"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G5_9",
+        "prefix": "Anatolia, the Dawn Artist: You will never know",
+        "note": "Anatolia’s apparent final dialogue.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "5-map-gardens-of-cecilia-hedge-maze": {
+    "name": "Hedge Maze",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-gardens-of-cecilia-overgrown-greenhouse": {
+    "name": "Overgrown Greenhouse",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "5-map-gardens-of-cecilia-unfinished-match": {
+    "name": "Unfinished Match",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-fallen-estates-the-gemling-commander": {
+    "name": "The Gemling Commander",
+    "speakers": [
+      "The Gemling Commander",
+      "Ayon, Gemling Commander"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-fallen-estates-wine-cellar": {
+    "name": "Wine Cellar",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-estate-of-the-high-templar-the-dining-hall": {
+    "name": "The Dining Hall",
+    "requiredForAct": 5,
+    "routes": [
+      {
+        "areas": [
+          "G5_12",
+          "G5_13",
+          "G5_14",
+          "G5_15",
+          "G5_16"
+        ],
+        "note": "The dining hall passage opens after Siro falls.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Dining Hall",
+      "Siro, the Tortured Beast"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G5_11",
+        "prefix": ": An empty plinth.",
+        "note": "The dining hall bust puzzle was inspected.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "5-map-estate-of-the-high-templar-gemling-apparatus": {
+    "name": "Gemling Apparatus",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-estate-of-the-high-templar-dominus-bedchamber": {
+    "name": "Dominus' Bedchamber",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-estate-of-the-high-templar-exhibit-of-wealth": {
+    "name": "Exhibit of Wealth",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-estate-of-the-high-templar-hidden-room": {
+    "name": "Hidden Room",
+    "lines": [
+      {
+        "area": "G5_11",
+        "prefix": ": Something slides open elsewhere in the house.",
+        "note": "A concealed passage opened. Check the map device.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "5-map-estate-of-the-high-templar-inert-map-device": {
+    "name": "Inert Map Device",
+    "shared": "5-map-estate-of-the-high-templar-hidden-room"
+  },
+  "5-map-the-undercroft-shuddering-pit": {
+    "name": "Shuddering Pit",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "5-map-the-undercroft-makeshift-prison": {
+    "name": "Makeshift Prison",
+    "lines": [
+      {
+        "area": "G5_12",
+        "prefix": "Deranged Man:",
+        "note": "Rafe spoke in the Undercroft.",
+        "confidence": "signal"
+      },
+      {
+        "area": "G5_12",
+        "prefix": "Deranged Man: <i>{Leaking pipes and dripping stone",
+        "note": "Rafe started giving directions after asking for help. Check the cell.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "5-map-the-undercroft-suspicious-vase": {
+    "name": "Suspicious Vase",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "5-map-the-undercroft-smuggler-s-stash": {
+    "name": "Smuggler's Stash",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-cradle-of-the-nine-the-ceremony": {
+    "name": "The Ceremony",
+    "requiredForAct": 5,
+    "routes": [
+      {
+        "areas": [
+          "G5_14",
+          "G5_15",
+          "G5_16"
+        ],
+        "note": "The ceremony and Paulius precede the Procession Hall.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Ceremony",
+      "Paulius, Protector of the Nine"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G5_13",
+        "prefix": "Essie, the Missing Child: What!? You can't die",
+        "note": "Essie reacted to Paulius falling.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "5-map-cradle-of-the-nine-rector-austerus-headmaster": {
+    "name": "Rector Austerus, Headmaster",
+    "speakers": [
+      "Rector Austerus, Headmaster"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-cradle-of-the-nine-oriana-s-office": {
+    "name": "Oriana's Office",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-cradle-of-the-nine-children-s-library": {
+    "name": "Children's Library",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "5-map-the-procession-hall-nero-pontifex-of-utopia": {
+    "name": "Nero, Pontifex of Utopia",
+    "requiredForAct": 5,
+    "routes": [
+      {
+        "areas": [
+          "G5_15",
+          "G5_16"
+        ],
+        "note": "Defeating Nero opens the way to the Noble Terraces.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "Nero, Pontifex of Utopia"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-the-procession-hall-truth-s-hand": {
+    "name": "Truth's Hand",
+    "speakers": [
+      "Sicarius, Hand of Truth"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-the-procession-hall-forgotten-tithings": {
+    "name": "Forgotten Tithings",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-noble-terraces-the-order-s-gavel": {
+    "name": "The Order's Gavel",
+    "requiredForAct": 5,
+    "routes": [
+      {
+        "areas": [
+          "G5_16"
+        ],
+        "note": "The Sea Gate must be opened before reaching the square.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Order's Gavel",
+      "Magnus, Gavel of the Saviour"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G5_15",
+        "prefix": "Cedrus: Time to join our allies. To war",
+        "note": "Cedrus ordered the advance through the gate.",
+        "confidence": "confirmed"
+      },
+      {
+        "area": "G5_15",
+        "prefix": "Cedrus: We made it. Now",
+        "note": "Cedrus reached the gate after the battle.",
+        "confidence": "likely"
+      }
+    ]
+  },
+  "5-map-noble-terraces-tolling-bells": {
+    "name": "Tolling Bells",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "5-map-square-of-the-saviour-lumerius-bringer-of-utopia": {
+    "name": "Lumerius, Bringer of Utopia",
+    "actBoss": 5,
+    "badges": [
+      {
+        "code": "FRAct5Complete",
+        "note": "Act 5 completion achievement recorded.",
+        "zone": null
+      }
+    ],
+    "speakers": [
+      "Lumerius, Bringer of Utopia",
+      "Lumerius, the Saviour"
+    ],
+    "checkSurvival": true
+  },
+  "5-map-square-of-the-saviour-twilight-bureaus": {
+    "name": "Twilight Bureaus",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "6-saving-the-sekhema": {
+    "name": "The Divine Sekhema",
+    "requiredForAct": 6,
+    "routes": [
+      {
+        "areas": [
+          "G6_5",
+          "G6_6_1",
+          "G6_6_2"
+        ],
+        "note": "The survivors must be freed before confronting Oriana.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Divine Sekhema",
+      "Asala, the Divine Sekhema"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G6_2",
+        "prefix": "The Hooded One: I shall free her",
+        "note": "The Hooded One began freeing Asala.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "6-map-asala-s-dream-ivory-allegiance": {
+    "name": "Ivory Allegiance",
+    "manual": "A generic rare kill cannot identify this encounter. Check the map icon."
+  },
+  "6-map-asala-s-dream-serene-interloper": {
+    "name": "Serene Interloper",
+    "lines": [
+      {
+        "area": "G6_2",
+        "prefix": "Kaladi, the Water Priestess: Break the dam",
+        "note": "Kaladi spoke in Asala’s Dream. Check her release.",
+        "confidence": "signal"
+      }
+    ]
+  },
+  "6-map-asala-s-dream-kaladi-the-water-priestess": {
+    "name": "Kaladi, the Water Priestess",
+    "shared": "6-map-asala-s-dream-serene-interloper"
+  },
+  "6-saving-the-thaumaturge": {
+    "name": "The Prodigium",
+    "requiredForAct": 6,
+    "routes": [
+      {
+        "areas": [
+          "G6_5",
+          "G6_6_1",
+          "G6_6_2"
+        ],
+        "note": "The survivors must be freed before confronting Oriana.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Prodigium",
+      "Doryani, the Prodigium"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G6_3",
+        "prefix": "The Hooded One: I will untether him",
+        "note": "The Hooded One began freeing Doryani.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "6-saving-the-chieftain": {
+    "name": "The Ngakuramakoi",
+    "requiredForAct": 6,
+    "routes": [
+      {
+        "areas": [
+          "G6_5",
+          "G6_6_1",
+          "G6_6_2"
+        ],
+        "note": "The survivors must be freed before confronting Oriana.",
+        "confidence": "confirmed"
+      }
+    ],
+    "speakers": [
+      "The Ngakuramakoi",
+      "Tavakai, The Ngakuramakoi"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G6_4",
+        "prefix": "The Hooded One: I will free him",
+        "note": "The Hooded One began freeing Tavakai.",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  "6-map-tavakai-s-dream-jade-legacy": {
+    "name": "Jade Legacy",
+    "speakers": [
+      "Akoya"
+    ],
+    "checkSurvival": true
+  },
+  "6-oriana-the-fractured": {
+    "name": "Church of the Fractured",
+    "requiredForAct": 6,
+    "routes": [
+      {
+        "areas": [
+          "G6_6_1",
+          "G6_6_2"
+        ],
+        "note": "Oriana must fall before the final advance. Check the book separately.",
+        "confidence": "confirmed"
+      }
+    ],
+    "grant": 2,
+    "speakers": [
+      "Church of the Fractured",
+      "Oriana, the Fractured"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G6_5",
+        "prefix": "The Hooded One: Now, all that remains",
+        "note": "The Hooded One confirmed only the Beast remained. Check the passive book separately.",
+        "confidence": "confirmed"
+      }
+    ],
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +2 Passive Skill Points.",
+    "dialogue": true
+  },
+  "6-map-domain-of-the-beast-essences": {
+    "name": "Essences",
+    "manual": "No distinct interaction was found for this marker. Check its state on the map."
+  },
+  "6-the-edge-of-oblivion": {
+    "name": "The Beast",
+    "actBoss": 6,
+    "badges": [
+      {
+        "code": "FRAct6Complete",
+        "note": "Act 6 completion achievement recorded.",
+        "zone": null
+      }
+    ],
+    "grant": 2,
+    "speakers": [
+      "The Beast"
+    ],
+    "checkSurvival": true,
+    "lines": [
+      {
+        "area": "G6_6_2",
+        "prefix": "The Hooded One: And so at last... it is done",
+        "note": "The Hooded One declared the fight over. Check Doryani’s reward separately.",
+        "confidence": "confirmed"
+      }
+    ],
+    "verifyReward": true,
+    "rewardCheck": "Check that the character received +2 Passive Skill Points."
+  },
+  "6-map-nexus-of-nightmare-strongboxes": {
+    "name": "Strongboxes",
+    "manual": "The log does not identify this container or its loot. Check its map icon."
+  },
+  "4-dark-mists-tome": {
+    "name": "Dark Mists",
+    "grant": 2,
+    "speakers": [
+      "Omniphobia, Fear Manifest",
+      "Omniphobia"
+    ],
+    "checkSurvival": true,
+    "verifyReward": true,
+    "rewardCheck": "Check that you used the Mist-shrouded Tome from Tujen."
+  }
+}

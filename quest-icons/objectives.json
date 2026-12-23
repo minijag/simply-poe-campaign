@@ -1,0 +1,1286 @@
+[
+  [
+    1,
+    "The Riverbank",
+    "The Bloated Miller",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "Clearfell",
+    "Beira of the Rotten Pack",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    1,
+    "Clearfell",
+    "Mysterious Campsite",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    1,
+    "Mud Burrow",
+    "The Devourer",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "The Grelwood",
+    "The Brambleghast",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "The Grelwood",
+    "The Tree of Souls",
+    "WorldMapContentTreeOfSouls.webp"
+  ],
+  [
+    1,
+    "The Grelwood",
+    "Witch Hut",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    1,
+    "The Grelwood",
+    "Areagne, Forgotten Witch",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    1,
+    "The Grelwood",
+    "Dead Courier",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    1,
+    "The Red Vale",
+    "The Rust King",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "The Red Vale",
+    "Tarnished Skeletons",
+    "WorldMapContentCamp.webp"
+  ],
+  [
+    1,
+    "The Grim Tangle",
+    "Ervig, the Rotten Druid",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "Cemetery of the Eternals",
+    "Lachlann of Endless Lament",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "Cemetery of the Eternals",
+    "Ancient Ruin",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    1,
+    "Cemetery of the Eternals",
+    "Knight's Grave",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    1,
+    "Mausoleum of the Praetor",
+    "Draven, the Eternal Praetor",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "Mausoleum of the Praetor",
+    "Forgotten Riches",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    1,
+    "Mausoleum of the Praetor",
+    "Rite of Blood",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "Tomb of the Consort",
+    "Asinia, the Praetor's Consort",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "Tomb of the Consort",
+    "Embattled Trove",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    1,
+    "Hunting Grounds",
+    "The Crowbell",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    1,
+    "Hunting Grounds",
+    "Ritual Altar",
+    "WorldMapContentRitual.webp"
+  ],
+  [
+    1,
+    "Hunting Grounds",
+    "Dryadic Ritual",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    1,
+    "Freythorn",
+    "The King in the Mists",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    1,
+    "Ogham Farmlands",
+    "Una's Hut",
+    "WorldMapContentUnaLute.webp"
+  ],
+  [
+    1,
+    "Ogham Farmlands",
+    "Crop Circle",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    1,
+    "Ogham Farmlands",
+    "The Winter Henge",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    1,
+    "Ogham Village",
+    "Renly's Workshop",
+    "WorldMapContentRenlyForge.webp"
+  ],
+  [
+    1,
+    "Ogham Village",
+    "Blacksmith Chest",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    1,
+    "Ogham Village",
+    "The Executioner",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    1,
+    "Ogham Village",
+    "Yseld, the Burning Sister",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    1,
+    "The Manor Ramparts",
+    "The Gallows",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    1,
+    "Ogham Manor",
+    "Candlemass, the Living Rite",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    1,
+    "Ogham Manor",
+    "Count Geonor",
+    "WorldMapContentActBoss.webp"
+  ],
+  [
+    2,
+    "Vastiri Outskirts",
+    "Rathbreaker",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    2,
+    "Traitor's Passage",
+    "Balbala, the Traitor",
+    "WorldMapContentBossSanctum.webp"
+  ],
+  [
+    2,
+    "Traitor's Passage",
+    "Bell Chest",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    2,
+    "The Halani Gates",
+    "Forward Command Tents",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    2,
+    "The Halani Gates",
+    "Jamanra, the Risen King",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    2,
+    "Keth",
+    "Kabala, Constrictor Queen",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    2,
+    "Keth",
+    "Abandoned Shrine",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    2,
+    "Keth",
+    "Imperilled Merchant",
+    "WorldMapContentCamp.webp"
+  ],
+  [
+    2,
+    "The Lost City",
+    "The Galleria",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    2,
+    "The Lost City",
+    "Golden Tomb",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    2,
+    "Buried Shrines",
+    "Azarian, the Forsaken Son",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    2,
+    "Buried Shrines",
+    "Guarded Sarcophagus",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    2,
+    "Buried Shrines",
+    "Elemental Offering",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    2,
+    "Mastodon Badlands",
+    "Shrine of Bones",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    2,
+    "Mastodon Badlands",
+    "Abyss",
+    "WorldMapContentAbyssChest.webp"
+  ],
+  [
+    2,
+    "Mastodon Badlands",
+    "Og, the Mangler",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    2,
+    "The Bone Pits",
+    "Ekbab, Ancient Steed",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    2,
+    "Valley of the Titans",
+    "Medallion",
+    "WorldMapContentFragmentAltarRightActive.webp"
+  ],
+  [
+    2,
+    "Valley of the Titans",
+    "Abyss",
+    "WorldMapContentAbyssChest.webp"
+  ],
+  [
+    2,
+    "Valley of the Titans",
+    "Essence",
+    "WorldMapEssence.webp"
+  ],
+  [
+    2,
+    "The Titan Grotto",
+    "The Titan's Fall",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    2,
+    "The Titan Grotto",
+    "Zalmarath, the Colossus",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    2,
+    "Deshar",
+    "Final Letter",
+    "WorldMapContentLetter.webp"
+  ],
+  [
+    2,
+    "Deshar",
+    "Watchful Twins",
+    "WorldMapContentRareMonsterSanctum.webp"
+  ],
+  [
+    2,
+    "Deshar",
+    "The Forgotten Hollow",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    2,
+    "Path of Mourning",
+    "Shifting Vases",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    2,
+    "The Spires of Deshar",
+    "Sisters of Garukhan",
+    "WorldMapContentLightningShrine.webp"
+  ],
+  [
+    2,
+    "The Spires of Deshar",
+    "Tor Gul, the Defiler",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    2,
+    "The Spires of Deshar",
+    "Locust Master of Lelag Leng",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    2,
+    "Mawdun Quarry",
+    "Faridun War Cache",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    2,
+    "Mawdun Quarry",
+    "Rashida, the Punisher",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    2,
+    "Mawdun Mine",
+    "Rudja, Dread Engineer",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    2,
+    "Mawdun Mine",
+    "Essence",
+    "WorldMapEssence.webp"
+  ],
+  [
+    2,
+    "Mawdun Mine",
+    "Entombed Acolyte",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    2,
+    "Dreadnought",
+    "Jamanra, the Abomination",
+    "WorldMapContentActBoss.webp"
+  ],
+  [
+    2,
+    "Trial of the Sekhemas",
+    "Trial of Ascendancy",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    3,
+    "Sandswept Marsh",
+    "Rootdredge",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    3,
+    "Sandswept Marsh",
+    "Hanging Tree",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    3,
+    "Sandswept Marsh",
+    "Orok Campfire",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    3,
+    "Infested Barrens",
+    "Troubled Camp",
+    "WorldMapContentCamp.webp"
+  ],
+  [
+    3,
+    "Infested Barrens",
+    "Vaal Beacon",
+    "WorldMapContentIncursion.webp"
+  ],
+  [
+    3,
+    "Infested Barrens",
+    "Ant's Nest",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    3,
+    "The Matlan Waterways",
+    "Canal Lever",
+    "WorldMapContentWaterwaysMechanism.webp"
+  ],
+  [
+    3,
+    "The Matlan Waterways",
+    "Narag's Hut",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    3,
+    "The Matlan Waterways",
+    "Vaal Beacon",
+    "WorldMapContentIncursion.webp"
+  ],
+  [
+    3,
+    "The Matlan Waterways",
+    "Grave Findings",
+    "WorldMapContentFinalRest.webp"
+  ],
+  [
+    3,
+    "Jungle Ruins",
+    "Mighty Silverfist",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    3,
+    "Jungle Ruins",
+    "Troubled Camp",
+    "WorldMapContentCamp.webp"
+  ],
+  [
+    3,
+    "Jungle Ruins",
+    "Vaal Beacon",
+    "WorldMapContentIncursion.webp"
+  ],
+  [
+    3,
+    "The Venom Crypts",
+    "Orok Poison",
+    "WorldMapContentSnakePotion.webp"
+  ],
+  [
+    3,
+    "The Venom Crypts",
+    "Venom Draught",
+    "WorldMapContentSnakePotionBlue.webp"
+  ],
+  [
+    3,
+    "The Venom Crypts",
+    "Abyss",
+    "WorldMapContentAbyssChest.webp"
+  ],
+  [
+    3,
+    "The Venom Crypts",
+    "Vaal Beacon",
+    "WorldMapContentIncursion.webp"
+  ],
+  [
+    3,
+    "Chimeral Wetlands",
+    "Xyclucian, the Chimera",
+    "WorldMapContentBossUltimatum.webp"
+  ],
+  [
+    3,
+    "Chimeral Wetlands",
+    "Ravaged Camp",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    3,
+    "Chimeral Wetlands",
+    "Toxic Bloom",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    3,
+    "Chimeral Wetlands",
+    "Vaal Beacon",
+    "WorldMapContentIncursion.webp"
+  ],
+  [
+    3,
+    "Chimeral Wetlands",
+    "Ritual of the Lost",
+    "WorldMapContentRitualPurple.webp"
+  ],
+  [
+    3,
+    "Jiquani's Machinarium",
+    "Blackjaw, the Remnant",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    3,
+    "Jiquani's Sanctum",
+    "Zicoatl, Warden of the Core",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    3,
+    "Jiquani's Sanctum",
+    "Paquate's Mechanism",
+    "WorldMapContentCorruptionAltar.webp"
+  ],
+  [
+    3,
+    "Jiquani's Sanctum",
+    "Vaal Beacon",
+    "WorldMapContentIncursion.webp"
+  ],
+  [
+    3,
+    "Jiquani's Sanctum",
+    "Colossus of Corruption",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    3,
+    "The Azak Bog",
+    "Ignagduk, the Bog Witch",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    3,
+    "The Molten Vault",
+    "Mektul, the Forgemaster",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    3,
+    "The Molten Vault",
+    "Molten Flow",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    3,
+    "The Molten Vault",
+    "Cooled Bridge",
+    "WorldMapContentChestDone.webp"
+  ],
+  [
+    3,
+    "The Trial of ChaosThe Temple of Chaos",
+    "Ultimatum",
+    "WorldMapContentUltimatum.webp"
+  ],
+  [
+    3,
+    "Apex of Filth",
+    "The Queen of Filth",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    3,
+    "Apex of Filth",
+    "Bubbling Respite",
+    "WorldMapContentCamp.webp"
+  ],
+  [
+    3,
+    "Apex of Filth",
+    "Gnawing Alcove",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    3,
+    "Temple of Kopec",
+    "Ketzuli, High Priest of the Sun",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    3,
+    "Utzaal",
+    "Viper Napuatzi",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    3,
+    "Utzaal",
+    "Chaos Statue",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    3,
+    "Utzaal",
+    "Peculiar Fortunes",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    3,
+    "Aggorat",
+    "Blood Sacrifice",
+    "WorldMapContentQuestionMarkUpgrade.webp"
+  ],
+  [
+    3,
+    "Aggorat",
+    "Peculiar Fortunes",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    3,
+    "The Black Chambers",
+    "Doryani, Royal Thaumaturge",
+    "WorldMapContentActBoss.webp"
+  ],
+  [
+    4,
+    "Isle of Kin",
+    "The Blind Beast",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Isle of Kin",
+    "Torn Map Piece",
+    "WorldMapContentTreasureMapFragments1.webp"
+  ],
+  [
+    4,
+    "Isle of Kin",
+    "Doomed Mine",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    4,
+    "Isle of Kin",
+    "Beast Pen",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    4,
+    "Volcanic Warrens",
+    "Krutog, Lord of Kin",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Volcanic Warrens",
+    "Magma Twins",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    4,
+    "Kedge Bay",
+    "Torn Map Piece",
+    "WorldMapContentTreasureMapFragments2.webp"
+  ],
+  [
+    4,
+    "Kedge Bay",
+    "Marooned Bathysphere",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    4,
+    "Journey's End",
+    "Captain Hartlin",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Whakapanu Island",
+    "Great White One",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    4,
+    "Whakapanu Island",
+    "Dread Crab",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    4,
+    "Whakapanu Island",
+    "Torn Map Piece",
+    "WorldMapContentTreasureMapFragments3.webp"
+  ],
+  [
+    4,
+    "Singing Caverns",
+    "Diamora, Song of Death",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Singing Caverns",
+    "Beckoning Clam",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    4,
+    "Singing Caverns",
+    "Shoreline Hideout",
+    "WorldMapContentCamp.webp"
+  ],
+  [
+    4,
+    "Eye of Hinekora",
+    "Navali's Rest",
+    "WorldMapContentQuestionMarkUpgrade.webp"
+  ],
+  [
+    4,
+    "Halls of the Dead",
+    "Yama The White",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Halls of the Dead",
+    "Ancestral Tattoos",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    4,
+    "Abandoned Prison",
+    "The Armoury",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    4,
+    "Abandoned Prison",
+    "Forgotten Cells",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    4,
+    "Abandoned Prison",
+    "Veron, Eternal Vivisector",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    4,
+    "Abandoned Prison",
+    "Goddess of Justice",
+    "WorldMapContentGoddessOfJusticeLeftActive.webp"
+  ],
+  [
+    4,
+    "Solitary Confinement",
+    "The Prisoner",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Solitary Confinement",
+    "Ichor of Isolation",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    4,
+    "Shrike Island",
+    "Scourge of the Skies",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Shrike Island",
+    "Torn Map Piece",
+    "WorldMapContentTreasureMapFragments4.webp"
+  ],
+  [
+    4,
+    "Arastas",
+    "Torvian, Hand of the Saviour",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Arastas",
+    "Golden Bells",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    4,
+    "The Excavation",
+    "Benedictus, First Herald",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    4,
+    "Ngakanu",
+    "Mad Butcher",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    4,
+    "Ngakanu",
+    "Abyss",
+    "WorldMapContentAbyssChest.webp"
+  ],
+  [
+    4,
+    "Heart of the Tribe",
+    "Tavakai, Tukohama Chieftain",
+    "WorldMapContentActBoss.webp"
+  ],
+  [
+    4,
+    "Heart of the Tribe",
+    "Meeting House",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    4,
+    "Plunder's Point",
+    "Remote Station",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    5,
+    "Oriath Harbour",
+    "Odyg, the Watch Sergeant",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "Oriath Harbour",
+    "The Admiral",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Oriath Harbour",
+    "The Fair Marylene",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "Slums of Theopolis",
+    "Ursea, Matron of the Slumborn",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "Slums of Theopolis",
+    "Humble Convent",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Slums of Theopolis",
+    "Hanging Yard",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    5,
+    "Slums of Theopolis",
+    "Thieves' Hollows",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "The Cisterns",
+    "Rafe's Confession",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "The Cisterns",
+    "The Vermin Lord",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "The Cisterns",
+    "Skittering Horror",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "The Cisterns",
+    "Smugglers' Stashes",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    5,
+    "The Cisterns",
+    "Waterwheel",
+    "WorldMapCisternWaterwheel.webp"
+  ],
+  [
+    5,
+    "Den of Pleasure",
+    "Theater of Flesh",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    5,
+    "Den of Pleasure",
+    "Madam's Quarters",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Plaza of Patrons",
+    "Reverent Fountain",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "Plaza of Patrons",
+    "The Profane Colossus",
+    "WorldMapContentBossDone.webp"
+  ],
+  [
+    5,
+    "Plaza of Patrons",
+    "Gallery of Heroes",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "The Grand Arena",
+    "Thrax, Cyclops of Trarthus",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    5,
+    "The Grand Arena",
+    "A Survivor...?",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    5,
+    "The Grand Arena",
+    "Undead Gladiator",
+    "WorldMapContentQuestionMarkDone.webp"
+  ],
+  [
+    5,
+    "The Grand Arena",
+    "Beasts of the Arena",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Eternal Pantheon",
+    "Auria's Last Disciple",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "Eternal Pantheon",
+    "Dark Descent",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Eternal Pantheon",
+    "Ring of Statues",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    5,
+    "The Hallowed Tombs",
+    "Plagued Groundskeeper",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "The Hallowed Tombs",
+    "Cemetery Block",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "The Hallowed Tombs",
+    "Sanguar Tomb",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    5,
+    "Blighted Crypt",
+    "Source of the Blight",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    5,
+    "Blighted Crypt",
+    "Guarded Nest",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Blighted Crypt",
+    "Notable Sarcophagus",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    5,
+    "Gardens of Cecilia",
+    "Anatolia, the Dawn Artist",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Gardens of Cecilia",
+    "Hedge Maze",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "Gardens of Cecilia",
+    "Overgrown Greenhouse",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    5,
+    "Gardens of Cecilia",
+    "Unfinished Match",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    5,
+    "Fallen Estates",
+    "The Gemling Commander",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Fallen Estates",
+    "Wine Cellar",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "Estate of the High Templar",
+    "The Dining Hall",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "Estate of the High Templar",
+    "Gemling Apparatus",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    5,
+    "Estate of the High Templar",
+    "Dominus' Bedchamber",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "Estate of the High Templar",
+    "Exhibit of Wealth",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    5,
+    "Estate of the High Templar",
+    "Hidden Room",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    5,
+    "Estate of the High Templar",
+    "Inert Map Device",
+    "WorldMapContentQuestionMarkDone.webp"
+  ],
+  [
+    5,
+    "The Undercroft",
+    "Shuddering Pit",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "The Undercroft",
+    "Makeshift Prison",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    5,
+    "The Undercroft",
+    "Suspicious Vase",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "The Undercroft",
+    "Smuggler's Stash",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "Cradle of the Nine",
+    "The Ceremony",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "Cradle of the Nine",
+    "Rector Austerus, Headmaster",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "Cradle of the Nine",
+    "Oriana's Office",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    5,
+    "Cradle of the Nine",
+    "Children's Library",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    5,
+    "The Procession Hall",
+    "Nero, Pontifex of Utopia",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "The Procession Hall",
+    "Truth's Hand",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    5,
+    "The Procession Hall",
+    "Forgotten Tithings",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    5,
+    "Noble Terraces",
+    "The Order's Gavel",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    5,
+    "Noble Terraces",
+    "Tolling Bells",
+    "WorldMapContentBag.webp"
+  ],
+  [
+    5,
+    "Square of the Saviour",
+    "Lumerius, Bringer of Utopia",
+    "WorldMapContentActBoss.webp"
+  ],
+  [
+    5,
+    "Square of the Saviour",
+    "Twilight Bureaus",
+    "WorldMapContentChest.webp"
+  ],
+  [
+    6,
+    "Asala's Dream",
+    "The Divine Sekhema",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    6,
+    "Asala's Dream",
+    "Ivory Allegiance",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    6,
+    "Asala's Dream",
+    "Serene Interloper",
+    "WorldMapContentQuestionMark.webp"
+  ],
+  [
+    6,
+    "Asala's Dream",
+    "Kaladi, the Water Priestess",
+    "WorldMapContentQuestionMarkDone.webp"
+  ],
+  [
+    6,
+    "Doryani's Dream",
+    "The Prodigium",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    6,
+    "Tavakai's Dream",
+    "The Ngakuramakoi",
+    "WorldMapContentBoss.webp"
+  ],
+  [
+    6,
+    "Tavakai's Dream",
+    "Jade Legacy",
+    "WorldMapContentRareMonster.webp"
+  ],
+  [
+    6,
+    "Oriana's Dream",
+    "Church of the Fractured",
+    "WorldMapContentBossUpgrade.webp"
+  ],
+  [
+    6,
+    "Domain of the Beast",
+    "Essences",
+    "WorldMapEssence.webp"
+  ],
+  [
+    6,
+    "Nexus of Nightmare",
+    "The Beast",
+    "WorldMapContentActBoss.webp"
+  ],
+  [
+    6,
+    "Nexus of Nightmare",
+    "Strongboxes",
+    "WorldMapContentChest.webp"
+  ]
+]

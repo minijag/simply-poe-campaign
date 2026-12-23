@@ -1,0 +1,23 @@
+{
+  "name": "simply-poe-campaign",
+  "license": "MIT",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Windows desktop companion for Path of Exile 2 campaign progress and rewards",
+  "scripts": {
+    "assets": "node setup-markers.mjs",
+    "test": "node --test",
+    "start": "electron src",
+    "scan": "node src/scan.js",
+    "companion": "electron src",
+    "build:windows": "node src/package-windows.js",
+    "test:desktop": "node src/desktop-smoke.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "prettier": "^3.10.3",
+    "playwright": "^1.66.1"
+  }
+}
