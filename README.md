@@ -6,13 +6,15 @@ Simply Poe2 Campaign is an unofficial Path of Exile 2 campaign companion for Win
 
 ## Quick Start
 
-1. [Download the Windows x64 ZIP](https://github.com/minijag/simply-poe-campaign/releases/download/v1.0.0/Simply-Poe-Campaign-1.0.0-windows-x64.zip).
+1. [Download the Windows x64 ZIP](https://github.com/minijag/simply-poe-campaign/releases/download/v1.1.0/Simply-Poe2-Campaign-1.1.0-windows-x64.zip).
 2. Right-click the ZIP and choose **Extract All**. Keep the extracted files together.
-3. Open the extracted **Simply Poe Campaign** folder and double-click **Simply Poe Campaign.exe**.
-4. Open **Settings** and check that the live log points to `LatestClient.txt` in your Path of Exile 2 `logs` folder. If the path is wrong, click **Choose log** and select that file.
+3. Open the extracted **Simply Poe2 Campaign** folder and double-click **Simply Poe2 Campaign.exe**.
+4. The companion looks for your game logs automatically. If prompted, start Path of Exile 2 once to create the logs, then click **Choose game folder** and select the installation folder or its `logs` folder.
 5. Log in to Path of Exile 2. Check the character shown in the companion and select yours if needed. Minimize the companion to keep it running while you play.
 
 No installer or account connection is needed for log tracking.
+
+If you have multiple installations, use **Settings → Choose game folder** to switch. The companion remembers your selection.
 
 ## Using the companion
 

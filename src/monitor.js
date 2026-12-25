@@ -513,7 +513,7 @@ export class Monitor {
           buffer: [],
           active: null,
         };
-    if (!this.s.historyFile) {
+    if (this.s.file && !this.s.historyFile) {
       const s = this.s;
       if (s.fileId && basename(s.file).toLowerCase() === "client.txt") {
         s.legacy = { id: s.fileId, offset: s.offset };
@@ -531,11 +531,14 @@ export class Monitor {
         "Wait for history analysis to finish before changing folders.",
       );
     const files = pair(path);
+    this.needsLocation = false;
+    this.changed = true;
     if (files.file === this.s.file) return;
     this.begin();
     Object.assign(this.s, files, {
       fileId: null,
       offset: 0,
+      prefix: null,
       legacy: null,
       history: null,
     });
@@ -570,6 +573,8 @@ export class Monitor {
     atomic(join(this.dir, "characters", key(p.name) + ".json"), p);
   }
   async analyzeHistory() {
+    if (!this.s.historyFile)
+      throw Error("Choose your Path of Exile 2 folder first.");
     if (this.scanning) throw Error("Already analyzing Client.txt.");
     this.scanning = true;
     this.changed = true;
@@ -860,6 +865,10 @@ export class Monitor {
   }
   tick() {
     const s = this.s;
+    if (!s.file) {
+      this.error = "Choose your Path of Exile 2 folder.";
+      return;
+    }
     let fd;
     try {
       fd = fs.openSync(s.file, "r");
@@ -992,6 +1001,7 @@ export class Monitor {
       }
       this.first = false;
       if (this.error) {
+        this.needsLocation = false;
         this.error = "";
         this.changed = true;
       }
@@ -1017,6 +1027,7 @@ export class Monitor {
         };
       }),
       file: s.file,
+      needsLocation: !!this.needsLocation,
       historyFile: s.historyFile,
       scanning: !!this.scanning,
       history: s.history,

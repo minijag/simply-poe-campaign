@@ -115,18 +115,28 @@ function profiles() {
 function updateScanButton() {
   const button = $("#history");
   if (!button) return;
-  button.disabled = data.scanning;
+  button.disabled = data.scanning || !data.historyFile;
   button.textContent = data.scanning
     ? "Scanning all characters…"
     : "Scan Full Log for All Characters";
+}
+async function pickFolder() {
+  if ((await run("chooseFolder")) && !data.needsLocation) modal.close();
+}
+function locateGame() {
+  panel(
+    "Find Path of Exile 2",
+    '<p>We couldn’t find your game logs. Start Path of Exile 2 once, then select the game folder or its <b>logs</b> folder.</p><button id="pickGame" class="sync-primary">Choose game folder</button><p>You can also choose a folder later in Settings.</p>',
+  );
+  $("#pickGame").onclick = pickFolder;
 }
 function settings() {
   panel(
     "Settings",
     "<p>Live · Checked every second</p><code>" +
-      esc(data.file) +
-      '</code><button id="browse">Choose log</button> <button id="folder">Open character files</button><hr><b>Character history</b><p>Reads the entire Client.txt file and merges progress for every character. Large files can take a while. Your manual confirmations are preserved.</p><code>' +
-      esc(data.historyFile) +
+      esc(data.file || "No folder selected") +
+      '</code><button id="pickGame">Choose game folder</button> <button id="browse">Choose log</button> <button id="folder">Open character files</button><hr><b>Character history</b><p>Reads the entire Client.txt file and merges progress for every character. Large files can take a while. Your manual confirmations are preserved.</p><code>' +
+      esc(data.historyFile || "No folder selected") +
       '</code><button id="history" class="sync-primary"></button><hr><p>Minimize to keep monitoring. Closing the window quits the companion. On-screen reminders last 15 seconds. Use borderless windowed mode if your game hides them.</p><button id="quit">Quit companion</button><p>Log ownership and reward sources are estimates. Map progress, achievements and specific dialogue can confirm objectives automatically. Expand any row to see why or override a result. Location matches stay provisional until a named event or your confirmation.</p>',
   );
   updateScanButton();
@@ -136,6 +146,7 @@ function settings() {
   );
   $("#poeSettings").onclick = () => officialSync();
   $("#history").onclick = scanHistory;
+  $("#pickGame").onclick = pickFolder;
   $("#browse").onclick = async () => {
     await run("choose");
     modal.close();
@@ -154,7 +165,10 @@ function scrollToCurrentZone() {
   });
 }
 function render(snapshot) {
+  const prompt = snapshot.needsLocation && !data?.needsLocation;
   data = snapshot;
+  if (prompt && !modal.open) locateGame();
+  if (!data.needsLocation && $("#pickGame") && !$("#browse")) modal.close();
   updateScanButton();
   $("#sync").disabled = !current() || data.provisional || data.scanning;
 

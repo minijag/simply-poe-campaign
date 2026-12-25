@@ -8,6 +8,7 @@ import {
   screen,
 } from "electron";
 import { dataRoot } from "./data-root.js";
+import { findGameLog, folderLog } from "./find-game.js";
 import { join, dirname } from "node:path";
 import { readFileSync, statSync, writeFileSync } from "node:fs";
 import { callback, createPoeClient, registration } from "./poe-oauth.js";
@@ -23,10 +24,29 @@ const root = test
 app.setPath("userData", join(root, "window"));
 app.setName("Simply Poe2 Campaign");
 app.setAppUserModelId("SimplyPoeCampaign.Companion");
-const path = test
-  ? process.env.EXILE_ATLAS_LOG
-  : String.raw`C:\Program Files (x86)\Steam\steamapps\common\Path of Exile 2\logs\LatestClient.txt`;
 let win, monitor, interval;
+async function chooseFolder() {
+  while (!win.isDestroyed()) {
+    const selection = await dialog.showOpenDialog(win, {
+      title: "Choose the Path of Exile 2 installation or logs folder",
+      properties: ["openDirectory"],
+    });
+    if (selection.canceled) return;
+    const file = folderLog(selection.filePaths[0]);
+    if (file) {
+      monitor.choose(file);
+      return;
+    }
+    const { response } = await dialog.showMessageBox(win, {
+      message: "No game logs found in that folder",
+      detail:
+        "Start Path of Exile 2 once to create its logs. Then choose the game folder or the logs folder containing LatestClient.txt or Client.txt.",
+      buttons: ["Choose another folder", "Cancel"],
+      cancelId: 1,
+    });
+    if (response !== 0) return;
+  }
+}
 let syncController;
 const configFile = join(root, "oauth.json");
 let poeClient = createPoeClient();
@@ -244,10 +264,18 @@ else {
     if (request?.quitRequested) return app.quit();
     if (win) show();
   });
-  app.whenReady().then(() => {
+  app.whenReady().then(async () => {
     const icon = nativeImage.createFromPath(join(here, "icon.png"));
-    monitor = new Monitor(join(root, "profiles"), path, toast);
-    monitor.tick();
+    monitor = new Monitor(
+      join(root, "profiles"),
+      test ? process.env.EXILE_ATLAS_LOG : "",
+      toast,
+    );
+    const detected = test ? monitor.s.file : await findGameLog(monitor.s.file);
+    monitor.needsLocation = !detected;
+    if (app.quitting) return;
+    if (detected && detected !== monitor.s.file) monitor.choose(detected);
+    else monitor.tick();
     win = new BrowserWindow({
       width: 1100,
       height: 828,
@@ -319,6 +347,9 @@ else {
           case "folder":
             await shell.openPath(monitor.dir);
             break;
+          case "chooseFolder":
+            await chooseFolder();
+            break;
           case "quit":
             app.quit();
             return;
@@ -340,9 +371,33 @@ else {
     });
     win.once("ready-to-show", () => win.show());
     win.loadFile(join(here, "index.html"));
-    interval = setInterval(() => {
+    let failures = 0;
+    interval = setInterval(async () => {
       monitor.tick();
       emit();
+      // Allow brief log rotations. Search once per outage, never every tick.
+      if (!monitor.error) failures = 0;
+      else if (
+        !test &&
+        !monitor.scanning &&
+        !monitor.needsLocation &&
+        ++failures === 5
+      ) {
+        const previous = monitor.s.file;
+        const found = await findGameLog(previous);
+        if (
+          win.isDestroyed() ||
+          monitor.scanning ||
+          previous !== monitor.s.file ||
+          !monitor.error
+        )
+          return;
+        if (!found) {
+          monitor.needsLocation = true;
+          monitor.changed = true;
+        } else if (found !== previous) monitor.choose(found);
+        emit();
+      }
     }, 1000);
   });
 }

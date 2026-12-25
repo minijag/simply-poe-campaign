@@ -32,13 +32,25 @@ const app = await electron.launch({
     ...process.env,
     EXILE_ATLAS_TEST: "1",
     EXILE_ATLAS_TEMP: dir,
-    EXILE_ATLAS_LOG: log,
+    EXILE_ATLAS_LOG: "",
   },
 });
 try {
   const w = await app.firstWindow();
   w.setDefaultTimeout(4500);
   w.on("pageerror", console.error);
+  await w.waitForSelector("dialog[open] #pickGame");
+  await app.evaluate(({ dialog }) => {
+    dialog.showOpenDialog = async () => ({ canceled: true, filePaths: [] });
+  });
+  await w.click("#pickGame");
+  await w.click("#close");
+  await w.click("#settings");
+  await app.evaluate(({ dialog }, dir) => {
+    dialog.showOpenDialog = async () => ({ canceled: false, filePaths: [dir] });
+  }, dir);
+  await w.click("#pickGame");
+  await w.waitForSelector("dialog", { state: "hidden" });
   await w.waitForSelector("article");
   await w.click("#settings");
   await w.click("#poeSettings");

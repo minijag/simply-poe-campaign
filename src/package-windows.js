@@ -7,7 +7,8 @@ import {
 } from "node:fs";
 import { dirname, join } from "node:path";
 import electron from "electron";
-const out = "Simply Poe2 Campaign";
+import pkg from "../package.json" with { type: "json" };
+const out = join(process.argv[2] ?? ".", "Simply Poe2 Campaign");
 const app = join(out, "resources", "app");
 if (!existsSync(join(out, "Simply Poe2 Campaign.exe"))) {
   cpSync(dirname(electron), out, {
@@ -23,7 +24,7 @@ writeFileSync(
     name: "simply-poe-campaign",
     productName: "Simply Poe2 Campaign",
     license: "MIT",
-    version: "1.0.0",
+    version: pkg.version,
     type: "module",
     main: "src/main.js",
   }),
@@ -31,6 +32,7 @@ writeFileSync(
 for (const path of [
   "src/main.js",
   "src/data-root.js",
+  "src/find-game.js",
   "src/character-sync.js",
   "src/poe-oauth.js",
   "src/reward-passives.json",
@@ -64,4 +66,4 @@ for (const path of [
 ]) {
   cpSync(path, join(app, path), { recursive: true });
 }
-console.log("Built Simply Poe2 Campaign/Simply Poe2 Campaign.exe");
+console.log("Built", join(out, "Simply Poe2 Campaign.exe"));

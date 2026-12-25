@@ -95,7 +95,7 @@ export function createPoeClient(request = fetch) {
       "User-Agent":
         "OAuth " +
         clientId +
-        "/1.0.0 (contact: " +
+        "/1.1.0 (contact: " +
         contact +
         ") SimplyPoe2Campaign",
     };
