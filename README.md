@@ -1,31 +1,27 @@
 # Simply Poe2 Campaign
 
-Visit [www.simplypoe.com](https://www.simplypoe.com/) to download the windows app and see screenshots.
+Visit [www.simplypoe.com](https://www.simplypoe.com/) to download the Windows app and see screenshots.
 
 Simply Poe2 Campaign is an unofficial Path of Exile 2 campaign companion for Windows. Track each character’s permanent rewards, see zone reminders and review missed unlocks. Progress stays on your computer.
 
-## Quick start
+## Quick Start
 
-Install Node.js 22.12 or newer. From the project directory, run
+1. [Download the Windows x64 ZIP](https://github.com/minijag/simply-poe-campaign/releases/download/v1.0.0/Simply-Poe-Campaign-1.0.0-windows-x64.zip).
+2. Right-click the ZIP and choose **Extract All**. Keep the extracted files together.
+3. Open the extracted **Simply Poe Campaign** folder and double-click **Simply Poe Campaign.exe**.
+4. Open **Settings** and check that the live log points to `LatestClient.txt` in your Path of Exile 2 `logs` folder. If the path is wrong, click **Choose log** and select that file.
+5. Log in to Path of Exile 2. Check the character shown in the companion and select yours if needed. Minimize the companion to keep it running while you play.
 
-```sh
-npm ci
-npm run assets
-npm run companion
-```
-
-The assets command downloads the map icons from PoE2DB for local use. Run `npm run build:windows` on Windows to package the desktop app. Log tracking requires no account or API key.
+No installer or account connection is needed for log tracking.
 
 ## Using the companion
 
-Launch with `npm start`. Select your character and check the game log location in Settings. The companion monitors LatestClient.txt for zone changes and shows reminders for important objectives. To import older progress for all characters, run the full Client.txt analysis from Settings.
+- **Already started the campaign?** Open **Settings → Scan Full Log for All Characters** to import past progress from `Client.txt`. Large logs can take a while to scan.
+- **Missing notifications?** Closing the companion stops tracking. Keep it open or minimized and use borderless windowed mode if the game hides reminders.
+- **Checking missed rewards?** Open **Outstanding Rewards** to review permanent bonuses and unlocks. The companion infers some completions from dialogue and travel, so check uncertain rewards in game before backtracking.
 
-Use Outstanding Rewards to review permanent bonuses and unlocks. Some completions are inferred from dialogue and travel. Check uncertain rewards in game before returning to a zone.
-
-## Development
-
-Run `npm test` after downloading the icons. Run `npm run test:desktop` to exercise the Electron interface with temporary character data.
+See the [developer guide](DEVELOPMENT.md) to build, run or test the app from source.
 
 ## License
 
-The original project code is available under the [MIT License](LICENSE). This project is independent of Grinding Gear Games. Path of Exile names, game content and artwork belong to their respective owners. Game images are excluded from the repository. Optionally supply your own banner as `public/hero.png`. The bundled [Inter](public/inter-license.txt), [Cinzel](public/cinzel-license.txt) and [Lucide](public/icons-license.txt) assets retain their own licenses.
+The original project code is available under the [MIT License](LICENSE). This project is independent of Grinding Gear Games. Path of Exile names, game content and artwork belong to their respective owners. Game images are excluded from the repository. The bundled [Inter](public/inter-license.txt), [Cinzel](public/cinzel-license.txt) and [Lucide](https://lucide.dev/license) assets retain their own licenses.
